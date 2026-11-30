@@ -1,6 +1,6 @@
 {
  "week": 14,
- "made": "Sat Nov 28, 1:55PM ET",
+ "made": "Mon Nov 30, 4:48PM ET",
  "source": "the whole slate; this week's board is not loaded yet",
  "games": [
   {
@@ -10,14 +10,6 @@
    "kickoff": "2026-12-04T01:15",
    "when": "Thu 8:15pm",
    "dog": {
-    "abbr": "KC",
-    "record": "8-3",
-    "streak": -1,
-    "rest": 6,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
     "abbr": "LAR",
     "record": "7-4",
     "streak": 5,
@@ -25,25 +17,103 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4547630300184792,
-   "fpi": 0.44244515791056116,
-   "total": 44.5,
-   "moved": 2.0,
+   "fav": {
+    "abbr": "KC",
+    "record": "8-3",
+    "streak": -1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4248920370873778,
+   "fpi": 0.5559692705286917,
+   "total": 43.5,
+   "moved": 6.0,
    "toward": "KC",
    "for": [
     [
-     "style",
-     "LAR give it away 1.5 times a game, KC 0.6"
+     "form",
+     "LAR have won 5 straight"
     ],
     [
      "line",
-     "line has moved 2 toward KC"
+     "FPI makes LAR the favourite (56%)"
     ]
    ],
    "against": [
     [
+     "line",
+     "line has moved 6 toward KC"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "JXST",
+   "home": "LIB",
+   "kickoff": "2026-12-04T23:00",
+   "when": "Fri 6:00pm",
+   "dog": {
+    "abbr": "JXST",
+    "record": "9-3",
+    "streak": 2,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "LIB",
+    "record": "11-1",
+    "streak": 11,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.20662668774682014,
+   "fpi": 0.2300363107662422,
+   "total": 51.5,
+   "moved": 1.0,
+   "toward": "LIB",
+   "for": [],
+   "against": [
+    [
      "form",
-     "LAR have won 5 straight"
+     "LIB have won 11 straight"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "LT",
+   "home": "GASO",
+   "kickoff": "2026-12-05T00:00",
+   "when": "Fri 7:00pm",
+   "dog": {
+    "abbr": "LT",
+    "record": "9-3",
+    "streak": -1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "GASO",
+    "record": "8-4",
+    "streak": 6,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.42786270766003587,
+   "fpi": 0.37593225369298133,
+   "total": 52.5,
+   "moved": 0.5,
+   "toward": "LT",
+   "for": [],
+   "against": [
+    [
+     "form",
+     "GASO have won 6 straight"
     ]
    ]
   },
@@ -70,8 +140,8 @@
     "qb_inj": []
    },
    "price": 0.43978467981733405,
-   "fpi": 0.39462959183309243,
-   "total": 59.5,
+   "fpi": 0.38630228353557106,
+   "total": 61.5,
    "moved": null,
    "toward": null,
    "for": [
@@ -95,32 +165,83 @@
    "when": "Fri 8:00pm",
    "dog": {
     "abbr": "SDSU",
-    "record": "6-5",
-    "streak": 3,
+    "record": "6-6",
+    "streak": -1,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "BOIS",
-    "record": "9-2",
-    "streak": -1,
+    "record": "10-2",
+    "streak": 1,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.17376426176168702,
-   "fpi": 0.13064797598032007,
-   "total": 58.5,
-   "moved": null,
-   "toward": null,
+   "price": 0.15865525393145707,
+   "fpi": 0.12999299515589857,
+   "total": 57.5,
+   "moved": 1.0,
+   "toward": "BOIS",
+   "for": [],
+   "against": []
+  },
+  {
+   "league": "CFB",
+   "away": "NDSU",
+   "home": "UNM",
+   "kickoff": "2026-12-05T02:00",
+   "when": "Fri 9:00pm",
+   "dog": {
+    "abbr": "NDSU",
+    "record": "10-2",
+    "streak": 4,
+    "rest": 7,
+    "qb": {
+     "now": "Preston Brown",
+     "leader": "Nathan Hayes",
+     "settled": false
+    },
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "UNM",
+    "record": "10-2",
+    "streak": 2,
+    "rest": 7,
+    "qb": {
+     "now": "Luke Moga",
+     "leader": "Toa Fa'avae",
+     "settled": true
+    },
+    "qb_inj": []
+   },
+   "price": 0.33569451200559874,
+   "fpi": 0.27722975535877126,
+   "total": 40.5,
+   "moved": 0.5,
+   "toward": "NDSU",
    "for": [
     [
+     "quarterback",
+     "UNM are on Luke Moga, not season leader Toa Fa'avae (at least two games running)"
+    ],
+    [
      "form",
-     "SDSU have won 3 straight"
+     "NDSU have won 4 straight"
+    ],
+    [
+     "style",
+     "total of 40.5: few possessions, less room for the better team"
     ]
    ],
-   "against": []
+   "against": [
+    [
+     "quarterback",
+     "NDSU are on Preston Brown, not season leader Nathan Hayes (new last week)"
+    ]
+   ]
   },
   {
    "league": "CFB",
@@ -130,33 +251,33 @@
    "when": "Sat 12:00pm",
    "dog": {
     "abbr": "WAKE",
-    "record": "10-1",
-    "streak": 8,
+    "record": "11-1",
+    "streak": 9,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "MIA",
-    "record": "10-1",
-    "streak": 2,
+    "record": "11-1",
+    "streak": 3,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.43978467981733405,
-   "fpi": 0.3432400706567412,
-   "total": 57.5,
+   "price": 0.41600623568032036,
+   "fpi": 0.35844959114044295,
+   "total": 58.5,
    "moved": 0.5,
-   "toward": "WAKE",
+   "toward": "MIA",
    "for": [
     [
      "form",
-     "WAKE have won 8 straight"
+     "WAKE have won 9 straight"
     ],
     [
      "form",
-     "last three games: WAKE +47 a game, MIA +4"
+     "last three games: WAKE +29 a game, MIA +18"
     ]
    ],
    "against": []
@@ -183,10 +304,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.33569451200559874,
-   "fpi": 0.38774081724299136,
+   "price": 0.32471814186337733,
+   "fpi": 0.3863950452505115,
    "total": 49.5,
-   "moved": 1.0,
+   "moved": 1.5,
    "toward": "TOL",
    "for": [
     [
@@ -198,6 +319,138 @@
     [
      "form",
      "TOL have won 6 straight"
+    ],
+    [
+     "line",
+     "line has moved 1.5 toward TOL"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "TEX",
+   "home": "UGA",
+   "kickoff": "2026-12-05T21:00",
+   "when": "Sat 4:00pm",
+   "dog": {
+    "abbr": "TEX",
+    "record": "10-2",
+    "streak": 6,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "UGA",
+    "record": "11-1",
+    "streak": 5,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.28238952631152436,
+   "fpi": 0.32493622434683833,
+   "total": 44.5,
+   "moved": null,
+   "toward": null,
+   "for": [
+    [
+     "form",
+     "TEX have won 6 straight"
+    ]
+   ],
+   "against": [
+    [
+     "form",
+     "UGA have won 5 straight"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "IU",
+   "home": "UCLA",
+   "kickoff": "2026-12-06T01:00",
+   "when": "Sat 8:00pm",
+   "dog": {
+    "abbr": "UCLA",
+    "record": "10-2",
+    "streak": -2,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "IU",
+    "record": "10-2",
+    "streak": 1,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.19808400351959682,
+   "fpi": 0.30364718204004365,
+   "total": 38.5,
+   "moved": 2.5,
+   "toward": "IU",
+   "for": [
+    [
+     "style",
+     "total of 38.5: few possessions, less room for the better team"
+    ],
+    [
+     "line",
+     "FPI gives UCLA 30%, the market 20%"
+    ]
+   ],
+   "against": [
+    [
+     "line",
+     "line has moved 2.5 toward IU"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "UNT",
+   "home": "UTSA",
+   "kickoff": "2026-12-06T01:00",
+   "when": "Sat 8:00pm",
+   "dog": {
+    "abbr": "UNT",
+    "record": "8-4",
+    "streak": 1,
+    "rest": 7,
+    "qb": {
+     "now": "James Tyre",
+     "leader": "Tayven Jackson",
+     "settled": false
+    },
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "UTSA",
+    "record": "10-2",
+    "streak": 3,
+    "rest": 8,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.32471814186337733,
+   "fpi": 0.5066245552193303,
+   "total": 54.5,
+   "moved": null,
+   "toward": null,
+   "for": [
+    [
+     "line",
+     "FPI makes UNT the favourite (51%)"
+    ]
+   ],
+   "against": [
+    [
+     "quarterback",
+     "UNT are on James Tyre, not season leader Tayven Jackson (new last week)"
     ]
    ]
   },
@@ -209,8 +462,8 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "ATL",
-    "record": "3-7",
-    "streak": -3,
+    "record": "3-8",
+    "streak": -4,
     "rest": 7,
     "qb": null,
     "qb_inj": []
@@ -223,16 +476,20 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
-   "fpi": 0.2839536053714044,
-   "total": 49.5,
-   "moved": null,
-   "toward": null,
+   "price": 0.33846111951068963,
+   "fpi": 0.27886648858334095,
+   "total": 52.5,
+   "moved": 2.0,
+   "toward": "DET",
    "for": [],
    "against": [
     [
      "form",
-     "ATL have lost 3 straight"
+     "ATL have lost 4 straight"
+    ],
+    [
+     "line",
+     "line has moved 2 toward DET"
     ]
    ]
   },
@@ -244,8 +501,8 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "JAX",
-    "record": "7-3",
-    "streak": -1,
+    "record": "8-3",
+    "streak": 1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
@@ -266,10 +523,10 @@
      }
     ]
    },
-   "price": 0.4101058393642264,
-   "fpi": 0.48289907900829154,
-   "total": 49.5,
-   "moved": 0.5,
+   "price": 0.3954463718532454,
+   "fpi": 0.4854055960861261,
+   "total": 47.5,
+   "moved": 1.0,
    "toward": "CHI",
    "for": [
     [
@@ -278,7 +535,11 @@
     ],
     [
      "style",
-     "CHI give it away 1.8 times a game, JAX 0.9"
+     "CHI give it away 1.8 times a game, JAX 0.8"
+    ],
+    [
+     "line",
+     "FPI gives JAX 49%, the market 40%"
     ]
    ],
    "against": [
@@ -296,30 +557,55 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "CLE",
-    "record": "6-4",
-    "streak": 1,
+    "record": "6-5",
+    "streak": -1,
     "rest": 6,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Deshaun Watson",
+      "pos": "QB",
+      "status": "Out",
+      "date": "2026-11-30",
+      "note": "Watson will undergo season-ending surgery to repair a fractured left tibial plateau and lateral ligaments, Kelsey Russo of the Browns' official site reports."
+     }
+    ]
    },
    "fav": {
     "abbr": "CIN",
-    "record": "7-3",
-    "streak": -1,
+    "record": "8-3",
+    "streak": 1,
     "rest": 7,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-11-30",
+      "note": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\"following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports."
+     }
+    ]
    },
-   "price": 0.32471814186337733,
-   "fpi": 0.28686190179078297,
-   "total": 46.5,
-   "moved": 1.5,
+   "price": 0.29795092300728476,
+   "fpi": 0.21372563684837098,
+   "total": 42.5,
+   "moved": 2.5,
    "toward": "CIN",
-   "for": [],
+   "for": [
+    [
+     "injury",
+     "CIN QB listed: Joe Burrow Questionable (2026-11-30)"
+    ]
+   ],
    "against": [
     [
+     "injury",
+     "CLE QB listed: Deshaun Watson Out (2026-11-30)"
+    ],
+    [
      "line",
-     "line has moved 1.5 toward CIN"
+     "line has moved 2.5 toward CIN"
     ]
    ]
   },
@@ -331,34 +617,39 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "TEN",
-    "record": "1-9",
-    "streak": -4,
+    "record": "1-10",
+    "streak": -5,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "WSH",
-    "record": "4-6",
-    "streak": 2,
+    "record": "5-6",
+    "streak": 3,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3665860103968184,
-   "fpi": 0.42174778011105957,
-   "total": 47.5,
-   "moved": 3.0,
+   "price": 0.33846111951068963,
+   "fpi": 0.42317098921300095,
+   "total": 48.5,
+   "moved": 4.0,
    "toward": "WSH",
-   "for": [],
+   "for": [
+    [
+     "line",
+     "FPI gives TEN 42%, the market 34%"
+    ]
+   ],
    "against": [
     [
      "form",
-     "TEN have lost 4 straight"
+     "TEN have lost 5 straight"
     ],
     [
      "line",
-     "line has moved 3 toward WSH"
+     "line has moved 4 toward WSH"
     ]
    ]
   },
@@ -370,11 +661,19 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "NO",
-    "record": "3-7",
-    "streak": -2,
+    "record": "3-8",
+    "streak": -3,
     "rest": 7,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-11-30",
+      "note": "Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengals, Matthew Paras of The New Orleans Times-Picayune reports. \"We should know in the next day or so,\" Moore said."
+     }
+    ]
    },
    "fav": {
     "abbr": "GB",
@@ -384,18 +683,91 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3665860103968184,
-   "fpi": 0.42691163968596946,
-   "total": 46.5,
-   "moved": null,
-   "toward": null,
+   "price": 0.29795092300728476,
+   "fpi": 0.4258124971120053,
+   "total": 44.5,
+   "moved": 2.5,
+   "toward": "GB",
    "for": [
     [
      "form",
      "GB have lost 2 straight"
+    ],
+    [
+     "line",
+     "FPI gives NO 43%, the market 30%"
     ]
    ],
-   "against": []
+   "against": [
+    [
+     "injury",
+     "NO QB listed: Tyler Shough Questionable (2026-11-30)"
+    ],
+    [
+     "form",
+     "NO have lost 3 straight"
+    ],
+    [
+     "line",
+     "line has moved 2.5 toward GB"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "SF",
+   "home": "NYG",
+   "kickoff": "2026-12-06T18:00",
+   "when": "Sun 1:00pm",
+   "dog": {
+    "abbr": "NYG",
+    "record": "7-4",
+    "streak": 2,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "SF",
+    "record": "10-1",
+    "streak": 4,
+    "rest": 6,
+    "qb": {
+     "now": "Mac Jones",
+     "leader": "Brock Purdy",
+     "settled": false
+    },
+    "qb_inj": [
+     {
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "status": "Out",
+      "date": "2026-11-30",
+      "note": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports."
+     }
+    ]
+   },
+   "price": 0.32471814186337733,
+   "fpi": 0.3402641130616215,
+   "total": 45.5,
+   "moved": 3.0,
+   "toward": "SF",
+   "for": [
+    [
+     "quarterback",
+     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Brock Purdy Out (2026-11-30)"
+    ]
+   ],
+   "against": [
+    [
+     "form",
+     "SF have won 4 straight"
+    ],
+    [
+     "line",
+     "line has moved 3 toward SF"
+    ]
+   ]
   },
   {
    "league": "NFL",
@@ -405,17 +777,21 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "LAC",
-    "record": "1-9",
-    "streak": -1,
+    "record": "1-10",
+    "streak": -2,
     "rest": 6,
-    "qb": null,
+    "qb": {
+     "now": "DJ Uiagalelei",
+     "leader": "Justin Herbert",
+     "settled": false
+    },
     "qb_inj": [
      {
       "name": "Justin Herbert",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-11-27",
-      "note": "Herbert (concussion) has been ruled out for Sunday's game against the Patriots."
+      "date": "2026-11-30",
+      "note": "out"
      }
     ]
    },
@@ -427,10 +803,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3384611195106897,
-   "fpi": 0.2574303357210894,
+   "price": 0.31120973253416895,
+   "fpi": 0.24724598005489928,
    "total": 40.5,
-   "moved": 7.0,
+   "moved": 8.0,
    "toward": "TB",
    "for": [
     [
@@ -440,12 +816,68 @@
    ],
    "against": [
     [
-     "injury",
-     "LAC QB listed: Justin Herbert Out (2026-11-27)"
+     "quarterback",
+     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Out (2026-11-30)"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "MIA",
+   "home": "DEN",
+   "kickoff": "2026-12-06T21:05",
+   "when": "Sun 4:05pm",
+   "dog": {
+    "abbr": "MIA",
+    "record": "1-10",
+    "streak": -5,
+    "rest": 7,
+    "qb": {
+     "now": "Kyle McCord",
+     "leader": "Malik Willis",
+     "settled": true
+    },
+    "qb_inj": [
+     {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "status": "Injured Reserve",
+      "date": "2026-11-30",
+      "note": "Head coach Jeff Hafley said Monday that he's \"not sure\" whether Willis (groin/core) will be ready to return from IR when he's eligible to do so following Week 13 action, according to C. Isaiah Smalls II of the Miami Herald."
+     }
+    ]
+   },
+   "fav": {
+    "abbr": "DEN",
+    "record": "8-3",
+    "streak": -1,
+    "rest": 9,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.13599641509479998,
+   "fpi": 0.10388934948473794,
+   "total": 35.5,
+   "moved": 5.0,
+   "toward": "DEN",
+   "for": [
+    [
+     "style",
+     "total of 35.5: few possessions, less room for the better team"
+    ]
+   ],
+   "against": [
+    [
+     "quarterback",
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-11-30)"
+    ],
+    [
+     "form",
+     "MIA have lost 5 straight"
     ],
     [
      "line",
-     "line has moved 7 toward TB"
+     "line has moved 5 toward DEN"
     ]
    ]
   },
@@ -457,13 +889,13 @@
    "when": "Sun 4:05pm",
    "dog": {
     "abbr": "ARI",
-    "record": "3-8",
-    "streak": -3,
+    "record": "3-9",
+    "streak": -4,
     "rest": 6,
     "qb": {
      "now": "Josh Johnson",
      "leader": "Gardner Minshew II",
-     "settled": false
+     "settled": true
     },
     "qb_inj": []
    },
@@ -479,10 +911,10 @@
     },
     "qb_inj": []
    },
-   "price": 0.4101058393642264,
-   "fpi": 0.5067696046973813,
+   "price": 0.3665860103968184,
+   "fpi": 0.3925605541264286,
    "total": 37.5,
-   "moved": 5.5,
+   "moved": 4.0,
    "toward": "ARI",
    "for": [
     [
@@ -495,21 +927,17 @@
     ],
     [
      "line",
-     "line has moved 5.5 toward ARI"
-    ],
-    [
-     "line",
-     "FPI makes ARI the favourite (51%)"
+     "line has moved 4 toward ARI"
     ]
    ],
    "against": [
     [
      "quarterback",
-     "ARI are on Josh Johnson, not season leader Gardner Minshew II (new last week)"
+     "ARI are on Josh Johnson, not season leader Gardner Minshew II (at least two games running)"
     ],
     [
      "form",
-     "ARI have lost 3 straight"
+     "ARI have lost 4 straight"
     ]
    ]
   },
@@ -529,8 +957,8 @@
    },
    "fav": {
     "abbr": "MIN",
-    "record": "7-3",
-    "streak": -1,
+    "record": "8-3",
+    "streak": 1,
     "rest": 7,
     "qb": {
      "now": "Kirk Cousins",
@@ -539,19 +967,15 @@
     },
     "qb_inj": []
    },
-   "price": 0.3384611195106897,
-   "fpi": 0.32066740170607455,
-   "total": 43.5,
-   "moved": 2.0,
+   "price": 0.31120973253416895,
+   "fpi": 0.30976550006630876,
+   "total": 42.5,
+   "moved": 3.0,
    "toward": "MIN",
    "for": [
     [
      "quarterback",
      "MIN are on Kirk Cousins, not season leader Kyler Murray (at least two games running)"
-    ],
-    [
-     "form",
-     "last three games: CAR +0 a game, MIN -7"
     ]
    ],
    "against": [
@@ -561,7 +985,7 @@
     ],
     [
      "line",
-     "line has moved 2 toward MIN"
+     "line has moved 3 toward MIN"
     ]
    ]
   },
@@ -573,17 +997,21 @@
    "when": "Sun 4:25pm",
    "dog": {
     "abbr": "NE",
-    "record": "5-5",
-    "streak": -2,
+    "record": "6-5",
+    "streak": 1,
     "rest": 7,
-    "qb": null,
+    "qb": {
+     "now": "Tommy DeVito",
+     "leader": "Drake Maye",
+     "settled": true
+    },
     "qb_inj": [
      {
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-11-23",
-      "note": "For now, Maye -- who suffered a fractured right fibula during a Week 10 loss to the Lions -- remains on the Patriots' 53-man roster rather than injured reserve, with coach Mike Vrabel citing the \"balance\" the team is hoping to strike with regard to managing its remaining designated to return from IR slots, Mike Reiss of ESPN.com reports."
+      "date": "2026-11-30",
+      "note": "out"
      }
     ]
    },
@@ -595,20 +1023,68 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.1718271102752622,
-   "fpi": 0.2329035264771548,
-   "total": 44.5,
-   "moved": 14.0,
+   "price": 0.235855796216213,
+   "fpi": 0.26365383765665606,
+   "total": 42.5,
+   "moved": 11.0,
    "toward": "BUF",
    "for": [],
    "against": [
     [
-     "injury",
-     "NE QB listed: Drake Maye Out (2026-11-23)"
+     "quarterback",
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-11-30)"
     ],
     [
      "form",
      "BUF have won 7 straight"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "HOU",
+   "home": "PIT",
+   "kickoff": "2026-12-07T01:20",
+   "when": "Sun 8:20pm",
+   "dog": {
+    "abbr": "PIT",
+    "record": "7-4",
+    "streak": 1,
+    "rest": 9,
+    "qb": {
+     "now": "Mason Rudolph",
+     "leader": "Aaron Rodgers",
+     "settled": false
+    },
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "HOU",
+    "record": "5-6",
+    "streak": 2,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4101058393642264,
+   "fpi": 0.5588106795956821,
+   "total": 40.5,
+   "moved": 1.5,
+   "toward": "HOU",
+   "for": [
+    [
+     "line",
+     "FPI makes PIT the favourite (56%)"
+    ]
+   ],
+   "against": [
+    [
+     "quarterback",
+     "PIT are on Mason Rudolph, not season leader Aaron Rodgers (new last week)"
+    ],
+    [
+     "line",
+     "line has moved 1.5 toward HOU"
     ]
    ]
   },
@@ -628,35 +1104,31 @@
    },
    "fav": {
     "abbr": "SEA",
-    "record": "6-4",
-    "streak": 2,
+    "record": "6-5",
+    "streak": -1,
     "rest": 8,
-    "qb": {
-     "now": "Drew Lock",
-     "leader": "Sam Darnold",
-     "settled": true
-    },
+    "qb": null,
     "qb_inj": []
    },
-   "price": 0.32471814186337733,
-   "fpi": 0.3875899305222903,
+   "price": 0.31120973253416895,
+   "fpi": 0.40358020656924554,
    "total": 51.5,
-   "moved": 1.5,
+   "moved": 2.0,
    "toward": "SEA",
    "for": [
     [
-     "quarterback",
-     "SEA are on Drew Lock, not season leader Sam Darnold (at least two games running)"
-    ],
-    [
      "style",
      "SEA give it away 1.6 times a game, DAL 1.0"
+    ],
+    [
+     "line",
+     "FPI gives DAL 40%, the market 31%"
     ]
    ],
    "against": [
     [
      "line",
-     "line has moved 1.5 toward SEA"
+     "line has moved 2 toward SEA"
     ]
    ]
   }
