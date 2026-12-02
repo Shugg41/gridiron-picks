@@ -1,16 +1,16 @@
 {
  "week": 14,
- "made": "Wed Dec 2, 8:08AM ET",
- "source": "the whole slate; this week's board is not loaded yet",
+ "made": "Wed Dec 2, 5:14PM ET",
+ "source": "the 24 games on the week 14 board",
  "games": [
   {
    "league": "NFL",
    "away": "KC",
-   "home": "LAR",
+   "home": "LA",
    "kickoff": "2026-12-04T01:15",
    "when": "Thu 8:15pm",
    "dog": {
-    "abbr": "LAR",
+    "abbr": "LA",
     "record": "7-4",
     "streak": 5,
     "rest": 8,
@@ -33,11 +33,11 @@
    "for": [
     [
      "form",
-     "LAR have won 5 straight"
+     "LA have won 5 straight"
     ],
     [
      "line",
-     "FPI makes LAR the favourite (56%)"
+     "FPI makes LA the favourite (56%)"
     ]
    ],
    "against": [
@@ -49,12 +49,12 @@
   },
   {
    "league": "CFB",
-   "away": "JXST",
+   "away": "JVST",
    "home": "LIB",
    "kickoff": "2026-12-04T23:00",
    "when": "Fri 6:00pm",
    "dog": {
-    "abbr": "JXST",
+    "abbr": "JVST",
     "record": "9-3",
     "streak": 2,
     "rest": 6,
@@ -106,7 +106,7 @@
    },
    "price": 0.43978467981733405,
    "fpi": 0.37593225369298133,
-   "total": 52.5,
+   "total": 51.5,
    "moved": 1.0,
    "toward": "LT",
    "for": [],
@@ -160,7 +160,7 @@
   {
    "league": "CFB",
    "away": "SDSU",
-   "home": "BOIS",
+   "home": "BSU",
    "kickoff": "2026-12-05T01:00",
    "when": "Fri 8:00pm",
    "dog": {
@@ -172,7 +172,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "BOIS",
+    "abbr": "BSU",
     "record": "10-2",
     "streak": 1,
     "rest": 6,
@@ -183,7 +183,7 @@
    "fpi": 0.12999299515589857,
    "total": 57.5,
    "moved": 1.0,
-   "toward": "BOIS",
+   "toward": "BSU",
    "for": [],
    "against": []
   },
@@ -265,11 +265,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.41600623568032036,
+   "price": 0.42786270766003587,
    "fpi": 0.35844959114044295,
    "total": 56.5,
-   "moved": 0.5,
-   "toward": "MIA",
+   "moved": null,
+   "toward": null,
    "for": [
     [
      "form",
@@ -369,7 +369,7 @@
   {
    "league": "CFB",
    "away": "UCLA",
-   "home": "IU",
+   "home": "IND",
    "kickoff": "2026-12-06T01:00",
    "when": "Sat 8:00pm",
    "dog": {
@@ -381,7 +381,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "IU",
+    "abbr": "IND",
     "record": "10-2",
     "streak": 1,
     "rest": 7,
@@ -392,7 +392,7 @@
    "fpi": 0.20352648375792481,
    "total": 38.5,
    "moved": 25.5,
-   "toward": "IU",
+   "toward": "IND",
    "for": [
     [
      "style",
@@ -427,10 +427,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.33569451200559874,
+   "price": 0.3468128925152081,
    "fpi": 0.5066245552193303,
    "total": 54.5,
-   "moved": 0.5,
+   "moved": 1.0,
    "toward": "UNT",
    "for": [
     [
@@ -486,12 +486,12 @@
   },
   {
    "league": "NFL",
-   "away": "JAX",
+   "away": "JAC",
    "home": "CHI",
    "kickoff": "2026-12-06T18:00",
    "when": "Sun 1:00pm",
    "dog": {
-    "abbr": "JAX",
+    "abbr": "JAC",
     "record": "8-3",
     "streak": 1,
     "rest": 7,
@@ -504,33 +504,17 @@
     "streak": 6,
     "rest": 10,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Caleb Williams",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-11-26",
-      "note": "Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the Chicago Sun-Times reports."
-     }
-    ]
+    "qb_inj": []
    },
-   "price": 0.3954463718532454,
+   "price": 0.4101058393642264,
    "fpi": 0.4865835623382053,
    "total": 45.5,
-   "moved": 1.0,
+   "moved": 0.5,
    "toward": "CHI",
    "for": [
     [
-     "injury",
-     "CHI QB listed: Caleb Williams Questionable (2026-11-26)"
-    ],
-    [
      "style",
-     "CHI give it away 1.8 times a game, JAX 0.8"
-    ],
-    [
-     "line",
-     "FPI gives JAX 49%, the market 40%"
+     "CHI give it away 1.8 times a game, JAC 0.8"
     ]
    ],
    "against": [
@@ -573,20 +557,20 @@
       "name": "Joe Burrow",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-11-30",
-      "note": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\" following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports."
+      "date": "2026-12-02",
+      "note": "Burrow (ankle) was listed as a limited participant on Wednesday's practice report, Ben Baby of ESPN.com reports."
      }
     ]
    },
-   "price": 0.31120973253416895,
+   "price": 0.29795092300728476,
    "fpi": 0.21511799757028005,
    "total": 42.5,
-   "moved": 2.0,
+   "moved": 2.5,
    "toward": "CIN",
    "for": [
     [
      "injury",
-     "CIN QB listed: Joe Burrow Questionable (2026-11-30)"
+     "CIN QB listed: Joe Burrow Questionable (2026-12-02)"
     ]
    ],
    "against": [
@@ -596,13 +580,13 @@
     ],
     [
      "line",
-     "line has moved 2 toward CIN"
+     "line has moved 2.5 toward CIN"
     ]
    ]
   },
   {
    "league": "NFL",
-   "away": "WSH",
+   "away": "WAS",
    "home": "TEN",
    "kickoff": "2026-12-06T18:00",
    "when": "Sun 1:00pm",
@@ -615,7 +599,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "WSH",
+    "abbr": "WAS",
     "record": "5-6",
     "streak": 3,
     "rest": 6,
@@ -624,9 +608,9 @@
    },
    "price": 0.3665860103968184,
    "fpi": 0.4234379531574684,
-   "total": 45.5,
+   "total": 44.5,
    "moved": 3.0,
-   "toward": "WSH",
+   "toward": "WAS",
    "for": [],
    "against": [
     [
@@ -635,7 +619,7 @@
     ],
     [
      "line",
-     "line has moved 3 toward WSH"
+     "line has moved 3 toward WAS"
     ]
    ]
   },
@@ -656,8 +640,8 @@
       "name": "Tyler Shough",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-12-01",
-      "note": "Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports."
+      "date": "2026-12-02",
+      "note": "Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhill of NewOrleans.football reports."
      }
     ]
    },
@@ -669,10 +653,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.31120973253416895,
+   "price": 0.32471814186337733,
    "fpi": 0.3461419382555168,
    "total": 43.5,
-   "moved": 2.0,
+   "moved": 1.5,
    "toward": "GB",
    "for": [
     [
@@ -683,7 +667,7 @@
    "against": [
     [
      "injury",
-     "NO QB listed: Tyler Shough Out (2026-12-01)"
+     "NO QB listed: Tyler Shough Out (2026-12-02)"
     ],
     [
      "form",
@@ -691,7 +675,7 @@
     ],
     [
      "line",
-     "line has moved 2 toward GB"
+     "line has moved 1.5 toward GB"
     ]
    ]
   },
@@ -721,11 +705,18 @@
     },
     "qb_inj": [
      {
+      "name": "Mac Jones",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-02",
+      "note": "Jones (ankle) is expected to be limited in Wednesday's practice, Cam Inman of The San Jose Mercury News reports."
+     },
+     {
       "name": "Brock Purdy",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-11-30",
-      "note": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports."
+      "date": "2026-12-02",
+      "note": "Purdy (ankle) will take part in Wednesday's practice in a limited capacity, Matt Maiocco of NBC Sports Bay Area reports."
      }
     ]
    },
@@ -737,7 +728,7 @@
    "for": [
     [
      "quarterback",
-     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Brock Purdy Questionable (2026-11-30)"
+     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Mac Jones Questionable (2026-12-02), Brock Purdy Questionable (2026-12-02)"
     ]
    ],
    "against": [
@@ -772,8 +763,8 @@
       "name": "Justin Herbert",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-11-30",
-      "note": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports."
+      "date": "2026-12-02",
+      "note": "Herbert (concussion) will practice Wednesday, Noah Furtado of The Athletic reports."
      }
     ]
    },
@@ -785,10 +776,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.29795092300728476,
+   "price": 0.31120973253416895,
    "fpi": 0.26249191469580957,
    "total": 40.5,
-   "moved": 8.5,
+   "moved": 8.0,
    "toward": "TB",
    "for": [
     [
@@ -799,7 +790,7 @@
    "against": [
     [
      "quarterback",
-     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Questionable (2026-11-30)"
+     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Questionable (2026-12-02)"
     ]
    ]
   },
@@ -949,10 +940,10 @@
     },
     "qb_inj": []
    },
-   "price": 0.31120973253416895,
+   "price": 0.29795092300728476,
    "fpi": 0.326655715727902,
-   "total": 43.5,
-   "moved": 3.0,
+   "total": 44.5,
+   "moved": 3.5,
    "toward": "MIN",
    "for": [
     [
@@ -971,7 +962,7 @@
     ],
     [
      "line",
-     "line has moved 3 toward MIN"
+     "line has moved 3.5 toward MIN"
     ]
    ]
   },
@@ -1054,10 +1045,14 @@
    },
    "price": 0.4248920370873778,
    "fpi": 0.5580931297411279,
-   "total": 39.5,
+   "total": 38.5,
    "moved": 1.0,
    "toward": "HOU",
    "for": [
+    [
+     "style",
+     "total of 38.5: few possessions, less room for the better team"
+    ],
     [
      "line",
      "FPI makes PIT the favourite (56%)"
