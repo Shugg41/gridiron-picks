@@ -1,6 +1,6 @@
 {
  "week": 14,
- "made": "Mon Nov 30, 4:48PM ET",
+ "made": "Wed Dec 2, 8:08AM ET",
  "source": "the whole slate; this week's board is not loaded yet",
  "games": [
   {
@@ -26,8 +26,8 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.5559692705286917,
-   "total": 43.5,
+   "fpi": 0.5560590440306674,
+   "total": 42.5,
    "moved": 6.0,
    "toward": "KC",
    "for": [
@@ -71,7 +71,7 @@
    },
    "price": 0.20662668774682014,
    "fpi": 0.2300363107662422,
-   "total": 51.5,
+   "total": 50.5,
    "moved": 1.0,
    "toward": "LIB",
    "for": [],
@@ -104,10 +104,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.42786270766003587,
+   "price": 0.43978467981733405,
    "fpi": 0.37593225369298133,
    "total": 52.5,
-   "moved": 0.5,
+   "moved": 1.0,
    "toward": "LT",
    "for": [],
    "against": [
@@ -219,7 +219,7 @@
    },
    "price": 0.33569451200559874,
    "fpi": 0.27722975535877126,
-   "total": 40.5,
+   "total": 39.5,
    "moved": 0.5,
    "toward": "NDSU",
    "for": [
@@ -233,7 +233,7 @@
     ],
     [
      "style",
-     "total of 40.5: few possessions, less room for the better team"
+     "total of 39.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
@@ -267,7 +267,7 @@
    },
    "price": 0.41600623568032036,
    "fpi": 0.35844959114044295,
-   "total": 58.5,
+   "total": 56.5,
    "moved": 0.5,
    "toward": "MIA",
    "for": [
@@ -368,8 +368,8 @@
   },
   {
    "league": "CFB",
-   "away": "IU",
-   "home": "UCLA",
+   "away": "UCLA",
+   "home": "IU",
    "kickoff": "2026-12-06T01:00",
    "when": "Sat 8:00pm",
    "dog": {
@@ -388,27 +388,18 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.19808400351959682,
-   "fpi": 0.30364718204004365,
+   "price": 0.19808400351959676,
+   "fpi": 0.20352648375792481,
    "total": 38.5,
-   "moved": 2.5,
+   "moved": 25.5,
    "toward": "IU",
    "for": [
     [
      "style",
      "total of 38.5: few possessions, less room for the better team"
-    ],
-    [
-     "line",
-     "FPI gives UCLA 30%, the market 20%"
     ]
    ],
-   "against": [
-    [
-     "line",
-     "line has moved 2.5 toward IU"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "CFB",
@@ -436,11 +427,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.32471814186337733,
+   "price": 0.33569451200559874,
    "fpi": 0.5066245552193303,
    "total": 54.5,
-   "moved": null,
-   "toward": null,
+   "moved": 0.5,
+   "toward": "UNT",
    "for": [
     [
      "line",
@@ -477,8 +468,8 @@
     "qb_inj": []
    },
    "price": 0.33846111951068963,
-   "fpi": 0.27886648858334095,
-   "total": 52.5,
+   "fpi": 0.27909559851567,
+   "total": 54.5,
    "moved": 2.0,
    "toward": "DET",
    "for": [],
@@ -524,8 +515,8 @@
     ]
    },
    "price": 0.3954463718532454,
-   "fpi": 0.4854055960861261,
-   "total": 47.5,
+   "fpi": 0.4865835623382053,
+   "total": 45.5,
    "moved": 1.0,
    "toward": "CHI",
    "for": [
@@ -565,9 +556,9 @@
      {
       "name": "Deshaun Watson",
       "pos": "QB",
-      "status": "Out",
-      "date": "2026-11-30",
-      "note": "Watson will undergo season-ending surgery to repair a fractured left tibial plateau and lateral ligaments, Kelsey Russo of the Browns' official site reports."
+      "status": "Injured Reserve",
+      "date": "2026-12-01",
+      "note": "The Browns placed Watson (knee) on injured reserve Tuesday."
      }
     ]
    },
@@ -583,14 +574,14 @@
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-11-30",
-      "note": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\"following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports."
+      "note": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\" following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports."
      }
     ]
    },
-   "price": 0.29795092300728476,
-   "fpi": 0.21372563684837098,
+   "price": 0.31120973253416895,
+   "fpi": 0.21511799757028005,
    "total": 42.5,
-   "moved": 2.5,
+   "moved": 2.0,
    "toward": "CIN",
    "for": [
     [
@@ -601,11 +592,11 @@
    "against": [
     [
      "injury",
-     "CLE QB listed: Deshaun Watson Out (2026-11-30)"
+     "CLE QB listed: Deshaun Watson Injured Reserve (2026-12-01)"
     ],
     [
      "line",
-     "line has moved 2.5 toward CIN"
+     "line has moved 2 toward CIN"
     ]
    ]
   },
@@ -631,17 +622,12 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.33846111951068963,
-   "fpi": 0.42317098921300095,
-   "total": 48.5,
-   "moved": 4.0,
+   "price": 0.3665860103968184,
+   "fpi": 0.4234379531574684,
+   "total": 45.5,
+   "moved": 3.0,
    "toward": "WSH",
-   "for": [
-    [
-     "line",
-     "FPI gives TEN 42%, the market 34%"
-    ]
-   ],
+   "for": [],
    "against": [
     [
      "form",
@@ -649,7 +635,7 @@
     ],
     [
      "line",
-     "line has moved 4 toward WSH"
+     "line has moved 3 toward WSH"
     ]
    ]
   },
@@ -669,9 +655,9 @@
      {
       "name": "Tyler Shough",
       "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-11-30",
-      "note": "Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengals, Matthew Paras of The New Orleans Times-Picayune reports. \"We should know in the next day or so,\" Moore said."
+      "status": "Out",
+      "date": "2026-12-01",
+      "note": "Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports."
      }
     ]
    },
@@ -683,25 +669,21 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.29795092300728476,
-   "fpi": 0.4258124971120053,
-   "total": 44.5,
-   "moved": 2.5,
+   "price": 0.31120973253416895,
+   "fpi": 0.3461419382555168,
+   "total": 43.5,
+   "moved": 2.0,
    "toward": "GB",
    "for": [
     [
      "form",
      "GB have lost 2 straight"
-    ],
-    [
-     "line",
-     "FPI gives NO 43%, the market 30%"
     ]
    ],
    "against": [
     [
      "injury",
-     "NO QB listed: Tyler Shough Questionable (2026-11-30)"
+     "NO QB listed: Tyler Shough Out (2026-12-01)"
     ],
     [
      "form",
@@ -709,7 +691,7 @@
     ],
     [
      "line",
-     "line has moved 2.5 toward GB"
+     "line has moved 2 toward GB"
     ]
    ]
   },
@@ -741,21 +723,21 @@
      {
       "name": "Brock Purdy",
       "pos": "QB",
-      "status": "Out",
+      "status": "Questionable",
       "date": "2026-11-30",
       "note": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports."
      }
     ]
    },
-   "price": 0.32471814186337733,
-   "fpi": 0.3402641130616215,
+   "price": 0.31120973253416895,
+   "fpi": 0.3392928133599126,
    "total": 45.5,
-   "moved": 3.0,
+   "moved": 3.5,
    "toward": "SF",
    "for": [
     [
      "quarterback",
-     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Brock Purdy Out (2026-11-30)"
+     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Brock Purdy Questionable (2026-11-30)"
     ]
    ],
    "against": [
@@ -765,7 +747,7 @@
     ],
     [
      "line",
-     "line has moved 3 toward SF"
+     "line has moved 3.5 toward SF"
     ]
    ]
   },
@@ -789,35 +771,35 @@
      {
       "name": "Justin Herbert",
       "pos": "QB",
-      "status": "Out",
+      "status": "Questionable",
       "date": "2026-11-30",
-      "note": "out"
+      "note": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports."
      }
     ]
    },
    "fav": {
     "abbr": "TB",
-    "record": "3-7",
-    "streak": -2,
+    "record": "3-8",
+    "streak": -3,
     "rest": 5,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.31120973253416895,
-   "fpi": 0.24724598005489928,
+   "price": 0.29795092300728476,
+   "fpi": 0.26249191469580957,
    "total": 40.5,
-   "moved": 8.0,
+   "moved": 8.5,
    "toward": "TB",
    "for": [
     [
      "form",
-     "TB have lost 2 straight"
+     "TB have lost 3 straight"
     ]
    ],
    "against": [
     [
      "quarterback",
-     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Out (2026-11-30)"
+     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Questionable (2026-11-30)"
     ]
    ]
   },
@@ -855,15 +837,15 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.13599641509479998,
-   "fpi": 0.10388934948473794,
-   "total": 35.5,
-   "moved": 5.0,
+   "price": 0.10564977366685535,
+   "fpi": 0.1032074941853488,
+   "total": 36.5,
+   "moved": 7.0,
    "toward": "DEN",
    "for": [
     [
      "style",
-     "total of 35.5: few possessions, less room for the better team"
+     "total of 36.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
@@ -877,7 +859,7 @@
     ],
     [
      "line",
-     "line has moved 5 toward DEN"
+     "line has moved 7 toward DEN"
     ]
    ]
   },
@@ -905,25 +887,25 @@
     "streak": 2,
     "rest": 9,
     "qb": {
-     "now": "Joe Milton",
+     "now": "Joe Milton III",
      "leader": "Jalen Hurts",
      "settled": true
     },
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.3925605541264286,
-   "total": 37.5,
+   "fpi": 0.42801135004416313,
+   "total": 38.5,
    "moved": 4.0,
    "toward": "ARI",
    "for": [
     [
      "quarterback",
-     "PHI are on Joe Milton, not season leader Jalen Hurts (at least two games running)"
+     "PHI are on Joe Milton III, not season leader Jalen Hurts (at least two games running)"
     ],
     [
      "style",
-     "total of 37.5: few possessions, less room for the better team"
+     "total of 38.5: few possessions, less room for the better team"
     ],
     [
      "line",
@@ -949,8 +931,8 @@
    "when": "Sun 4:25pm",
    "dog": {
     "abbr": "CAR",
-    "record": "5-5",
-    "streak": 2,
+    "record": "6-5",
+    "streak": 3,
     "rest": 5,
     "qb": null,
     "qb_inj": []
@@ -968,14 +950,18 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.30976550006630876,
-   "total": 42.5,
+   "fpi": 0.326655715727902,
+   "total": 43.5,
    "moved": 3.0,
    "toward": "MIN",
    "for": [
     [
      "quarterback",
      "MIN are on Kirk Cousins, not season leader Kyler Murray (at least two games running)"
+    ],
+    [
+     "form",
+     "CAR have won 3 straight"
     ]
    ],
    "against": [
@@ -1024,7 +1010,7 @@
     "qb_inj": []
    },
    "price": 0.235855796216213,
-   "fpi": 0.26365383765665606,
+   "fpi": 0.263307458761753,
    "total": 42.5,
    "moved": 11.0,
    "toward": "BUF",
@@ -1066,10 +1052,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4101058393642264,
-   "fpi": 0.5588106795956821,
-   "total": 40.5,
-   "moved": 1.5,
+   "price": 0.4248920370873778,
+   "fpi": 0.5580931297411279,
+   "total": 39.5,
+   "moved": 1.0,
    "toward": "HOU",
    "for": [
     [
@@ -1081,10 +1067,6 @@
     [
      "quarterback",
      "PIT are on Mason Rudolph, not season leader Aaron Rodgers (new last week)"
-    ],
-    [
-     "line",
-     "line has moved 1.5 toward HOU"
     ]
    ]
   },
@@ -1111,7 +1093,7 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.40358020656924554,
+   "fpi": 0.403609542673224,
    "total": 51.5,
    "moved": 2.0,
    "toward": "SEA",
