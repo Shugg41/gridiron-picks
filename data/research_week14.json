@@ -1,6 +1,6 @@
 {
  "week": 14,
- "made": "Wed Dec 2, 5:14PM ET",
+ "made": "Thu Dec 3, 3:11PM ET",
  "source": "the 24 games on the week 14 board",
  "games": [
   {
@@ -25,10 +25,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873778,
+   "price": 0.4547630300184792,
    "fpi": 0.5560590440306674,
-   "total": 42.5,
-   "moved": 6.0,
+   "total": 43.5,
+   "moved": 5.0,
    "toward": "KC",
    "for": [
     [
@@ -43,7 +43,7 @@
    "against": [
     [
      "line",
-     "line has moved 6 toward KC"
+     "line has moved 5 toward KC"
     ]
    ]
   },
@@ -71,7 +71,7 @@
    },
    "price": 0.20662668774682014,
    "fpi": 0.2300363107662422,
-   "total": 50.5,
+   "total": 51.5,
    "moved": 1.0,
    "toward": "LIB",
    "for": [],
@@ -104,10 +104,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.43978467981733405,
+   "price": 0.42786270766003587,
    "fpi": 0.37593225369298133,
    "total": 51.5,
-   "moved": 1.0,
+   "moved": 0.5,
    "toward": "LT",
    "for": [],
    "against": [
@@ -179,13 +179,18 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.15865525393145707,
+   "price": 0.14443448356198263,
    "fpi": 0.12999299515589857,
    "total": 57.5,
-   "moved": 1.0,
+   "moved": 2.0,
    "toward": "BSU",
    "for": [],
-   "against": []
+   "against": [
+    [
+     "line",
+     "line has moved 2 toward BSU"
+    ]
+   ]
   },
   {
    "league": "CFB",
@@ -217,11 +222,11 @@
     },
     "qb_inj": []
    },
-   "price": 0.33569451200559874,
+   "price": 0.28238952631152436,
    "fpi": 0.27722975535877126,
    "total": 39.5,
-   "moved": 0.5,
-   "toward": "NDSU",
+   "moved": 2.0,
+   "toward": "UNM",
    "for": [
     [
      "quarterback",
@@ -240,6 +245,10 @@
     [
      "quarterback",
      "NDSU are on Preston Brown, not season leader Nathan Hayes (new last week)"
+    ],
+    [
+     "line",
+     "line has moved 2 toward UNM"
     ]
    ]
   },
@@ -267,7 +276,7 @@
    },
    "price": 0.42786270766003587,
    "fpi": 0.35844959114044295,
-   "total": 56.5,
+   "total": 57.5,
    "moved": null,
    "toward": null,
    "for": [
@@ -348,11 +357,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.28238952631152436,
+   "price": 0.3032235733700106,
    "fpi": 0.32493622434683833,
-   "total": 44.5,
-   "moved": null,
-   "toward": null,
+   "total": 43.5,
+   "moved": 1.0,
+   "toward": "TEX",
    "for": [
     [
      "form",
@@ -508,7 +517,7 @@
    },
    "price": 0.4101058393642264,
    "fpi": 0.4865835623382053,
-   "total": 45.5,
+   "total": 44.5,
    "moved": 0.5,
    "toward": "CHI",
    "for": [
@@ -557,8 +566,8 @@
       "name": "Joe Burrow",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-02",
-      "note": "Burrow (ankle) was listed as a limited participant on Wednesday's practice report, Ben Baby of ESPN.com reports."
+      "date": "2026-12-03",
+      "note": "Burrow was on the field for the media-access portion of Thursday's practice and wasn't seen with any extra tape to support his injured left ankle, Mike Petraglia of CLNSCincy.com reports."
      }
     ]
    },
@@ -570,7 +579,7 @@
    "for": [
     [
      "injury",
-     "CIN QB listed: Joe Burrow Questionable (2026-12-02)"
+     "CIN QB listed: Joe Burrow Questionable (2026-12-03)"
     ]
    ],
    "against": [
@@ -606,10 +615,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3665860103968184,
+   "price": 0.3954463718532454,
    "fpi": 0.4234379531574684,
-   "total": 44.5,
-   "moved": 3.0,
+   "total": 43.5,
+   "moved": 2.0,
    "toward": "WAS",
    "for": [],
    "against": [
@@ -619,7 +628,7 @@
     ],
     [
      "line",
-     "line has moved 3 toward WAS"
+     "line has moved 2 toward WAS"
     ]
    ]
   },
@@ -653,10 +662,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.32471814186337733,
+   "price": 0.33846111951068963,
    "fpi": 0.3461419382555168,
    "total": 43.5,
-   "moved": 1.5,
+   "moved": 1.0,
    "toward": "GB",
    "for": [
     [
@@ -672,10 +681,6 @@
     [
      "form",
      "NO have lost 3 straight"
-    ],
-    [
-     "line",
-     "line has moved 1.5 toward GB"
     ]
    ]
   },
@@ -705,30 +710,30 @@
     },
     "qb_inj": [
      {
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-03",
+      "note": "GM John Lynch said Thursday that Purdy will start against the Giants on Sunday \"if he passes all his markers, and yesterday was a step in the right direction,\" David Lombardi of the San Francisco Standard reports."
+     },
+     {
       "name": "Mac Jones",
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-12-02",
       "note": "Jones (ankle) is expected to be limited in Wednesday's practice, Cam Inman of The San Jose Mercury News reports."
-     },
-     {
-      "name": "Brock Purdy",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-02",
-      "note": "Purdy (ankle) will take part in Wednesday's practice in a limited capacity, Matt Maiocco of NBC Sports Bay Area reports."
      }
     ]
    },
    "price": 0.31120973253416895,
    "fpi": 0.3392928133599126,
-   "total": 45.5,
+   "total": 46.5,
    "moved": 3.5,
    "toward": "SF",
    "for": [
     [
      "quarterback",
-     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Mac Jones Questionable (2026-12-02), Brock Purdy Questionable (2026-12-02)"
+     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Brock Purdy Questionable (2026-12-03), Mac Jones Questionable (2026-12-02)"
     ]
    ],
    "against": [
@@ -764,7 +769,7 @@
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-12-02",
-      "note": "Herbert (concussion) will practice Wednesday, Noah Furtado of The Athletic reports."
+      "note": "Herbert (concussion) was listed as a limited participant in Wednesday's practice."
      }
     ]
    },
@@ -776,10 +781,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.31120973253416895,
+   "price": 0.32471814186337733,
    "fpi": 0.26249191469580957,
    "total": 40.5,
-   "moved": 8.0,
+   "moved": 7.5,
    "toward": "TB",
    "for": [
     [
@@ -885,7 +890,7 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.42801135004416313,
+   "fpi": 0.44438985215307775,
    "total": 38.5,
    "moved": 4.0,
    "toward": "ARI",
@@ -1000,10 +1005,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.235855796216213,
+   "price": 0.2598073675968221,
    "fpi": 0.263307458761753,
-   "total": 42.5,
-   "moved": 11.0,
+   "total": 44.5,
+   "moved": 10.0,
    "toward": "BUF",
    "for": [],
    "against": [
@@ -1045,13 +1050,13 @@
    },
    "price": 0.4248920370873778,
    "fpi": 0.5580931297411279,
-   "total": 38.5,
+   "total": 37.5,
    "moved": 1.0,
    "toward": "HOU",
    "for": [
     [
      "style",
-     "total of 38.5: few possessions, less room for the better team"
+     "total of 37.5: few possessions, less room for the better team"
     ],
     [
      "line",
