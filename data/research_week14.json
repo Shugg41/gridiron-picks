@@ -1,6 +1,6 @@
 {
  "week": 14,
- "made": "Thu Dec 3, 3:11PM ET",
+ "made": "Fri Dec 4, 5:39AM ET",
  "source": "the 24 games on the week 14 board",
  "games": [
   {
@@ -15,7 +15,15 @@
     "streak": 5,
     "rest": 8,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Matthew Stafford",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-04",
+      "note": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orange County Register reports."
+     }
+    ]
    },
    "fav": {
     "abbr": "KC",
@@ -26,7 +34,7 @@
     "qb_inj": []
    },
    "price": 0.4547630300184792,
-   "fpi": 0.5560590440306674,
+   "fpi": 0.5420525420115605,
    "total": 43.5,
    "moved": 5.0,
    "toward": "KC",
@@ -37,10 +45,14 @@
     ],
     [
      "line",
-     "FPI makes LA the favourite (56%)"
+     "FPI makes LA the favourite (54%)"
     ]
    ],
    "against": [
+    [
+     "injury",
+     "LA QB listed: Matthew Stafford Questionable (2026-12-04)"
+    ],
     [
      "line",
      "line has moved 5 toward KC"
@@ -69,11 +81,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.20662668774682014,
+   "price": 0.22435249875681773,
    "fpi": 0.2300363107662422,
-   "total": 51.5,
-   "moved": 1.0,
-   "toward": "LIB",
+   "total": 50.5,
+   "moved": null,
+   "toward": null,
    "for": [],
    "against": [
     [
@@ -357,15 +369,19 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3032235733700106,
+   "price": 0.32471814186337733,
    "fpi": 0.32493622434683833,
    "total": 43.5,
-   "moved": 1.0,
+   "moved": 2.0,
    "toward": "TEX",
    "for": [
     [
      "form",
      "TEX have won 6 straight"
+    ],
+    [
+     "line",
+     "line has moved 2 toward TEX"
     ]
    ],
    "against": [
@@ -436,12 +452,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3468128925152081,
+   "price": 0.3925314342737797,
    "fpi": 0.5066245552193303,
-   "total": 54.5,
-   "moved": 1.0,
+   "total": 56.5,
+   "moved": 3.0,
    "toward": "UNT",
    "for": [
+    [
+     "line",
+     "line has moved 3 toward UNT"
+    ],
     [
      "line",
      "FPI makes UNT the favourite (51%)"
@@ -477,7 +497,7 @@
     "qb_inj": []
    },
    "price": 0.33846111951068963,
-   "fpi": 0.27909559851567,
+   "fpi": 0.28172413158760723,
    "total": 54.5,
    "moved": 2.0,
    "toward": "DET",
@@ -516,7 +536,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.4865835623382053,
+   "fpi": 0.47402668218229005,
    "total": 44.5,
    "moved": 0.5,
    "toward": "CHI",
@@ -561,27 +581,14 @@
     "streak": 1,
     "rest": 7,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-03",
-      "note": "Burrow was on the field for the media-access portion of Thursday's practice and wasn't seen with any extra tape to support his injured left ankle, Mike Petraglia of CLNSCincy.com reports."
-     }
-    ]
+    "qb_inj": []
    },
    "price": 0.29795092300728476,
-   "fpi": 0.21511799757028005,
+   "fpi": 0.21487450820411536,
    "total": 42.5,
    "moved": 2.5,
    "toward": "CIN",
-   "for": [
-    [
-     "injury",
-     "CIN QB listed: Joe Burrow Questionable (2026-12-03)"
-    ]
-   ],
+   "for": [],
    "against": [
     [
      "injury",
@@ -616,7 +623,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.4234379531574684,
+   "fpi": 0.42417970373590985,
    "total": 43.5,
    "moved": 2.0,
    "toward": "WAS",
@@ -663,7 +670,7 @@
     "qb_inj": []
    },
    "price": 0.33846111951068963,
-   "fpi": 0.3461419382555168,
+   "fpi": 0.34793221701100974,
    "total": 43.5,
    "moved": 1.0,
    "toward": "GB",
@@ -710,30 +717,30 @@
     },
     "qb_inj": [
      {
+      "name": "Mac Jones",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-03",
+      "note": "Jones (ankle) was a limited participant in Thursday's practice."
+     },
+     {
       "name": "Brock Purdy",
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-12-03",
-      "note": "GM John Lynch said Thursday that Purdy will start against the Giants on Sunday \"if he passes all his markers, and yesterday was a step in the right direction,\" David Lombardi of the San Francisco Standard reports."
-     },
-     {
-      "name": "Mac Jones",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-02",
-      "note": "Jones (ankle) is expected to be limited in Wednesday's practice, Cam Inman of The San Jose Mercury News reports."
+      "note": "Purdy (ankle) was listed as a limited participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports."
      }
     ]
    },
    "price": 0.31120973253416895,
-   "fpi": 0.3392928133599126,
+   "fpi": 0.34084740251947276,
    "total": 46.5,
    "moved": 3.5,
    "toward": "SF",
    "for": [
     [
      "quarterback",
-     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Brock Purdy Questionable (2026-12-03), Mac Jones Questionable (2026-12-02)"
+     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Mac Jones Questionable (2026-12-03), Brock Purdy Questionable (2026-12-03)"
     ]
    ],
    "against": [
@@ -768,8 +775,8 @@
       "name": "Justin Herbert",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-02",
-      "note": "Herbert (concussion) was listed as a limited participant in Wednesday's practice."
+      "date": "2026-12-03",
+      "note": "Herbert (concussion) was listed as a full participant in Thursday's practice."
      }
     ]
    },
@@ -782,8 +789,8 @@
     "qb_inj": []
    },
    "price": 0.32471814186337733,
-   "fpi": 0.26249191469580957,
-   "total": 40.5,
+   "fpi": 0.2591445839505967,
+   "total": 41.5,
    "moved": 7.5,
    "toward": "TB",
    "for": [
@@ -795,7 +802,7 @@
    "against": [
     [
      "quarterback",
-     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Questionable (2026-12-02)"
+     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Questionable (2026-12-03)"
     ]
    ]
   },
@@ -834,7 +841,7 @@
     "qb_inj": []
    },
    "price": 0.10564977366685535,
-   "fpi": 0.1032074941853488,
+   "fpi": 0.10309869960004892,
    "total": 36.5,
    "moved": 7.0,
    "toward": "DEN",
@@ -890,7 +897,7 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.44438985215307775,
+   "fpi": 0.43864956601394367,
    "total": 38.5,
    "moved": 4.0,
    "toward": "ARI",
@@ -946,7 +953,7 @@
     "qb_inj": []
    },
    "price": 0.29795092300728476,
-   "fpi": 0.326655715727902,
+   "fpi": 0.33013317688143173,
    "total": 44.5,
    "moved": 3.5,
    "toward": "MIN",
@@ -1006,7 +1013,7 @@
     "qb_inj": []
    },
    "price": 0.2598073675968221,
-   "fpi": 0.263307458761753,
+   "fpi": 0.26367858789814025,
    "total": 44.5,
    "moved": 10.0,
    "toward": "BUF",
@@ -1049,7 +1056,7 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.5580931297411279,
+   "fpi": 0.5564779489330248,
    "total": 37.5,
    "moved": 1.0,
    "toward": "HOU",
@@ -1093,7 +1100,7 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.403609542673224,
+   "fpi": 0.4021434051017445,
    "total": 51.5,
    "moved": 2.0,
    "toward": "SEA",

@@ -1,6 +1,6 @@
 # Week 14 research
 
-Built Thu Dec 3, 3:11PM ET from ESPN data (the 24 games on the week 14 board). 24 games read, 4 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Fri Dec 4, 5:39AM ET from ESPN data (the 24 games on the week 14 board). 24 games read, 4 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -21,12 +21,12 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - *against* (quarterback): ARI are on Josh Johnson, not season leader Gardner Minshew II (at least two games running)
 - *against* (form): ARI have lost 4 straight
 
-### LA over KC — 45% · KC @ LA · Thu 8:15pm
-- LA: 7-4, won 5 straight, last: beat GB 26-13
-- KC: 8-3, last: lost to BUF 10-13
-- **for** (form): LA have won 5 straight
-- **for** (line): FPI makes LA the favourite (56%)
-- *against* (line): line has moved 5 toward KC
+### TEX over UGA — 32% · TEX @ UGA · Sat 4:00pm
+- TEX: 10-2, won 6 straight, last: beat TA&M 16-6
+- UGA: 11-1, won 5 straight, last: beat GT 63-0
+- **for** (form): TEX have won 6 straight
+- **for** (line): line has moved 2 toward TEX
+- *against* (form): UGA have won 5 straight
 
 ### DAL over SEA — 31% · DAL @ SEA · Mon 8:15pm
 - DAL: 5-7, last: lost to PHI 38-39
@@ -39,24 +39,24 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 
 | game | when | favourite | dog % | total | move | for | against |
 |---|---|---|---|---|---|---|---|
-| KC @ LA | Thu 8:15pm | KC | 45% | 43.5 | 5 to KC | 2 | 1 |
-| JVST @ LIB | Fri 6:00pm | LIB | 21% | 51.5 | 1 to LIB | 0 | 1 |
+| KC @ LA | Thu 8:15pm | KC | 45% | 43.5 | 5 to KC | 2 | 2 |
+| JVST @ LIB | Fri 6:00pm | LIB | 22% | 50.5 |  | 0 | 1 |
 | LT @ GASO | Fri 7:00pm | GASO | 43% | 51.5 | 0.5 to LT | 0 | 1 |
 | TTU @ UTAH | Fri 8:00pm | UTAH | 44% | 61.5 |  | 1 | 1 |
 | SDSU @ BSU | Fri 8:00pm | BSU | 14% | 57.5 | 2 to BSU | 0 | 1 |
 | NDSU @ UNM | Fri 9:00pm | UNM | 28% | 39.5 | 2 to UNM | 3 | 2 |
 | WAKE @ MIA | Sat 12:00pm | MIA | 43% | 57.5 |  | 2 | 0 |
 | TOL @ BUFF | Sat 12:00pm | TOL | 32% | 49.5 | 1.5 to TOL | 1 | 2 |
-| TEX @ UGA | Sat 4:00pm | UGA | 30% | 43.5 | 1 to TEX | 1 | 1 |
+| TEX @ UGA | Sat 4:00pm | UGA | 32% | 43.5 | 2 to TEX | 2 | 1 |
 | UCLA @ IND | Sat 8:00pm | IND | 20% | 38.5 | 25.5 to IND | 1 | 0 |
-| UNT @ UTSA | Sat 8:00pm | UTSA | 35% | 54.5 | 1 to UNT | 1 | 1 |
+| UNT @ UTSA | Sat 8:00pm | UTSA | 39% | 56.5 | 3 to UNT | 2 | 1 |
 | DET @ ATL | Sun 1:00pm | DET | 34% | 54.5 | 2 to DET | 0 | 2 |
 | JAC @ CHI | Sun 1:00pm | CHI | 41% | 44.5 | 0.5 to CHI | 1 | 1 |
-| CIN @ CLE | Sun 1:00pm | CIN | 30% | 42.5 | 2.5 to CIN | 1 | 2 |
+| CIN @ CLE | Sun 1:00pm | CIN | 30% | 42.5 | 2.5 to CIN | 0 | 2 |
 | WAS @ TEN | Sun 1:00pm | WAS | 40% | 43.5 | 2 to WAS | 0 | 2 |
 | GB @ NO | Sun 1:00pm | GB | 34% | 43.5 | 1 to GB | 1 | 2 |
 | SF @ NYG | Sun 1:00pm | SF | 31% | 46.5 | 3.5 to SF | 1 | 2 |
-| LAC @ TB | Sun 1:00pm | TB | 32% | 40.5 | 7.5 to TB | 1 | 1 |
+| LAC @ TB | Sun 1:00pm | TB | 32% | 41.5 | 7.5 to TB | 1 | 1 |
 | MIA @ DEN | Sun 4:05pm | DEN | 11% | 36.5 | 7 to DEN | 1 | 3 |
 | PHI @ ARI | Sun 4:05pm | PHI | 37% | 38.5 | 4 to ARI | 3 | 2 |
 | CAR @ MIN | Sun 4:25pm | MIN | 30% | 44.5 | 3.5 to MIN | 2 | 2 |
