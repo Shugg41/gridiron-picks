@@ -1,6 +1,6 @@
 {
  "week": 14,
- "made": "Fri Dec 4, 9:55PM ET",
+ "made": "Sat Dec 5, 8:57AM ET",
  "source": "the 24 games on the week 14 board",
  "games": [
   {
@@ -34,7 +34,7 @@
     "qb_inj": []
    },
    "price": 0.4547630300184792,
-   "fpi": 0.5420525420115605,
+   "fpi": 0.5431644049323819,
    "total": 43.5,
    "moved": 5.0,
    "toward": "KC",
@@ -61,41 +61,6 @@
   },
   {
    "league": "CFB",
-   "away": "LT",
-   "home": "GASO",
-   "kickoff": "2026-12-05T00:00",
-   "when": "Fri 7:00pm",
-   "dog": {
-    "abbr": "LT",
-    "record": "9-3",
-    "streak": -1,
-    "rest": 6,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "GASO",
-    "record": "8-4",
-    "streak": 6,
-    "rest": 6,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.41600623568032036,
-   "fpi": 0.37593225369298133,
-   "total": 50.5,
-   "moved": null,
-   "toward": null,
-   "for": [],
-   "against": [
-    [
-     "form",
-     "GASO have won 6 straight"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
    "away": "TTU",
    "home": "UTAH",
    "kickoff": "2026-12-05T01:00",
@@ -117,7 +82,7 @@
     "qb_inj": []
    },
    "price": 0.46378241330310566,
-   "fpi": 0.38630228353557106,
+   "fpi": 0.40676336434185334,
    "total": 62.5,
    "moved": 1.0,
    "toward": "TTU",
@@ -131,6 +96,76 @@
     [
      "form",
      "UTAH have won 12 straight"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "JVST",
+   "home": "LIB",
+   "kickoff": "2026-12-04T23:00",
+   "when": "Fri 6:00pm",
+   "dog": {
+    "abbr": "JVST",
+    "record": "9-3",
+    "streak": 2,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "LIB",
+    "record": "11-1",
+    "streak": 11,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.20662668774682014,
+   "fpi": 0.2668115518066786,
+   "total": 50.5,
+   "moved": 1.0,
+   "toward": "LIB",
+   "for": [],
+   "against": [
+    [
+     "form",
+     "LIB have won 11 straight"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "LT",
+   "home": "GASO",
+   "kickoff": "2026-12-05T00:00",
+   "when": "Fri 7:00pm",
+   "dog": {
+    "abbr": "LT",
+    "record": "9-3",
+    "streak": -1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "GASO",
+    "record": "8-4",
+    "streak": 6,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.41600623568032036,
+   "fpi": 0.3175771000182783,
+   "total": 50.5,
+   "moved": null,
+   "toward": null,
+   "for": [],
+   "against": [
+    [
+     "form",
+     "GASO have won 6 straight"
     ]
    ]
   },
@@ -157,7 +192,7 @@
     "qb_inj": []
    },
    "price": 0.14443448356198263,
-   "fpi": 0.12999299515589857,
+   "fpi": 0.14012507376064343,
    "total": 55.5,
    "moved": 2.0,
    "toward": "BSU",
@@ -196,7 +231,7 @@
     "qb_inj": []
    },
    "price": 0.28238952631152436,
-   "fpi": 0.27722975535877126,
+   "fpi": 0.3161525778924398,
    "total": 37.5,
    "moved": 2.0,
    "toward": "UNM",
@@ -223,41 +258,6 @@
   },
   {
    "league": "CFB",
-   "away": "JVST",
-   "home": "LIB",
-   "kickoff": "2026-12-04T23:00",
-   "when": "Fri 6:00pm",
-   "dog": {
-    "abbr": "JVST",
-    "record": "9-3",
-    "streak": 2,
-    "rest": 6,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "LIB",
-    "record": "11-1",
-    "streak": 11,
-    "rest": 6,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.20662668774682014,
-   "fpi": 0.2300363107662422,
-   "total": 50.5,
-   "moved": 1.0,
-   "toward": "LIB",
-   "for": [],
-   "against": [
-    [
-     "form",
-     "LIB have won 11 straight"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
    "away": "WAKE",
    "home": "MIA",
    "kickoff": "2026-12-05T17:00",
@@ -279,8 +279,8 @@
     "qb_inj": []
    },
    "price": 0.42786270766003587,
-   "fpi": 0.35844959114044295,
-   "total": 57.5,
+   "fpi": 0.3584269514676953,
+   "total": 58.5,
    "moved": null,
    "toward": null,
    "for": [
@@ -318,8 +318,8 @@
     "qb_inj": []
    },
    "price": 0.32471814186337733,
-   "fpi": 0.3863950452505115,
-   "total": 49.5,
+   "fpi": 0.3856067781432192,
+   "total": 48.5,
    "moved": 1.5,
    "toward": "TOL",
    "for": [
@@ -361,19 +361,15 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.32471814186337733,
-   "fpi": 0.32493622434683833,
+   "price": 0.3032235733700106,
+   "fpi": 0.3247399474096425,
    "total": 43.5,
-   "moved": 2.0,
+   "moved": 1.0,
    "toward": "TEX",
    "for": [
     [
      "form",
      "TEX have won 6 straight"
-    ],
-    [
-     "line",
-     "line has moved 2 toward TEX"
     ]
    ],
    "against": [
@@ -406,7 +402,7 @@
     "qb_inj": []
    },
    "price": 0.19808400351959676,
-   "fpi": 0.20352648375792481,
+   "fpi": 0.20392106785681086,
    "total": 38.5,
    "moved": 25.5,
    "toward": "IND",
@@ -445,7 +441,7 @@
     "qb_inj": []
    },
    "price": 0.3925314342737797,
-   "fpi": 0.5066245552193303,
+   "fpi": 0.506793779523887,
    "total": 57.5,
    "moved": 3.0,
    "toward": "UNT",
@@ -738,26 +734,26 @@
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-12-05",
-      "note": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear."
+      "note": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear and Jones (ankle) an option to start in Week 13."
      },
      {
       "name": "Brock Purdy",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-05",
-      "note": "Purdy won't travel with the 49ers ahead of Sunday's game at the Giants and now is listed as questionable for that matchup due to personal reasons, Matt Barrows of The Athletic reports."
+      "date": "2026-12-04",
+      "note": "Head coach Kyle Shanahan said Friday that Purdy (ankle) will start Sunday's game at the Giants, Matt Barrows of The Athletic reports."
      }
     ]
    },
    "price": 0.31120973253416895,
    "fpi": 0.34084740251947276,
-   "total": 45.5,
+   "total": 46.5,
    "moved": 3.5,
    "toward": "SF",
    "for": [
     [
      "quarterback",
-     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Mac Jones Questionable (2026-12-05), Brock Purdy Questionable (2026-12-05)"
+     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Mac Jones Questionable (2026-12-05), Brock Purdy Questionable (2026-12-04)"
     ]
    ],
    "against": [
