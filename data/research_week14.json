@@ -1,6 +1,6 @@
 {
  "week": 14,
- "made": "Fri Dec 4, 5:39AM ET",
+ "made": "Fri Dec 4, 9:55PM ET",
  "source": "the 24 games on the week 14 board",
  "games": [
   {
@@ -21,7 +21,7 @@
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-12-04",
-      "note": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orange County Register reports."
+      "note": "Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports."
      }
     ]
    },
@@ -61,41 +61,6 @@
   },
   {
    "league": "CFB",
-   "away": "JVST",
-   "home": "LIB",
-   "kickoff": "2026-12-04T23:00",
-   "when": "Fri 6:00pm",
-   "dog": {
-    "abbr": "JVST",
-    "record": "9-3",
-    "streak": 2,
-    "rest": 6,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "LIB",
-    "record": "11-1",
-    "streak": 11,
-    "rest": 6,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.22435249875681773,
-   "fpi": 0.2300363107662422,
-   "total": 50.5,
-   "moved": null,
-   "toward": null,
-   "for": [],
-   "against": [
-    [
-     "form",
-     "LIB have won 11 straight"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
    "away": "LT",
    "home": "GASO",
    "kickoff": "2026-12-05T00:00",
@@ -116,11 +81,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.42786270766003587,
+   "price": 0.41600623568032036,
    "fpi": 0.37593225369298133,
-   "total": 51.5,
-   "moved": 0.5,
-   "toward": "LT",
+   "total": 50.5,
+   "moved": null,
+   "toward": null,
    "for": [],
    "against": [
     [
@@ -151,11 +116,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.43978467981733405,
+   "price": 0.46378241330310566,
    "fpi": 0.38630228353557106,
-   "total": 61.5,
-   "moved": null,
-   "toward": null,
+   "total": 62.5,
+   "moved": 1.0,
+   "toward": "TTU",
    "for": [
     [
      "form",
@@ -193,7 +158,7 @@
    },
    "price": 0.14443448356198263,
    "fpi": 0.12999299515589857,
-   "total": 57.5,
+   "total": 55.5,
    "moved": 2.0,
    "toward": "BSU",
    "for": [],
@@ -227,30 +192,22 @@
     "record": "10-2",
     "streak": 2,
     "rest": 7,
-    "qb": {
-     "now": "Luke Moga",
-     "leader": "Toa Fa'avae",
-     "settled": true
-    },
+    "qb": null,
     "qb_inj": []
    },
    "price": 0.28238952631152436,
    "fpi": 0.27722975535877126,
-   "total": 39.5,
+   "total": 37.5,
    "moved": 2.0,
    "toward": "UNM",
    "for": [
-    [
-     "quarterback",
-     "UNM are on Luke Moga, not season leader Toa Fa'avae (at least two games running)"
-    ],
     [
      "form",
      "NDSU have won 4 straight"
     ],
     [
      "style",
-     "total of 39.5: few possessions, less room for the better team"
+     "total of 37.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
@@ -261,6 +218,41 @@
     [
      "line",
      "line has moved 2 toward UNM"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "JVST",
+   "home": "LIB",
+   "kickoff": "2026-12-04T23:00",
+   "when": "Fri 6:00pm",
+   "dog": {
+    "abbr": "JVST",
+    "record": "9-3",
+    "streak": 2,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "LIB",
+    "record": "11-1",
+    "streak": 11,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.20662668774682014,
+   "fpi": 0.2300363107662422,
+   "total": 50.5,
+   "moved": 1.0,
+   "toward": "LIB",
+   "for": [],
+   "against": [
+    [
+     "form",
+     "LIB have won 11 straight"
     ]
    ]
   },
@@ -454,7 +446,7 @@
    },
    "price": 0.3925314342737797,
    "fpi": 0.5066245552193303,
-   "total": 56.5,
+   "total": 57.5,
    "moved": 3.0,
    "toward": "UNT",
    "for": [
@@ -486,7 +478,15 @@
     "streak": -4,
     "rest": 7,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-04",
+      "note": "Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of ESPN.com reports."
+     }
+    ]
    },
    "fav": {
     "abbr": "DET",
@@ -496,20 +496,24 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.33846111951068963,
+   "price": 0.31120973253416895,
    "fpi": 0.28172413158760723,
-   "total": 54.5,
-   "moved": 2.0,
+   "total": 53.5,
+   "moved": 3.0,
    "toward": "DET",
    "for": [],
    "against": [
+    [
+     "injury",
+     "ATL QB listed: Michael Penix Jr. Questionable (2026-12-04)"
+    ],
     [
      "form",
      "ATL have lost 4 straight"
     ],
     [
      "line",
-     "line has moved 2 toward DET"
+     "line has moved 3 toward DET"
     ]
    ]
   },
@@ -537,7 +541,7 @@
    },
    "price": 0.4101058393642264,
    "fpi": 0.47402668218229005,
-   "total": 44.5,
+   "total": 43.5,
    "moved": 0.5,
    "toward": "CHI",
    "for": [
@@ -581,14 +585,27 @@
     "streak": 1,
     "rest": 7,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-04",
+      "note": "Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of the Bengals' official site reports."
+     }
+    ]
    },
    "price": 0.29795092300728476,
    "fpi": 0.21487450820411536,
-   "total": 42.5,
+   "total": 40.5,
    "moved": 2.5,
    "toward": "CIN",
-   "for": [],
+   "for": [
+    [
+     "injury",
+     "CIN QB listed: Joe Burrow Questionable (2026-12-04)"
+    ]
+   ],
    "against": [
     [
      "injury",
@@ -720,27 +737,27 @@
       "name": "Mac Jones",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-03",
-      "note": "Jones (ankle) was a limited participant in Thursday's practice."
+      "date": "2026-12-05",
+      "note": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear."
      },
      {
       "name": "Brock Purdy",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-03",
-      "note": "Purdy (ankle) was listed as a limited participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports."
+      "date": "2026-12-05",
+      "note": "Purdy won't travel with the 49ers ahead of Sunday's game at the Giants and now is listed as questionable for that matchup due to personal reasons, Matt Barrows of The Athletic reports."
      }
     ]
    },
    "price": 0.31120973253416895,
    "fpi": 0.34084740251947276,
-   "total": 46.5,
+   "total": 45.5,
    "moved": 3.5,
    "toward": "SF",
    "for": [
     [
      "quarterback",
-     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Mac Jones Questionable (2026-12-03), Brock Purdy Questionable (2026-12-03)"
+     "SF are on Mac Jones, not season leader Brock Purdy (new last week); listed: Mac Jones Questionable (2026-12-05), Brock Purdy Questionable (2026-12-05)"
     ]
    ],
    "against": [
@@ -775,8 +792,8 @@
       "name": "Justin Herbert",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-03",
-      "note": "Herbert (concussion) was listed as a full participant in Thursday's practice."
+      "date": "2026-12-04",
+      "note": "Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports."
      }
     ]
    },
@@ -802,7 +819,7 @@
    "against": [
     [
      "quarterback",
-     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Questionable (2026-12-03)"
+     "LAC are on DJ Uiagalelei, not season leader Justin Herbert (new last week); listed: Justin Herbert Questionable (2026-12-04)"
     ]
    ]
   },
@@ -827,8 +844,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-11-30",
-      "note": "Head coach Jeff Hafley said Monday that he's \"not sure\" whether Willis (groin/core) will be ready to return from IR when he's eligible to do so following Week 13 action, according to C. Isaiah Smalls II of the Miami Herald."
+      "date": "2026-12-04",
+      "note": "Head coach Jeff Hafley said Friday that Willis (groin/core) has had a good week, including a good day Thursday, but the Dolphins are still employing a wait-and-see approach with regard to the QB's chances of returning from IR when he's eligible to do so after Week 13, Travis Wingfield of the Dolphins' official site reports."
      }
     ]
    },
@@ -854,7 +871,7 @@
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-11-30)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-04)"
     ],
     [
      "form",
@@ -894,25 +911,33 @@
      "leader": "Jalen Hurts",
      "settled": true
     },
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Jalen Hurts",
+      "pos": "QB",
+      "status": "Injured Reserve",
+      "date": "2026-12-05",
+      "note": "The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report."
+     }
+    ]
    },
-   "price": 0.3665860103968184,
+   "price": 0.3954463718532454,
    "fpi": 0.43864956601394367,
-   "total": 38.5,
-   "moved": 4.0,
+   "total": 37.5,
+   "moved": 5.0,
    "toward": "ARI",
    "for": [
     [
      "quarterback",
-     "PHI are on Joe Milton III, not season leader Jalen Hurts (at least two games running)"
+     "PHI are on Joe Milton III, not season leader Jalen Hurts (at least two games running); listed: Jalen Hurts Injured Reserve (2026-12-05)"
     ],
     [
      "style",
-     "total of 38.5: few possessions, less room for the better team"
+     "total of 37.5: few possessions, less room for the better team"
     ],
     [
      "line",
-     "line has moved 4 toward ARI"
+     "line has moved 5 toward ARI"
     ]
    ],
    "against": [
@@ -1055,15 +1080,15 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873778,
+   "price": 0.4547630300184792,
    "fpi": 0.5564779489330248,
-   "total": 37.5,
-   "moved": 1.0,
-   "toward": "HOU",
+   "total": 36.5,
+   "moved": null,
+   "toward": null,
    "for": [
     [
      "style",
-     "total of 37.5: few possessions, less room for the better team"
+     "total of 36.5: few possessions, less room for the better team"
     ],
     [
      "line",
