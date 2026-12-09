@@ -1,7 +1,7 @@
 {
  "week": 15,
- "made": "Tue Dec 8, 8:20PM ET",
- "source": "the whole slate; this week's board is not loaded yet",
+ "made": "Wed Dec 9, 5:13PM ET",
+ "source": "the 16 games on the week 15 board",
  "games": [
   {
    "league": "NFL",
@@ -24,8 +24,8 @@
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-12-07",
-      "note": "out"
+      "date": "2026-12-09",
+      "note": "Patriots head coach Mike Vrabel said Wednesday that Maye (fibula) remains \"quite a ways away\" from playing in games, Chad Graff of The Athletic reports."
      }
     ]
    },
@@ -55,7 +55,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-07)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-09)"
     ]
    ]
   },
@@ -118,7 +118,15 @@
     "streak": -1,
     "rest": 7,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-09",
+      "note": "Burrow (ankle/ribs) was a limited participant in Wednesday's practice, Charlie Goldsmith of FOX19 reports."
+     }
+    ]
    },
    "fav": {
     "abbr": "KC",
@@ -130,7 +138,7 @@
    },
    "price": 0.4248920370873778,
    "fpi": 0.484257956498958,
-   "total": 47.5,
+   "total": 46.5,
    "moved": 4.0,
    "toward": "KC",
    "for": [
@@ -140,6 +148,10 @@
     ]
    ],
    "against": [
+    [
+     "injury",
+     "CIN QB listed: Joe Burrow Questionable (2026-12-09)"
+    ],
     [
      "line",
      "line has moved 4 toward KC"
@@ -162,9 +174,9 @@
      {
       "name": "Michael Penix Jr.",
       "pos": "QB",
-      "status": "Out",
-      "date": "2026-12-07",
-      "note": "Falcons head coach Kevin Stefanski said that Penix (shoulder) will be ruled out for Sunday's game against the Browns but was unwilling to speculate if the quarterback will miss additional contests beyond that, Marc Raimondi of ESPN.com reports. \"I'll just wait until I hear from the smart people,\" Stefanski said Monday."
+      "status": "Injured Reserve",
+      "date": "2026-12-09",
+      "note": "Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports."
      }
     ]
    },
@@ -178,35 +190,27 @@
      "leader": "Deshaun Watson",
      "settled": false
     },
-    "qb_inj": [
-     {
-      "name": "Deshaun Watson",
-      "pos": "QB",
-      "status": "Injured Reserve",
-      "date": "2026-12-06",
-      "note": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repair the torn ACL in his knee, Ian Rapoport and Adam Schefter of ESPN report."
-     }
-    ]
+    "qb_inj": []
    },
-   "price": 0.3665860103968184,
+   "price": 0.3954463718532454,
    "fpi": 0.40179173602106866,
-   "total": 36.5,
-   "moved": 3.0,
+   "total": 35.5,
+   "moved": 2.0,
    "toward": "CLE",
    "for": [
     [
      "quarterback",
-     "CLE are on Shedeur Sanders, not season leader Deshaun Watson (new last week); listed: Deshaun Watson Injured Reserve (2026-12-06)"
+     "CLE are on Shedeur Sanders, not season leader Deshaun Watson (new last week)"
     ],
     [
      "style",
-     "total of 36.5: few possessions, less room for the better team"
+     "total of 35.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
     [
      "injury",
-     "ATL QB listed: Michael Penix Jr. Out (2026-12-07)"
+     "ATL QB listed: Michael Penix Jr. Injured Reserve (2026-12-09)"
     ],
     [
      "form",
@@ -214,7 +218,7 @@
     ],
     [
      "line",
-     "line has moved 3 toward CLE"
+     "line has moved 2 toward CLE"
     ]
    ]
   },
@@ -240,13 +244,18 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.28495575798266715,
+   "price": 0.235855796216213,
    "fpi": 0.18221141107971572,
    "total": 54.5,
-   "moved": null,
-   "toward": null,
+   "moved": 2.0,
+   "toward": "DET",
    "for": [],
-   "against": []
+   "against": [
+    [
+     "line",
+     "line has moved 2 toward DET"
+    ]
+   ]
   },
   {
    "league": "NFL",
@@ -269,8 +278,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-07",
-      "note": "Dolphins head coach Jeff Hafley said Monday that Willis (core) will be designated for return from injured reserve this week, Barry Jackson of the Miami Herald reports. \"He is progressing nicely,\" Hafley noted. \"Is he fully there and ready to play this week? I don't know yet. A lot of factors play into that.\""
+      "date": "2026-12-09",
+      "note": "Head coach Jeff Hafley said that Willis (core) will practice Wednesday, Travis Wingfield of the Dolphins' official site reports."
      }
     ]
    },
@@ -290,10 +299,10 @@
      }
     ]
    },
-   "price": 0.1056497736668553,
+   "price": 0.12014896882204484,
    "fpi": 0.16389856597084657,
-   "total": 43.5,
-   "moved": 11.0,
+   "total": 40.5,
+   "moved": 10.0,
    "toward": "CHI",
    "for": [
     [
@@ -304,7 +313,7 @@
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-07)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-09)"
     ],
     [
      "form",
@@ -413,11 +422,11 @@
   {
    "league": "NFL",
    "away": "HOU",
-   "home": "WSH",
+   "home": "WAS",
    "kickoff": "2026-12-13T18:00",
    "when": "Sun 1:00pm",
    "dog": {
-    "abbr": "WSH",
+    "abbr": "WAS",
     "record": "5-7",
     "streak": -1,
     "rest": 7,
@@ -427,8 +436,8 @@
       "name": "Jayden Daniels",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-07",
-      "note": "Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic reports."
+      "date": "2026-12-09",
+      "note": "Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports."
      }
     ]
    },
@@ -440,16 +449,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873778,
+   "price": 0.4101058393642264,
    "fpi": 0.4306291094784907,
    "total": 44.5,
-   "moved": null,
-   "toward": null,
+   "moved": 0.5,
+   "toward": "HOU",
    "for": [],
    "against": [
     [
      "injury",
-     "WSH QB listed: Jayden Daniels Questionable (2026-12-07)"
+     "WAS QB listed: Jayden Daniels Questionable (2026-12-09)"
     ]
    ]
   },
@@ -618,12 +627,12 @@
   },
   {
    "league": "NFL",
-   "away": "LAR",
+   "away": "LA",
    "home": "SF",
    "kickoff": "2026-12-13T21:25",
    "when": "Sun 4:25pm",
    "dog": {
-    "abbr": "LAR",
+    "abbr": "LA",
     "record": "7-5",
     "streak": -1,
     "rest": 9,
@@ -655,7 +664,7 @@
    "against": [
     [
      "injury",
-     "LAR QB listed: Matthew Stafford Questionable (2026-12-04)"
+     "LA QB listed: Matthew Stafford Questionable (2026-12-04)"
     ],
     [
      "form",
@@ -690,7 +699,7 @@
     "qb_inj": []
    },
    "price": 0.29795092300728476,
-   "fpi": 0.25667305533281126,
+   "fpi": 0.2566242383955588,
    "total": 40.5,
    "moved": 0.5,
    "toward": "NYG",
@@ -740,7 +749,7 @@
   {
    "league": "NFL",
    "away": "PIT",
-   "home": "JAX",
+   "home": "JAC",
    "kickoff": "2026-12-15T01:15",
    "when": "Mon 8:15pm",
    "dog": {
@@ -756,7 +765,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "JAX",
+    "abbr": "JAC",
     "record": "8-4",
     "streak": -1,
     "rest": 8,
@@ -765,13 +774,17 @@
    },
    "price": 0.31120973253416895,
    "fpi": 0.349305196678513,
-   "total": 39.5,
+   "total": 38.5,
    "moved": 3.5,
-   "toward": "JAX",
+   "toward": "JAC",
    "for": [
     [
      "form",
-     "last three games: PIT +7 a game, JAX -2"
+     "last three games: PIT +7 a game, JAC -2"
+    ],
+    [
+     "style",
+     "total of 38.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
@@ -781,7 +794,7 @@
     ],
     [
      "line",
-     "line has moved 3.5 toward JAX"
+     "line has moved 3.5 toward JAC"
     ]
    ]
   }
