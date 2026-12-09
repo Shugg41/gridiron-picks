@@ -28,3 +28,6 @@ season	week	away	home	team	price	kind	reason	flagged	taken	result
 2026	14	NDSU	UNM	NDSU	0.3357	style	NDSU won 4 straight; total 39.5, few possessions	2026-12-02		
 2026	14	PHI	ARI	ARI	0.3666	quarterback	Hurts out for season; PHI on Joe Milton; line moved 4 to ARI, total 38.5	2026-12-02		
 2026	14	WAKE	MIA	WAKE	0.4279	form	Wake won 9 straight, +29 a game last three; Lopez healthy (4 TDs Nov 21)	2026-12-02		
+2026	15	IND	PHI	IND	0.4249	quarterback	PHI on Milton: 2 late INTs blowing 15-pt lead at ARI Dec 6; line moved 3 to IND	2026-12-09		
+2026	15	NAVY	ARMY	ARMY	0.4398	style	Option, total 37.5; NAVY 1.3 giveaways a game vs ARMY 0.5; FPI 59% ARMY	2026-12-09		
+2026	15	TB	BAL	TB	0.4249	quarterback	Lamar on IR (thumb); BAL lost 7 straight; line moved 3.5 to TB, FPI 59% TB	2026-12-09		
