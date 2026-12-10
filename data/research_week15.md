@@ -1,6 +1,6 @@
 # Week 15 research
 
-Built Wed Dec 9, 5:13PM ET from ESPN data (the 16 games on the week 15 board). 16 games read, 5 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Thu Dec 10, 3:19AM ET from ESPN data (the 16 games on the week 15 board). 16 games read, 5 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -38,7 +38,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (situation): NYJ are off a bye
 - **for** (line): line has moved 2.5 toward NYJ
 
-### NYG over SEA — 30% · NYG @ SEA · Sun 4:25pm
+### NYG over SEA — 28% · NYG @ SEA · Sun 4:25pm
 - NYG: 7-5, last: lost to SF 23-33
 - SEA: 7-5, last: beat DAL 36-10
 - **for** (situation): SEA on 5 days' rest, NYG on 7
@@ -50,16 +50,16 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | MIN @ NE | Thu 8:15pm | MIN | 37% | 39.5 | 9 to MIN | 1 | 1 |
 | NAVY @ ARMY | Sat 3:00pm | NAVY | 44% | 37.5 |  | 4 | 0 |
 | KC @ CIN | Sun 1:00pm | KC | 42% | 46.5 | 4 to KC | 1 | 2 |
-| ATL @ CLE | Sun 1:00pm | CLE | 40% | 35.5 | 2 to CLE | 2 | 3 |
+| ATL @ CLE | Sun 1:00pm | CLE | 41% | 35.5 | 1.5 to CLE | 2 | 3 |
 | TEN @ DET | Sun 1:00pm | DET | 24% | 54.5 | 2 to DET | 0 | 1 |
-| CHI @ MIA | Sun 1:00pm | CHI | 12% | 40.5 | 10 to CHI | 1 | 3 |
+| CHI @ MIA | Sun 1:00pm | CHI | 12% | 40.5 | 10 to CHI | 0 | 3 |
 | DEN @ NYJ | Sun 1:00pm | DEN | 41% | 42.5 | 2.5 to NYJ | 2 | 0 |
 | IND @ PHI | Sun 1:00pm | PHI | 42% | 41.5 | 3 to IND | 3 | 0 |
 | HOU @ WAS | Sun 1:00pm | HOU | 41% | 44.5 | 0.5 to HOU | 0 | 1 |
 | NO @ CAR | Sun 1:00pm | CAR | 34% | 45.5 | 3 to CAR | 0 | 3 |
 | TB @ BAL | Sun 1:00pm | BAL | 42% | 43.5 | 3.5 to TB | 4 | 1 |
 | LAC @ LV | Sun 4:05pm | LV | 41% | 43.5 | 8.5 to LV | 1 | 2 |
-| LA @ SF | Sun 4:25pm | SF | 34% | 46.5 | 7 to SF | 0 | 3 |
-| NYG @ SEA | Sun 4:25pm | SEA | 30% | 40.5 | 0.5 to NYG | 1 | 0 |
+| LA @ SF | Sun 4:25pm | SF | 34% | 46.5 | 7 to SF | 0 | 2 |
+| NYG @ SEA | Sun 4:25pm | SEA | 28% | 40.5 |  | 1 | 0 |
 | BUF @ GB | Sun 8:20pm | BUF | 42% | 49.5 | 4 to BUF | 0 | 1 |
 | PIT @ JAC | Mon 8:15pm | JAC | 31% | 38.5 | 3.5 to JAC | 2 | 2 |

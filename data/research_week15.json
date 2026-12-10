@@ -1,6 +1,6 @@
 {
  "week": 15,
- "made": "Wed Dec 9, 5:13PM ET",
+ "made": "Thu Dec 10, 3:19AM ET",
  "source": "the 16 games on the week 15 board",
  "games": [
   {
@@ -192,10 +192,10 @@
     },
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
+   "price": 0.4101058393642264,
    "fpi": 0.40179173602106866,
    "total": 35.5,
-   "moved": 2.0,
+   "moved": 1.5,
    "toward": "CLE",
    "for": [
     [
@@ -218,7 +218,7 @@
     ],
     [
      "line",
-     "line has moved 2 toward CLE"
+     "line has moved 1.5 toward CLE"
     ]
    ]
   },
@@ -279,7 +279,7 @@
       "pos": "QB",
       "status": "Injured Reserve",
       "date": "2026-12-09",
-      "note": "Head coach Jeff Hafley said that Willis (core) will practice Wednesday, Travis Wingfield of the Dolphins' official site reports."
+      "note": "Willis (groin) returned to a limited practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
      }
     ]
    },
@@ -289,27 +289,14 @@
     "streak": 7,
     "rest": 7,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Caleb Williams",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-06",
-      "note": "Williams said after Sunday's 27-9 win against the Jaguars that he's dealing with a mallet sprain of his right middle finger, but he noted that it hasn't been bothersome and added that he'll continue to wear a splint or tape job for stability while he waits for the injury to subside over the next 4-to-6 weeks, Chris Emma of 104.3 The Score Chicago reports."
-     }
-    ]
+    "qb_inj": []
    },
    "price": 0.12014896882204484,
    "fpi": 0.16389856597084657,
    "total": 40.5,
    "moved": 10.0,
    "toward": "CHI",
-   "for": [
-    [
-     "injury",
-     "CHI QB listed: Caleb Williams Questionable (2026-12-06)"
-    ]
-   ],
+   "for": [],
    "against": [
     [
      "quarterback",
@@ -637,15 +624,7 @@
     "streak": -1,
     "rest": 9,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Matthew Stafford",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-04",
-      "note": "Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports."
-     }
-    ]
+    "qb_inj": []
    },
    "fav": {
     "abbr": "SF",
@@ -662,10 +641,6 @@
    "toward": "SF",
    "for": [],
    "against": [
-    [
-     "injury",
-     "LA QB listed: Matthew Stafford Questionable (2026-12-04)"
-    ],
     [
      "form",
      "SF have won 5 straight"
@@ -698,11 +673,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.29795092300728476,
+   "price": 0.28495575798266715,
    "fpi": 0.2566242383955588,
    "total": 40.5,
-   "moved": 0.5,
-   "toward": "NYG",
+   "moved": null,
+   "toward": null,
    "for": [
     [
      "situation",
