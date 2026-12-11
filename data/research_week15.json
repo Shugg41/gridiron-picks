@@ -1,6 +1,6 @@
 {
  "week": 15,
- "made": "Thu Dec 10, 3:19AM ET",
+ "made": "Fri Dec 11, 5:54AM ET",
  "source": "the 16 games on the week 15 board",
  "games": [
   {
@@ -14,50 +14,24 @@
     "record": "7-5",
     "streak": 2,
     "rest": 4,
-    "qb": {
-     "now": "Tommy DeVito",
-     "leader": "Drake Maye",
-     "settled": true
-    },
-    "qb_inj": [
-     {
-      "name": "Drake Maye",
-      "pos": "QB",
-      "status": "Out",
-      "date": "2026-12-09",
-      "note": "Patriots head coach Mike Vrabel said Wednesday that Maye (fibula) remains \"quite a ways away\" from playing in games, Chad Graff of The Athletic reports."
-     }
-    ]
+    "qb": null,
+    "qb_inj": []
    },
    "fav": {
     "abbr": "MIN",
     "record": "9-3",
     "streak": 2,
     "rest": 4,
-    "qb": {
-     "now": "Kirk Cousins",
-     "leader": "Kyler Murray",
-     "settled": true
-    },
+    "qb": null,
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.36918406269272985,
+   "fpi": 0.38327374166791767,
    "total": 39.5,
    "moved": 9.0,
    "toward": "MIN",
-   "for": [
-    [
-     "quarterback",
-     "MIN are on Kirk Cousins, not season leader Kyler Murray (at least two games running)"
-    ]
-   ],
-   "against": [
-    [
-     "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-09)"
-    ]
-   ]
+   "for": [],
+   "against": []
   },
   {
    "league": "CFB",
@@ -81,15 +55,15 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.43978467981733405,
+   "price": 0.4278627076600358,
    "fpi": 0.5926721799071099,
-   "total": 37.5,
-   "moved": null,
-   "toward": null,
+   "total": 36.5,
+   "moved": 0.5,
+   "toward": "NAVY",
    "for": [
     [
      "style",
-     "total of 37.5: few possessions, less room for the better team"
+     "total of 36.5: few possessions, less room for the better team"
     ],
     [
      "style",
@@ -118,15 +92,7 @@
     "streak": -1,
     "rest": 7,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-09",
-      "note": "Burrow (ankle/ribs) was a limited participant in Wednesday's practice, Charlie Goldsmith of FOX19 reports."
-     }
-    ]
+    "qb_inj": []
    },
    "fav": {
     "abbr": "KC",
@@ -137,8 +103,8 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.484257956498958,
-   "total": 46.5,
+   "fpi": 0.4845901549686242,
+   "total": 47.5,
    "moved": 4.0,
    "toward": "KC",
    "for": [
@@ -148,10 +114,6 @@
     ]
    ],
    "against": [
-    [
-     "injury",
-     "CIN QB listed: Joe Burrow Questionable (2026-12-09)"
-    ],
     [
      "line",
      "line has moved 4 toward KC"
@@ -175,8 +137,8 @@
       "name": "Michael Penix Jr.",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-09",
-      "note": "Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports."
+      "date": "2026-12-10",
+      "note": "Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports."
      }
     ]
    },
@@ -193,7 +155,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.40179173602106866,
+   "fpi": 0.39880578628850827,
    "total": 35.5,
    "moved": 1.5,
    "toward": "CLE",
@@ -210,7 +172,7 @@
    "against": [
     [
      "injury",
-     "ATL QB listed: Michael Penix Jr. Injured Reserve (2026-12-09)"
+     "ATL QB listed: Michael Penix Jr. Injured Reserve (2026-12-10)"
     ],
     [
      "form",
@@ -245,8 +207,8 @@
     "qb_inj": []
    },
    "price": 0.235855796216213,
-   "fpi": 0.18221141107971572,
-   "total": 54.5,
+   "fpi": 0.18159109796576345,
+   "total": 53.5,
    "moved": 2.0,
    "toward": "DET",
    "for": [],
@@ -278,8 +240,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-09",
-      "note": "Willis (groin) returned to a limited practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
+      "date": "2026-12-10",
+      "note": "Willis (groin) remained a limited participant at practice Thursday, Marcel Louis-Jacques of ESPN.com reports."
      }
     ]
    },
@@ -292,7 +254,7 @@
     "qb_inj": []
    },
    "price": 0.12014896882204484,
-   "fpi": 0.16389856597084657,
+   "fpi": 0.1637113947458358,
    "total": 40.5,
    "moved": 10.0,
    "toward": "CHI",
@@ -300,7 +262,7 @@
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-09)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-10)"
     ],
     [
      "form",
@@ -335,7 +297,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.35730125741460417,
+   "fpi": 0.3570186143615769,
    "total": 42.5,
    "moved": 2.5,
    "toward": "NYJ",
@@ -385,10 +347,10 @@
      }
     ]
    },
-   "price": 0.4248920370873779,
-   "fpi": 0.4819026941939154,
-   "total": 41.5,
-   "moved": 3.0,
+   "price": 0.4101058393642264,
+   "fpi": 0.48193288604381024,
+   "total": 42.5,
+   "moved": 2.5,
    "toward": "IND",
    "for": [
     [
@@ -401,7 +363,7 @@
     ],
     [
      "line",
-     "line has moved 3 toward IND"
+     "line has moved 2.5 toward IND"
     ]
    ],
    "against": []
@@ -418,15 +380,7 @@
     "streak": -1,
     "rest": 7,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Jayden Daniels",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-09",
-      "note": "Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports."
-     }
-    ]
+    "qb_inj": []
    },
    "fav": {
     "abbr": "HOU",
@@ -437,17 +391,12 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.4306291094784907,
+   "fpi": 0.4294983323660197,
    "total": 44.5,
    "moved": 0.5,
    "toward": "HOU",
    "for": [],
-   "against": [
-    [
-     "injury",
-     "WAS QB listed: Jayden Daniels Questionable (2026-12-09)"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "NFL",
@@ -484,7 +433,7 @@
     "qb_inj": []
    },
    "price": 0.3384611195106897,
-   "fpi": 0.3047338830545365,
+   "fpi": 0.3056097986184403,
    "total": 45.5,
    "moved": 3.0,
    "toward": "CAR",
@@ -539,7 +488,7 @@
     ]
    },
    "price": 0.4248920370873779,
-   "fpi": 0.5888040781842907,
+   "fpi": 0.5893933976579744,
    "total": 43.5,
    "moved": 3.5,
    "toward": "TB",
@@ -591,7 +540,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.562305928437782,
+   "fpi": 0.5558196416455717,
    "total": 43.5,
    "moved": 8.5,
    "toward": "LV",
@@ -635,7 +584,7 @@
     "qb_inj": []
    },
    "price": 0.3384611195106897,
-   "fpi": 0.35340776083337966,
+   "fpi": 0.35250709016808723,
    "total": 46.5,
    "moved": 7.0,
    "toward": "SF",
@@ -673,11 +622,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.28495575798266715,
-   "fpi": 0.2566242383955588,
-   "total": 40.5,
-   "moved": null,
-   "toward": null,
+   "price": 0.2598073675968221,
+   "fpi": 0.2562582655422019,
+   "total": 39.5,
+   "moved": 1.0,
+   "toward": "SEA",
    "for": [
     [
      "situation",
@@ -709,8 +658,8 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.4423255292134019,
-   "total": 49.5,
+   "fpi": 0.44103985506687443,
+   "total": 50.5,
    "moved": 4.0,
    "toward": "BUF",
    "for": [],
@@ -748,7 +697,7 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.349305196678513,
+   "fpi": 0.34807222603572074,
    "total": 38.5,
    "moved": 3.5,
    "toward": "JAC",
