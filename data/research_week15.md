@@ -1,6 +1,6 @@
 # Week 15 research
 
-Built Sat Dec 12, 6:05AM ET from ESPN data (the 16 games on the week 15 board). 16 games read, 4 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Sat Dec 12, 8:58AM ET from ESPN data (the 16 games on the week 15 board). 16 games read, 4 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -9,7 +9,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 ### ARMY over NAVY — 44% · NAVY @ ARMY · Sat 3:00pm
 - ARMY: 6-5, last: beat RICE 35-17
 - NAVY: 5-6, won 3 straight, last: beat CLT 28-26
-- **for** (style): total of 36.5: few possessions, less room for the better team
+- **for** (style): total of 37.5: few possessions, less room for the better team
 - **for** (style): ARMY run the option, which shortens the game
 - **for** (style): NAVY give it away 1.3 times a game, ARMY 0.5
 - **for** (line): FPI makes ARMY the favourite (59%)
@@ -43,7 +43,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | game | when | favourite | dog % | total | move | for | against |
 |---|---|---|---|---|---|---|---|
 | MIN @ NE | Thu 8:15pm | MIN | 37% | 39.5 | 9 to MIN | 0 | 0 |
-| NAVY @ ARMY | Sat 3:00pm | NAVY | 44% | 36.5 |  | 4 | 0 |
+| NAVY @ ARMY | Sat 3:00pm | NAVY | 44% | 37.5 |  | 4 | 0 |
 | KC @ CIN | Sun 1:00pm | KC | 42% | 48.5 | 4 to KC | 1 | 1 |
 | ATL @ CLE | Sun 1:00pm | CLE | 41% | 35.5 | 1.5 to CLE | 2 | 3 |
 | TEN @ DET | Sun 1:00pm | DET | 22% | 53.5 | 2.5 to DET | 0 | 1 |
