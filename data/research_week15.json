@@ -1,6 +1,6 @@
 {
  "week": 15,
- "made": "Fri Dec 11, 5:54AM ET",
+ "made": "Sat Dec 12, 6:05AM ET",
  "source": "the 16 games on the week 15 board",
  "games": [
   {
@@ -55,11 +55,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4278627076600358,
+   "price": 0.43978467981733405,
    "fpi": 0.5926721799071099,
    "total": 36.5,
-   "moved": 0.5,
-   "toward": "NAVY",
+   "moved": null,
+   "toward": null,
    "for": [
     [
      "style",
@@ -103,8 +103,8 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.4845901549686242,
-   "total": 47.5,
+   "fpi": 0.48305005587590616,
+   "total": 48.5,
    "moved": 4.0,
    "toward": "KC",
    "for": [
@@ -206,16 +206,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.235855796216213,
+   "price": 0.22435249875681773,
    "fpi": 0.18159109796576345,
    "total": 53.5,
-   "moved": 2.0,
+   "moved": 2.5,
    "toward": "DET",
    "for": [],
    "against": [
     [
      "line",
-     "line has moved 2 toward DET"
+     "line has moved 2.5 toward DET"
     ]
    ]
   },
@@ -240,8 +240,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-10",
-      "note": "Willis (groin) remained a limited participant at practice Thursday, Marcel Louis-Jacques of ESPN.com reports."
+      "date": "2026-12-11",
+      "note": "Willis (groin) is listed as questionable for Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports."
      }
     ]
    },
@@ -262,7 +262,7 @@
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-10)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-11)"
     ],
     [
      "form",
@@ -392,7 +392,7 @@
    },
    "price": 0.4101058393642264,
    "fpi": 0.4294983323660197,
-   "total": 44.5,
+   "total": 45.5,
    "moved": 0.5,
    "toward": "HOU",
    "for": [],
@@ -622,10 +622,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.2598073675968221,
+   "price": 0.235855796216213,
    "fpi": 0.2562582655422019,
    "total": 39.5,
-   "moved": 1.0,
+   "moved": 2.0,
    "toward": "SEA",
    "for": [
     [
@@ -633,7 +633,12 @@
      "SEA on 5 days' rest, NYG on 7"
     ]
    ],
-   "against": []
+   "against": [
+    [
+     "line",
+     "line has moved 2 toward SEA"
+    ]
+   ]
   },
   {
    "league": "NFL",
