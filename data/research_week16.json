@@ -1,6 +1,6 @@
 {
  "week": 16,
- "made": "Sat Dec 12, 9:51PM ET",
+ "made": "Mon Dec 14, 4:48PM ET",
  "source": "the whole slate; this week's board is not loaded yet",
  "games": [
   {
@@ -11,34 +11,30 @@
    "when": "Thu 8:15pm",
    "dog": {
     "abbr": "LAC",
-    "record": "1-11",
-    "streak": -3,
+    "record": "2-11",
+    "streak": 1,
     "rest": 4,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "SF",
-    "record": "11-1",
-    "streak": 5,
+    "record": "12-1",
+    "streak": 6,
     "rest": 4,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.153218406367349,
-   "fpi": 0.22560206078241457,
-   "total": 46.5,
-   "moved": 16.0,
+   "price": 0.1918191713881694,
+   "fpi": 0.22962701377240186,
+   "total": 49.5,
+   "moved": 14.0,
    "toward": "SF",
    "for": [],
    "against": [
     [
      "form",
-     "LAC have lost 3 straight"
-    ],
-    [
-     "form",
-     "SF have won 5 straight"
+     "SF have won 6 straight"
     ]
    ]
   },
@@ -50,31 +46,26 @@
    "when": "Fri 11:00am",
    "dog": {
     "abbr": "FAU",
-    "record": "8-4",
-    "streak": 2,
-    "rest": 19,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "CONN",
-    "record": "7-5",
-    "streak": 3,
-    "rest": 19,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4278627076600358,
-   "fpi": 0.5424011618928485,
+   "price": 0.43978467981733405,
+   "fpi": null,
    "total": 65.5,
-   "moved": null,
-   "toward": null,
-   "for": [
-    [
-     "line",
-     "FPI makes FAU the favourite (54%)"
-    ]
-   ],
+   "moved": 0.5,
+   "toward": "FAU",
+   "for": [],
    "against": []
   },
   {
@@ -85,30 +76,30 @@
    "when": "Fri 2:30pm",
    "dog": {
     "abbr": "CIN",
-    "record": "6-6",
-    "streak": -1,
-    "rest": 19,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "ALA",
-    "record": "9-3",
-    "streak": -1,
-    "rest": 19,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.20662668774682014,
-   "fpi": 0.07428428473771109,
+   "price": 0.19808400351959676,
+   "fpi": null,
    "total": 54.5,
-   "moved": 2.0,
+   "moved": 2.5,
    "toward": "ALA",
    "for": [],
    "against": [
     [
      "line",
-     "line has moved 2 toward ALA"
+     "line has moved 2.5 toward ALA"
     ]
    ]
   },
@@ -120,35 +111,26 @@
    "when": "Fri 8:00pm",
    "dog": {
     "abbr": "IU",
-    "record": "11-2",
-    "streak": 2,
-    "rest": 13,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "BYU",
-    "record": "10-2",
-    "streak": 3,
-    "rest": 20,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "price": 0.46378241330310566,
-   "fpi": 0.5421847809621214,
-   "total": 43.5,
+   "fpi": null,
+   "total": 44.5,
    "moved": 4.0,
    "toward": "BYU",
-   "for": [
-    [
-     "style",
-     "BYU give it away 1.2 times a game, IU 0.6"
-    ],
-    [
-     "line",
-     "FPI makes IU the favourite (54%)"
-    ]
-   ],
+   "for": [],
    "against": [
     [
      "line",
@@ -164,42 +146,34 @@
    "when": "Sat 5:00pm",
    "dog": {
     "abbr": "PHI",
-    "record": "4-8",
-    "streak": -1,
+    "record": "4-9",
+    "streak": -2,
     "rest": 6,
     "qb": {
      "now": "Joe Milton III",
      "leader": "Jalen Hurts",
      "settled": true
     },
-    "qb_inj": [
-     {
-      "name": "Jalen Hurts",
-      "pos": "QB",
-      "status": "Injured Reserve",
-      "date": "2026-12-07",
-      "note": "Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed \"positive progress in his recovery,\" including a decrease in his number of blood clots."
-     }
-    ]
+    "qb_inj": []
    },
    "fav": {
     "abbr": "SEA",
-    "record": "7-5",
-    "streak": 1,
+    "record": "8-5",
+    "streak": 2,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.29795092300728476,
-   "fpi": 0.2790192183698018,
-   "total": 40.5,
-   "moved": 8.5,
+   "price": 0.1918191713881694,
+   "fpi": 0.194018754335319,
+   "total": 39.5,
+   "moved": 13.0,
    "toward": "SEA",
    "for": [],
    "against": [
     [
      "quarterback",
-     "PHI are on Joe Milton III, not season leader Jalen Hurts (at least two games running); listed: Jalen Hurts Injured Reserve (2026-12-07)"
+     "PHI are on Joe Milton III, not season leader Jalen Hurts (at least two games running)"
     ]
    ]
   },
@@ -211,33 +185,33 @@
    "when": "Sat 8:20pm",
    "dog": {
     "abbr": "CHI",
-    "record": "10-2",
-    "streak": 7,
+    "record": "11-2",
+    "streak": 8,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "BUF",
-    "record": "10-2",
-    "streak": -1,
+    "record": "11-2",
+    "streak": 1,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4547630300184792,
-   "fpi": 0.41612444166050067,
-   "total": 52.5,
-   "moved": 2.0,
+   "price": 0.4248920370873779,
+   "fpi": 0.40076648964187267,
+   "total": 55.5,
+   "moved": 1.0,
    "toward": "CHI",
    "for": [
     [
      "form",
-     "CHI have won 7 straight"
+     "CHI have won 8 straight"
     ],
     [
-     "line",
-     "line has moved 2 toward CHI"
+     "form",
+     "last three games: CHI +9 a game, BUF +1"
     ]
    ],
    "against": []
@@ -250,30 +224,26 @@
    "when": "Sat 12:00pm",
    "dog": {
     "abbr": "IOWA",
-    "record": "10-2",
-    "streak": 5,
-    "rest": 21,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "TENN",
-    "record": "10-2",
-    "streak": 4,
-    "rest": 20,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "price": 0.4042257258869504,
-   "fpi": 0.39867126386054863,
+   "fpi": null,
    "total": 36.5,
    "moved": 2.0,
    "toward": "IOWA",
    "for": [
-    [
-     "form",
-     "IOWA have won 5 straight"
-    ],
     [
      "style",
      "total of 36.5: few possessions, less room for the better team"
@@ -283,12 +253,7 @@
      "line has moved 2 toward IOWA"
     ]
    ],
-   "against": [
-    [
-     "form",
-     "TENN have won 4 straight"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "CFB",
@@ -298,29 +263,29 @@
    "when": "Sat 3:30pm",
    "dog": {
     "abbr": "BOIS",
-    "record": "11-2",
-    "streak": 2,
-    "rest": 14,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "TEX",
-    "record": "10-3",
-    "streak": -1,
-    "rest": 13,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.10704003789347649,
-   "fpi": 0.13811035330459331,
+   "price": 0.1310987907017298,
+   "fpi": null,
    "total": 51.5,
-   "moved": 0.5,
+   "moved": 2.5,
    "toward": "BOIS",
    "for": [
     [
-     "style",
-     "TEX give it away 1.5 times a game, BOIS 0.8"
+     "line",
+     "line has moved 2.5 toward BOIS"
     ]
    ],
    "against": []
@@ -333,36 +298,27 @@
    "when": "Sat 7:30pm",
    "dog": {
     "abbr": "TTU",
-    "record": "11-2",
-    "streak": -1,
-    "rest": 14,
-    "qb": {
-     "now": "Thomas Castellanos",
-     "leader": "Will Hammond",
-     "settled": true
-    },
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "MIA",
-    "record": "11-2",
-    "streak": -1,
-    "rest": 14,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "price": 0.33569451200559874,
-   "fpi": 0.29553962060561934,
+   "fpi": null,
    "total": 64.5,
    "moved": 0.5,
    "toward": "MIA",
    "for": [],
-   "against": [
-    [
-     "quarterback",
-     "TTU are on Thomas Castellanos, not season leader Will Hammond (at least two games running)"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "NFL",
@@ -372,8 +328,8 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "MIA",
-    "record": "1-11",
-    "streak": -6,
+    "record": "1-12",
+    "streak": -7,
     "rest": 7,
     "qb": {
      "now": "Kyle McCord",
@@ -385,37 +341,37 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-12",
-      "note": "The Dolphins didn't activate Willis (groin) from injured reserve Saturday."
+      "date": "2026-12-14",
+      "note": "Dolphins head coach Jeff Hafley said Monday that Willis (groin) will be evaluated over the next few days before a decision is made on his availability for a Week 15 game against the Packers, Marcel Louis-Jacques of ESPN.com reports."
      }
     ]
    },
    "fav": {
     "abbr": "GB",
-    "record": "7-5",
-    "streak": 1,
+    "record": "7-6",
+    "streak": -1,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.13599641509479998,
-   "fpi": 0.1485197637959974,
-   "total": 42.5,
-   "moved": 4.0,
+   "price": 0.15321840636734896,
+   "fpi": 0.16236785991429725,
+   "total": 43.5,
+   "moved": 3.0,
    "toward": "GB",
    "for": [],
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-12)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-14)"
     ],
     [
      "form",
-     "MIA have lost 6 straight"
+     "MIA have lost 7 straight"
     ],
     [
      "line",
-     "line has moved 4 toward GB"
+     "line has moved 3 toward GB"
     ]
    ]
   },
@@ -427,35 +383,35 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "IND",
-    "record": "3-9",
-    "streak": -2,
+    "record": "4-9",
+    "streak": 1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "TEN",
-    "record": "2-10",
-    "streak": 1,
+    "record": "2-11",
+    "streak": -1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873779,
-   "fpi": 0.5136278764199849,
-   "total": 46.5,
-   "moved": 4.0,
+   "price": 0.4547630300184792,
+   "fpi": 0.5426535904234968,
+   "total": 48.5,
+   "moved": 3.0,
    "toward": "TEN",
    "for": [
     [
      "line",
-     "FPI makes IND the favourite (51%)"
+     "FPI makes IND the favourite (54%)"
     ]
    ],
    "against": [
     [
      "line",
-     "line has moved 4 toward TEN"
+     "line has moved 3 toward TEN"
     ]
    ]
   },
@@ -467,30 +423,38 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "CLE",
-    "record": "7-5",
-    "streak": 1,
+    "record": "8-5",
+    "streak": 2,
     "rest": 7,
     "qb": {
      "now": "Shedeur Sanders",
      "leader": "Deshaun Watson",
-     "settled": false
+     "settled": true
     },
     "qb_inj": []
    },
    "fav": {
     "abbr": "NYG",
-    "record": "7-5",
-    "streak": -1,
+    "record": "7-6",
+    "streak": -2,
     "rest": 6,
     "qb": null,
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.3146984978005797,
-   "total": 40.5,
+   "fpi": 0.3851838587354197,
+   "total": 39.5,
    "moved": 1.5,
    "toward": "CLE",
    "for": [
+    [
+     "form",
+     "NYG have lost 2 straight"
+    ],
+    [
+     "form",
+     "last three games: CLE +9 a game, NYG -11"
+    ],
     [
      "line",
      "line has moved 1.5 toward CLE"
@@ -499,7 +463,7 @@
    "against": [
     [
      "quarterback",
-     "CLE are on Shedeur Sanders, not season leader Deshaun Watson (new last week)"
+     "CLE are on Shedeur Sanders, not season leader Deshaun Watson (at least two games running)"
     ]
    ]
   },
@@ -511,23 +475,11 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "BAL",
-    "record": "4-8",
-    "streak": -7,
+    "record": "4-9",
+    "streak": -8,
     "rest": 7,
-    "qb": {
-     "now": "Jacoby Brissett",
-     "leader": "Lamar Jackson",
-     "settled": true
-    },
-    "qb_inj": [
-     {
-      "name": "Lamar Jackson",
-      "pos": "QB",
-      "status": "Injured Reserve",
-      "date": "2026-12-12",
-      "note": "The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports."
-     }
-    ]
+    "qb": null,
+    "qb_inj": []
    },
    "fav": {
     "abbr": "PIT",
@@ -542,8 +494,8 @@
     "qb_inj": []
    },
    "price": 0.4248920370873779,
-   "fpi": 0.2890070360316679,
-   "total": 40.5,
+   "fpi": 0.3025357734630806,
+   "total": 38.5,
    "moved": 5.0,
    "toward": "PIT",
    "for": [
@@ -554,16 +506,16 @@
     [
      "situation",
      "PIT on 5 days' rest, BAL on 7"
+    ],
+    [
+     "style",
+     "total of 38.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
     [
-     "quarterback",
-     "BAL are on Jacoby Brissett, not season leader Lamar Jackson (at least two games running); listed: Lamar Jackson Injured Reserve (2026-12-12)"
-    ],
-    [
      "form",
-     "BAL have lost 7 straight"
+     "BAL have lost 8 straight"
     ],
     [
      "line",
@@ -579,50 +531,50 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "NO",
-    "record": "3-9",
-    "streak": -4,
+    "record": "3-10",
+    "streak": -5,
     "rest": 7,
     "qb": {
      "now": "Spencer Rattler",
      "leader": "Tyler Shough",
-     "settled": false
+     "settled": true
     },
     "qb_inj": [
      {
       "name": "Tyler Shough",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-12-07",
-      "note": "out"
+      "date": "2026-12-13",
+      "note": "Saints head coach Kellen Moore said after Sunday's 52-35 loss to the Panthers that he doesn't expect Shough (shoulder) to be available for a Week 15 game versus the Buccaneers and reiterated that no decision has been made on the quarterback's availability for the remainder of the season, Katherine Terrell of ESPN.com reports."
      }
     ]
    },
    "fav": {
     "abbr": "TB",
-    "record": "4-8",
-    "streak": 1,
+    "record": "5-8",
+    "streak": 2,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.32471814186337733,
-   "fpi": 0.24729384723772796,
-   "total": 42.5,
-   "moved": 2.5,
+   "price": 0.31120973253416895,
+   "fpi": 0.25533235347732974,
+   "total": 45.5,
+   "moved": 3.0,
    "toward": "TB",
    "for": [],
    "against": [
     [
      "quarterback",
-     "NO are on Spencer Rattler, not season leader Tyler Shough (new last week); listed: Tyler Shough Out (2026-12-07)"
+     "NO are on Spencer Rattler, not season leader Tyler Shough (at least two games running); listed: Tyler Shough Out (2026-12-13)"
     ],
     [
      "form",
-     "NO have lost 4 straight"
+     "NO have lost 5 straight"
     ],
     [
      "line",
-     "line has moved 2.5 toward TB"
+     "line has moved 3 toward TB"
     ]
    ]
   },
@@ -634,10 +586,14 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "ATL",
-    "record": "3-9",
-    "streak": -5,
+    "record": "3-10",
+    "streak": -6,
     "rest": 7,
-    "qb": null,
+    "qb": {
+     "now": "Andy Dalton",
+     "leader": "Michael Penix Jr.",
+     "settled": true
+    },
     "qb_inj": [
      {
       "name": "Michael Penix Jr.",
@@ -650,26 +606,26 @@
    },
    "fav": {
     "abbr": "WSH",
-    "record": "5-7",
-    "streak": -1,
+    "record": "6-7",
+    "streak": 1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
    "price": 0.3384611195106897,
-   "fpi": 0.27746836424712884,
-   "total": 42.5,
+   "fpi": 0.27025384216412174,
+   "total": 41.5,
    "moved": 2.0,
    "toward": "WSH",
    "for": [],
    "against": [
     [
-     "injury",
-     "ATL QB listed: Michael Penix Jr. Injured Reserve (2026-12-10)"
+     "quarterback",
+     "ATL are on Andy Dalton, not season leader Michael Penix Jr. (at least two games running); listed: Michael Penix Jr. Injured Reserve (2026-12-10)"
     ],
     [
      "form",
-     "ATL have lost 5 straight"
+     "ATL have lost 6 straight"
     ],
     [
      "line",
@@ -685,23 +641,23 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "CAR",
-    "record": "6-6",
-    "streak": -1,
+    "record": "7-6",
+    "streak": 1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "CIN",
-    "record": "8-4",
-    "streak": -1,
+    "record": "9-4",
+    "streak": 1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.43107562602294835,
-   "total": 50.5,
+   "fpi": 0.42911161983506185,
+   "total": 55.5,
    "moved": 1.0,
    "toward": "CIN",
    "for": [],
@@ -715,8 +671,8 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "HOU",
-    "record": "5-7",
-    "streak": -1,
+    "record": "5-8",
+    "streak": -2,
     "rest": 7,
     "qb": null,
     "qb_inj": []
@@ -729,16 +685,12 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4547630300184792,
-   "fpi": 0.48205365447786097,
+   "price": 0.4248920370873778,
+   "fpi": 0.47743553821762097,
    "total": 47.5,
-   "moved": 4.5,
+   "moved": 5.5,
    "toward": "JAX",
    "for": [
-    [
-     "form",
-     "last three games: HOU +8 a game, JAX -2"
-    ],
     [
      "situation",
      "JAX on 5 days' rest, HOU on 7"
@@ -747,7 +699,7 @@
    "against": [
     [
      "line",
-     "line has moved 4.5 toward JAX"
+     "line has moved 5.5 toward JAX"
     ]
    ]
   },
@@ -767,31 +719,27 @@
    },
    "fav": {
     "abbr": "NYJ",
-    "record": "4-8",
-    "streak": 2,
+    "record": "4-9",
+    "streak": -1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4101058393642264,
-   "fpi": 0.42991486767709614,
-   "total": 45.5,
-   "moved": 1.5,
+   "price": 0.3954463718532454,
+   "fpi": 0.4194964617121195,
+   "total": 44.5,
+   "moved": 2.0,
    "toward": "NYJ",
    "for": [
     [
      "situation",
      "ARI are off a bye"
-    ],
-    [
-     "situation",
-     "third straight road game for NYJ"
     ]
    ],
    "against": [
     [
      "line",
-     "line has moved 1.5 toward NYJ"
+     "line has moved 2 toward NYJ"
     ]
    ]
   },
@@ -803,27 +751,32 @@
    "when": "Sun 4:25pm",
    "dog": {
     "abbr": "LV",
-    "record": "5-7",
-    "streak": 1,
+    "record": "5-8",
+    "streak": -1,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "DEN",
-    "record": "9-3",
-    "streak": 1,
+    "record": "10-3",
+    "streak": 2,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3665860103968184,
-   "fpi": 0.27062988304231106,
-   "total": 43.5,
-   "moved": null,
-   "toward": null,
+   "price": 0.32471814186337733,
+   "fpi": 0.2566486462597869,
+   "total": 44.5,
+   "moved": 1.5,
+   "toward": "DEN",
    "for": [],
-   "against": []
+   "against": [
+    [
+     "line",
+     "line has moved 1.5 toward DEN"
+    ]
+   ]
   },
   {
    "league": "NFL",
@@ -841,18 +794,27 @@
    },
    "fav": {
     "abbr": "LAR",
-    "record": "7-5",
-    "streak": -1,
+    "record": "7-6",
+    "streak": -2,
     "rest": 7,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.31120973253416895,
-   "fpi": 0.32496348887774507,
+   "price": 0.3954463718532454,
+   "fpi": 0.3446340585864669,
    "total": 51.5,
-   "moved": 1.0,
-   "toward": "LAR",
-   "for": [],
+   "moved": 2.0,
+   "toward": "DAL",
+   "for": [
+    [
+     "form",
+     "LAR have lost 2 straight"
+    ],
+    [
+     "line",
+     "line has moved 2 toward DAL"
+    ]
+   ],
    "against": []
   },
   {
@@ -863,8 +825,8 @@
    "when": "Sun 8:20pm",
    "dog": {
     "abbr": "DET",
-    "record": "9-3",
-    "streak": 1,
+    "record": "10-3",
+    "streak": 2,
     "rest": 7,
     "qb": null,
     "qb_inj": []
@@ -877,16 +839,25 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873779,
-   "fpi": 0.4783408319706214,
+   "price": 0.3954463718532454,
+   "fpi": 0.4778278181559683,
    "total": 45.5,
-   "moved": 4.0,
+   "moved": 5.0,
    "toward": "MIN",
-   "for": [],
+   "for": [
+    [
+     "style",
+     "MIN give it away 1.2 times a game, DET 0.6"
+    ],
+    [
+     "line",
+     "FPI gives DET 48%, the market 40%"
+    ]
+   ],
    "against": [
     [
      "line",
-     "line has moved 4 toward MIN"
+     "line has moved 5 toward MIN"
     ]
    ]
   },
@@ -911,33 +882,57 @@
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-12-10",
-      "note": "inactive"
+      "date": "2026-12-14",
+      "note": "Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports."
+     },
+     {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-14",
+      "note": "Patriots head coach Mike Vrabel expressed optimism Monday about DeVito's (ribs) chances of playing Week 15 at Kansas City, Doug Kyed of the Boston Herald reports. \"I would imagine he'll be out there,\" Vrabel said. \"I know Tommy will do everything he can to be out there to help us.\""
      }
     ]
    },
    "fav": {
     "abbr": "KC",
-    "record": "9-3",
-    "streak": 1,
+    "record": "9-4",
+    "streak": -1,
     "rest": 8,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-14",
+      "note": "Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Patriots, Ian Rapoport of NFL Network reports."
+     }
+    ]
    },
-   "price": 0.2598073675968221,
-   "fpi": 0.19506160614304502,
-   "total": 41.5,
-   "moved": 6.0,
+   "price": 0.21317457087163838,
+   "fpi": 0.19939397502870437,
+   "total": 38.5,
+   "moved": 8.0,
    "toward": "KC",
-   "for": [],
+   "for": [
+    [
+     "injury",
+     "KC QB listed: Patrick Mahomes Questionable (2026-12-14)"
+    ],
+    [
+     "form",
+     "last three games: NE +9 a game, KC -2"
+    ],
+    [
+     "style",
+     "total of 38.5: few possessions, less room for the better team"
+    ]
+   ],
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-10)"
-    ],
-    [
-     "line",
-     "line has moved 6 toward KC"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-14), Tommy DeVito Questionable (2026-12-14)"
     ]
    ]
   },
@@ -949,36 +944,32 @@
    "when": "Mon 11:00am",
    "dog": {
     "abbr": "MTSU",
-    "record": "7-5",
-    "streak": 2,
-    "rest": 22,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "APP",
-    "record": "7-5",
-    "streak": -1,
-    "rest": 23,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4042257258869504,
-   "fpi": 0.4940281779942413,
+   "price": 0.35806478442778267,
+   "fpi": null,
    "total": 52.5,
-   "moved": null,
-   "toward": null,
-   "for": [
-    [
-     "style",
-     "APP give it away 1.6 times a game, MTSU 0.9"
-    ],
+   "moved": 2.0,
+   "toward": "APP",
+   "for": [],
+   "against": [
     [
      "line",
-     "FPI gives MTSU 49%, the market 40%"
+     "line has moved 2 toward APP"
     ]
-   ],
-   "against": []
+   ]
   },
   {
    "league": "CFB",
@@ -988,30 +979,30 @@
    "when": "Mon 2:30pm",
    "dog": {
     "abbr": "WMU",
-    "record": "8-4",
-    "streak": -1,
-    "rest": 26,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
    "fav": {
     "abbr": "TXST",
-    "record": "7-5",
-    "streak": -1,
-    "rest": 22,
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.22435249875681773,
-   "fpi": 0.2591593029739284,
-   "total": 56.5,
-   "moved": 5.0,
+   "price": 0.20662668774682014,
+   "fpi": null,
+   "total": 55.5,
+   "moved": 6.0,
    "toward": "TXST",
    "for": [],
    "against": [
     [
      "line",
-     "line has moved 5 toward TXST"
+     "line has moved 6 toward TXST"
     ]
    ]
   }
