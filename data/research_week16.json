@@ -1,6 +1,6 @@
 {
  "week": 16,
- "made": "Mon Dec 14, 4:48PM ET",
+ "made": "Wed Dec 16, 2:24AM ET",
  "source": "the whole slate; this week's board is not loaded yet",
  "games": [
   {
@@ -25,10 +25,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.1918191713881694,
-   "fpi": 0.22962701377240186,
-   "total": 49.5,
-   "moved": 14.0,
+   "price": 0.21317457087163838,
+   "fpi": 0.2299949026370478,
+   "total": 50.5,
+   "moved": 13.0,
    "toward": "SF",
    "for": [],
    "against": [
@@ -62,7 +62,7 @@
    },
    "price": 0.43978467981733405,
    "fpi": null,
-   "total": 65.5,
+   "total": 67.5,
    "moved": 0.5,
    "toward": "FAU",
    "for": [],
@@ -110,14 +110,6 @@
    "kickoff": "2026-12-19T01:00",
    "when": "Fri 8:00pm",
    "dog": {
-    "abbr": "IU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
     "abbr": "BYU",
     "record": "0-0",
     "streak": 0,
@@ -125,18 +117,21 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.46378241330310566,
+   "fav": {
+    "abbr": "IU",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4637824133031056,
    "fpi": null,
    "total": 44.5,
-   "moved": 4.0,
+   "moved": 1.0,
    "toward": "BYU",
    "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 4 toward BYU"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "NFL",
@@ -165,7 +160,7 @@
     "qb_inj": []
    },
    "price": 0.1918191713881694,
-   "fpi": 0.194018754335319,
+   "fpi": 0.19439378902564924,
    "total": 39.5,
    "moved": 13.0,
    "toward": "SEA",
@@ -199,10 +194,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873779,
-   "fpi": 0.40076648964187267,
-   "total": 55.5,
-   "moved": 1.0,
+   "price": 0.4101058393642264,
+   "fpi": 0.401557334119382,
+   "total": 56.5,
+   "moved": 0.5,
    "toward": "CHI",
    "for": [
     [
@@ -238,10 +233,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4042257258869504,
+   "price": 0.3925314342737797,
    "fpi": null,
    "total": 36.5,
-   "moved": 2.0,
+   "moved": 1.5,
    "toward": "IOWA",
    "for": [
     [
@@ -250,7 +245,7 @@
     ],
     [
      "line",
-     "line has moved 2 toward IOWA"
+     "line has moved 1.5 toward IOWA"
     ]
    ],
    "against": []
@@ -312,10 +307,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.33569451200559874,
+   "price": 0.32471814186337733,
    "fpi": null,
-   "total": 64.5,
-   "moved": 0.5,
+   "total": 62.5,
+   "moved": 1.0,
    "toward": "MIA",
    "for": [],
    "against": []
@@ -355,8 +350,8 @@
     "qb_inj": []
    },
    "price": 0.15321840636734896,
-   "fpi": 0.16236785991429725,
-   "total": 43.5,
+   "fpi": 0.16257265640567198,
+   "total": 42.5,
    "moved": 3.0,
    "toward": "GB",
    "for": [],
@@ -398,8 +393,8 @@
     "qb_inj": []
    },
    "price": 0.4547630300184792,
-   "fpi": 0.5426535904234968,
-   "total": 48.5,
+   "fpi": 0.5424432345052633,
+   "total": 47.5,
    "moved": 3.0,
    "toward": "TEN",
    "for": [
@@ -442,8 +437,8 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.3851838587354197,
-   "total": 39.5,
+   "fpi": 0.384488945627395,
+   "total": 41.5,
    "moved": 1.5,
    "toward": "CLE",
    "for": [
@@ -483,8 +478,8 @@
    },
    "fav": {
     "abbr": "PIT",
-    "record": "8-4",
-    "streak": 2,
+    "record": "8-5",
+    "streak": -1,
     "rest": 5,
     "qb": {
      "now": "Mason Rudolph",
@@ -494,7 +489,7 @@
     "qb_inj": []
    },
    "price": 0.4248920370873779,
-   "fpi": 0.3025357734630806,
+   "fpi": 0.33826717075367874,
    "total": 38.5,
    "moved": 5.0,
    "toward": "PIT",
@@ -558,8 +553,8 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.25533235347732974,
-   "total": 45.5,
+   "fpi": 0.2552106532570457,
+   "total": 42.5,
    "moved": 3.0,
    "toward": "TB",
    "for": [],
@@ -613,7 +608,7 @@
     "qb_inj": []
    },
    "price": 0.3384611195106897,
-   "fpi": 0.27025384216412174,
+   "fpi": 0.2694274729551316,
    "total": 41.5,
    "moved": 2.0,
    "toward": "WSH",
@@ -656,7 +651,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.42911161983506185,
+   "fpi": 0.42931984122934774,
    "total": 55.5,
    "moved": 1.0,
    "toward": "CIN",
@@ -670,6 +665,22 @@
    "kickoff": "2026-12-20T18:00",
    "when": "Sun 1:00pm",
    "dog": {
+    "abbr": "JAX",
+    "record": "9-4",
+    "streak": 1,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": [
+     {
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-15",
+      "note": "The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports."
+     }
+    ]
+   },
+   "fav": {
     "abbr": "HOU",
     "record": "5-8",
     "streak": -2,
@@ -677,29 +688,25 @@
     "qb": null,
     "qb_inj": []
    },
-   "fav": {
-    "abbr": "JAX",
-    "record": "8-4",
-    "streak": -1,
-    "rest": 5,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.4248920370873778,
-   "fpi": 0.47743553821762097,
-   "total": 47.5,
-   "moved": 5.5,
-   "toward": "JAX",
+   "price": 0.3954463718532454,
+   "fpi": 0.4538923160704983,
+   "total": 42.5,
+   "moved": 0.5,
+   "toward": "HOU",
    "for": [
     [
-     "situation",
-     "JAX on 5 days' rest, HOU on 7"
+     "form",
+     "HOU have lost 2 straight"
     ]
    ],
    "against": [
     [
-     "line",
-     "line has moved 5.5 toward JAX"
+     "injury",
+     "JAX QB listed: Trevor Lawrence Questionable (2026-12-15)"
+    ],
+    [
+     "situation",
+     "JAX on 5 days' rest, HOU on 7"
     ]
    ]
   },
@@ -725,10 +732,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
-   "fpi": 0.4194964617121195,
-   "total": 44.5,
-   "moved": 2.0,
+   "price": 0.3665860103968184,
+   "fpi": 0.4201478916192571,
+   "total": 43.5,
+   "moved": 3.0,
    "toward": "NYJ",
    "for": [
     [
@@ -739,7 +746,7 @@
    "against": [
     [
      "line",
-     "line has moved 2 toward NYJ"
+     "line has moved 3 toward NYJ"
     ]
    ]
   },
@@ -765,16 +772,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.32471814186337733,
-   "fpi": 0.2566486462597869,
+   "price": 0.31120973253416895,
+   "fpi": 0.2558438254638963,
    "total": 44.5,
-   "moved": 1.5,
+   "moved": 2.0,
    "toward": "DEN",
    "for": [],
    "against": [
     [
      "line",
-     "line has moved 1.5 toward DEN"
+     "line has moved 2 toward DEN"
     ]
    ]
   },
@@ -801,7 +808,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.3446340585864669,
+   "fpi": 0.3438810416108533,
    "total": 51.5,
    "moved": 2.0,
    "toward": "DAL",
@@ -839,10 +846,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
-   "fpi": 0.4778278181559683,
+   "price": 0.3665860103968184,
+   "fpi": 0.47550463988792213,
    "total": 45.5,
-   "moved": 5.0,
+   "moved": 6.0,
    "toward": "MIN",
    "for": [
     [
@@ -851,13 +858,13 @@
     ],
     [
      "line",
-     "FPI gives DET 48%, the market 40%"
+     "FPI gives DET 48%, the market 37%"
     ]
    ],
    "against": [
     [
      "line",
-     "line has moved 5 toward MIN"
+     "line has moved 6 toward MIN"
     ]
    ]
   },
@@ -879,18 +886,18 @@
     },
     "qb_inj": [
      {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-15",
+      "note": "Patriots head coach Mike Vrabel said that DeVito (rib) won't participate in Tuesday's bonus practice, Mark Daniels of MassLive.com reports."
+     },
+     {
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
       "date": "2026-12-14",
       "note": "Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports."
-     },
-     {
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-14",
-      "note": "Patriots head coach Mike Vrabel expressed optimism Monday about DeVito's (ribs) chances of playing Week 15 at Kansas City, Doug Kyed of the Boston Herald reports. \"I would imagine he'll be out there,\" Vrabel said. \"I know Tommy will do everything he can to be out there to help us.\""
      }
     ]
    },
@@ -911,7 +918,7 @@
     ]
    },
    "price": 0.21317457087163838,
-   "fpi": 0.19939397502870437,
+   "fpi": 0.2004117196285613,
    "total": 38.5,
    "moved": 8.0,
    "toward": "KC",
@@ -932,7 +939,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-14), Tommy DeVito Questionable (2026-12-14)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-15), Drake Maye Out (2026-12-14)"
     ]
    ]
   },
