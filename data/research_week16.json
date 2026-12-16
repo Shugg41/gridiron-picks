@@ -1,7 +1,7 @@
 {
  "week": 16,
- "made": "Wed Dec 16, 2:24AM ET",
- "source": "the whole slate; this week's board is not loaded yet",
+ "made": "Wed Dec 16, 6:16PM ET",
+ "source": "the 16 games on the week 16 board",
  "games": [
   {
    "league": "NFL",
@@ -37,101 +37,6 @@
      "SF have won 6 straight"
     ]
    ]
-  },
-  {
-   "league": "CFB",
-   "away": "CONN",
-   "home": "FAU",
-   "kickoff": "2026-12-18T16:00",
-   "when": "Fri 11:00am",
-   "dog": {
-    "abbr": "FAU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "CONN",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.43978467981733405,
-   "fpi": null,
-   "total": 67.5,
-   "moved": 0.5,
-   "toward": "FAU",
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "CIN",
-   "home": "ALA",
-   "kickoff": "2026-12-18T19:30",
-   "when": "Fri 2:30pm",
-   "dog": {
-    "abbr": "CIN",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "ALA",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.19808400351959676,
-   "fpi": null,
-   "total": 54.5,
-   "moved": 2.5,
-   "toward": "ALA",
-   "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 2.5 toward ALA"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
-   "away": "IU",
-   "home": "BYU",
-   "kickoff": "2026-12-19T01:00",
-   "when": "Fri 8:00pm",
-   "dog": {
-    "abbr": "BYU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "IU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.4637824133031056,
-   "fpi": null,
-   "total": 44.5,
-   "moved": 1.0,
-   "toward": "BYU",
-   "for": [],
-   "against": []
   },
   {
    "league": "NFL",
@@ -212,110 +117,6 @@
    "against": []
   },
   {
-   "league": "CFB",
-   "away": "IOWA",
-   "home": "TENN",
-   "kickoff": "2026-12-19T17:00",
-   "when": "Sat 12:00pm",
-   "dog": {
-    "abbr": "IOWA",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "TENN",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.3925314342737797,
-   "fpi": null,
-   "total": 36.5,
-   "moved": 1.5,
-   "toward": "IOWA",
-   "for": [
-    [
-     "style",
-     "total of 36.5: few possessions, less room for the better team"
-    ],
-    [
-     "line",
-     "line has moved 1.5 toward IOWA"
-    ]
-   ],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "BOIS",
-   "home": "TEX",
-   "kickoff": "2026-12-19T20:30",
-   "when": "Sat 3:30pm",
-   "dog": {
-    "abbr": "BOIS",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "TEX",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.1310987907017298,
-   "fpi": null,
-   "total": 51.5,
-   "moved": 2.5,
-   "toward": "BOIS",
-   "for": [
-    [
-     "line",
-     "line has moved 2.5 toward BOIS"
-    ]
-   ],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "TTU",
-   "home": "MIA",
-   "kickoff": "2026-12-20T00:30",
-   "when": "Sat 7:30pm",
-   "dog": {
-    "abbr": "TTU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "MIA",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.32471814186337733,
-   "fpi": null,
-   "total": 62.5,
-   "moved": 1.0,
-   "toward": "MIA",
-   "for": [],
-   "against": []
-  },
-  {
    "league": "NFL",
    "away": "MIA",
    "home": "GB",
@@ -336,8 +137,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-14",
-      "note": "Dolphins head coach Jeff Hafley said Monday that Willis (groin) will be evaluated over the next few days before a decision is made on his availability for a Week 15 game against the Packers, Marcel Louis-Jacques of ESPN.com reports."
+      "date": "2026-12-16",
+      "note": "Willis (groin) was limited in practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
      }
     ]
    },
@@ -358,7 +159,7 @@
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-14)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-16)"
     ],
     [
      "form",
@@ -377,14 +178,6 @@
    "kickoff": "2026-12-20T18:00",
    "when": "Sun 1:00pm",
    "dog": {
-    "abbr": "IND",
-    "record": "4-9",
-    "streak": 1,
-    "rest": 7,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
     "abbr": "TEN",
     "record": "2-11",
     "streak": -1,
@@ -392,23 +185,26 @@
     "qb": null,
     "qb_inj": []
    },
+   "fav": {
+    "abbr": "IND",
+    "record": "4-9",
+    "streak": 1,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
    "price": 0.4547630300184792,
-   "fpi": 0.5424432345052633,
-   "total": 47.5,
-   "moved": 3.0,
-   "toward": "TEN",
+   "fpi": 0.4575567654947367,
+   "total": 48.5,
+   "moved": null,
+   "toward": null,
    "for": [
     [
-     "line",
-     "FPI makes IND the favourite (54%)"
+     "style",
+     "IND give it away 1.7 times a game, TEN 1.1"
     ]
    ],
-   "against": [
-    [
-     "line",
-     "line has moved 3 toward TEN"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "NFL",
@@ -490,7 +286,7 @@
    },
    "price": 0.4248920370873779,
    "fpi": 0.33826717075367874,
-   "total": 38.5,
+   "total": 39.5,
    "moved": 5.0,
    "toward": "PIT",
    "for": [
@@ -501,10 +297,6 @@
     [
      "situation",
      "PIT on 5 days' rest, BAL on 7"
-    ],
-    [
-     "style",
-     "total of 38.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
@@ -539,8 +331,8 @@
       "name": "Tyler Shough",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-12-13",
-      "note": "Saints head coach Kellen Moore said after Sunday's 52-35 loss to the Panthers that he doesn't expect Shough (shoulder) to be available for a Week 15 game versus the Buccaneers and reiterated that no decision has been made on the quarterback's availability for the remainder of the season, Katherine Terrell of ESPN.com reports."
+      "date": "2026-12-16",
+      "note": "Shough (shoulder) said Wednesday that he isn't throwing yet but hopes to do so \"in the next week or two,\" Jeff Nowak of The Big 870 New Orleans reports."
      }
     ]
    },
@@ -561,7 +353,7 @@
    "against": [
     [
      "quarterback",
-     "NO are on Spencer Rattler, not season leader Tyler Shough (at least two games running); listed: Tyler Shough Out (2026-12-13)"
+     "NO are on Spencer Rattler, not season leader Tyler Shough (at least two games running); listed: Tyler Shough Out (2026-12-16)"
     ],
     [
      "form",
@@ -576,7 +368,7 @@
   {
    "league": "NFL",
    "away": "ATL",
-   "home": "WSH",
+   "home": "WAS",
    "kickoff": "2026-12-20T18:00",
    "when": "Sun 1:00pm",
    "dog": {
@@ -589,18 +381,10 @@
      "leader": "Michael Penix Jr.",
      "settled": true
     },
-    "qb_inj": [
-     {
-      "name": "Michael Penix Jr.",
-      "pos": "QB",
-      "status": "Injured Reserve",
-      "date": "2026-12-10",
-      "note": "Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports."
-     }
-    ]
+    "qb_inj": []
    },
    "fav": {
-    "abbr": "WSH",
+    "abbr": "WAS",
     "record": "6-7",
     "streak": 1,
     "rest": 7,
@@ -611,12 +395,12 @@
    "fpi": 0.2694274729551316,
    "total": 41.5,
    "moved": 2.0,
-   "toward": "WSH",
+   "toward": "WAS",
    "for": [],
    "against": [
     [
      "quarterback",
-     "ATL are on Andy Dalton, not season leader Michael Penix Jr. (at least two games running); listed: Michael Penix Jr. Injured Reserve (2026-12-10)"
+     "ATL are on Andy Dalton, not season leader Michael Penix Jr. (at least two games running)"
     ],
     [
      "form",
@@ -624,7 +408,7 @@
     ],
     [
      "line",
-     "line has moved 2 toward WSH"
+     "line has moved 2 toward WAS"
     ]
    ]
   },
@@ -660,12 +444,12 @@
   },
   {
    "league": "NFL",
-   "away": "JAX",
+   "away": "JAC",
    "home": "HOU",
    "kickoff": "2026-12-20T18:00",
    "when": "Sun 1:00pm",
    "dog": {
-    "abbr": "JAX",
+    "abbr": "JAC",
     "record": "9-4",
     "streak": 1,
     "rest": 5,
@@ -675,8 +459,8 @@
       "name": "Trevor Lawrence",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-15",
-      "note": "The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports."
+      "date": "2026-12-16",
+      "note": "Lawrence (concussion) wasn't seen during the media-access portion of Wednesday's practice, Demetrius Harvey of The Florida Times-Union reports."
      }
     ]
    },
@@ -688,11 +472,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
+   "price": 0.4101058393642264,
    "fpi": 0.4538923160704983,
    "total": 42.5,
-   "moved": 0.5,
-   "toward": "HOU",
+   "moved": null,
+   "toward": null,
    "for": [
     [
      "form",
@@ -702,11 +486,11 @@
    "against": [
     [
      "injury",
-     "JAX QB listed: Trevor Lawrence Questionable (2026-12-15)"
+     "JAC QB listed: Trevor Lawrence Questionable (2026-12-16)"
     ],
     [
      "situation",
-     "JAX on 5 days' rest, HOU on 7"
+     "JAC on 5 days' rest, HOU on 7"
     ]
    ]
   },
@@ -772,23 +556,23 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.31120973253416895,
+   "price": 0.29795092300728476,
    "fpi": 0.2558438254638963,
-   "total": 44.5,
-   "moved": 2.0,
+   "total": 45.5,
+   "moved": 2.5,
    "toward": "DEN",
    "for": [],
    "against": [
     [
      "line",
-     "line has moved 2 toward DEN"
+     "line has moved 2.5 toward DEN"
     ]
    ]
   },
   {
    "league": "NFL",
    "away": "DAL",
-   "home": "LAR",
+   "home": "LA",
    "kickoff": "2026-12-20T21:25",
    "when": "Sun 4:25pm",
    "dog": {
@@ -800,7 +584,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "LAR",
+    "abbr": "LA",
     "record": "7-6",
     "streak": -2,
     "rest": 7,
@@ -815,7 +599,7 @@
    "for": [
     [
      "form",
-     "LAR have lost 2 straight"
+     "LA have lost 2 straight"
     ],
     [
      "line",
@@ -848,7 +632,7 @@
    },
    "price": 0.3665860103968184,
    "fpi": 0.47550463988792213,
-   "total": 45.5,
+   "total": 44.5,
    "moved": 6.0,
    "toward": "MIN",
    "for": [
@@ -889,8 +673,8 @@
       "name": "Tommy DeVito",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-15",
-      "note": "Patriots head coach Mike Vrabel said that DeVito (rib) won't participate in Tuesday's bonus practice, Mark Daniels of MassLive.com reports."
+      "date": "2026-12-16",
+      "note": "DeVito (ribs) said Wednesday that he is ready to play Monday against the Chiefs, Doug Kyed of the Boston Herald reports. \"I'd go out there if one leg if I had to,\" DeVito said."
      },
      {
       "name": "Drake Maye",
@@ -919,7 +703,7 @@
    },
    "price": 0.21317457087163838,
    "fpi": 0.2004117196285613,
-   "total": 38.5,
+   "total": 37.5,
    "moved": 8.0,
    "toward": "KC",
    "for": [
@@ -933,83 +717,13 @@
     ],
     [
      "style",
-     "total of 38.5: few possessions, less room for the better team"
+     "total of 37.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-15), Drake Maye Out (2026-12-14)"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
-   "away": "APP",
-   "home": "MTSU",
-   "kickoff": "2026-12-21T16:00",
-   "when": "Mon 11:00am",
-   "dog": {
-    "abbr": "MTSU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "APP",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.35806478442778267,
-   "fpi": null,
-   "total": 52.5,
-   "moved": 2.0,
-   "toward": "APP",
-   "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 2 toward APP"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
-   "away": "WMU",
-   "home": "TXST",
-   "kickoff": "2026-12-21T19:30",
-   "when": "Mon 2:30pm",
-   "dog": {
-    "abbr": "WMU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "TXST",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.20662668774682014,
-   "fpi": null,
-   "total": 55.5,
-   "moved": 6.0,
-   "toward": "TXST",
-   "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 6 toward TXST"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-16), Drake Maye Out (2026-12-14)"
     ]
    ]
   }

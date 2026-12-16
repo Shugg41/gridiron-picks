@@ -1,6 +1,6 @@
 # Week 16 research
 
-Built Wed Dec 16, 2:24AM ET from ESPN data (the whole slate; this week's board is not loaded yet). 24 games read, 6 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Wed Dec 16, 6:16PM ET from ESPN data (the 16 games on the week 16 board). 16 games read, 5 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -14,32 +14,17 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (line): line has moved 1.5 toward CLE
 - *against* (quarterback): CLE are on Shedeur Sanders, not season leader Deshaun Watson (at least two games running)
 
-### IOWA over TENN — 39% · IOWA @ TENN · Sat 12:00pm
-- IOWA: 0-0
-- TENN: 0-0
-- **for** (style): total of 36.5: few possessions, less room for the better team
-- **for** (line): line has moved 1.5 toward IOWA
-
 ### CHI over BUF — 41% · CHI @ BUF · Sat 8:20pm
 - CHI: 11-2, won 8 straight, last: beat MIA 29-23
 - BUF: 11-2, last: beat GB 40-37
 - **for** (form): CHI have won 8 straight
 - **for** (form): last three games: CHI +9 a game, BUF +1
 
-### DAL over LAR — 40% · DAL @ LAR · Sun 4:25pm
+### DAL over LA — 40% · DAL @ LA · Sun 4:25pm
 - DAL: 5-8, lost 2 straight, last: lost to SEA 10-36
-- LAR: 7-6, lost 2 straight, last: lost to SF 12-27
-- **for** (form): LAR have lost 2 straight
+- LA: 7-6, lost 2 straight, last: lost to SF 12-27
+- **for** (form): LA have lost 2 straight
 - **for** (line): line has moved 2 toward DAL
-
-### BAL over PIT — 42% · BAL @ PIT · Sun 1:00pm
-- BAL: 4-9, lost 8 straight, last: lost to TB 32-33
-- PIT: 8-5, last: lost to JAX 9-27
-- **for** (quarterback): PIT are on Mason Rudolph, not season leader Aaron Rodgers (at least two games running)
-- **for** (situation): PIT on 5 days' rest, BAL on 7
-- **for** (style): total of 38.5: few possessions, less room for the better team
-- *against* (form): BAL have lost 8 straight
-- *against* (line): line has moved 5 toward PIT
 
 ### DET over MIN — 37% · DET @ MIN · Sun 8:20pm
 - DET: 10-3, won 2 straight, last: beat TEN 31-24
@@ -48,31 +33,28 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (line): FPI gives DET 48%, the market 37%
 - *against* (line): line has moved 6 toward MIN
 
+### TEN over IND — 45% · IND @ TEN · Sun 1:00pm
+- TEN: 2-11, last: lost to DET 24-31
+- IND: 4-9, last: beat PHI 27-0
+- **for** (style): IND give it away 1.7 times a game, TEN 1.1
+
 ## Every game
 
 | game | when | favourite | dog % | total | move | for | against |
 |---|---|---|---|---|---|---|---|
 | SF @ LAC | Thu 8:15pm | SF | 21% | 50.5 | 13 to SF | 0 | 1 |
-| CONN @ FAU | Fri 11:00am | CONN | 44% | 67.5 | 0.5 to FAU | 0 | 0 |
-| CIN @ ALA | Fri 2:30pm | ALA | 20% | 54.5 | 2.5 to ALA | 0 | 1 |
-| IU @ BYU | Fri 8:00pm | IU | 46% | 44.5 | 1 to BYU | 0 | 0 |
-| IOWA @ TENN | Sat 12:00pm | TENN | 39% | 36.5 | 1.5 to IOWA | 2 | 0 |
-| BOIS @ TEX | Sat 3:30pm | TEX | 13% | 51.5 | 2.5 to BOIS | 1 | 0 |
 | SEA @ PHI | Sat 5:00pm | SEA | 19% | 39.5 | 13 to SEA | 0 | 1 |
-| TTU @ MIA | Sat 7:30pm | MIA | 32% | 62.5 | 1 to MIA | 0 | 0 |
 | CHI @ BUF | Sat 8:20pm | BUF | 41% | 56.5 | 0.5 to CHI | 2 | 0 |
 | MIA @ GB | Sun 1:00pm | GB | 15% | 42.5 | 3 to GB | 0 | 3 |
-| IND @ TEN | Sun 1:00pm | TEN | 45% | 47.5 | 3 to TEN | 1 | 1 |
+| IND @ TEN | Sun 1:00pm | IND | 45% | 48.5 |  | 1 | 0 |
 | CLE @ NYG | Sun 1:00pm | NYG | 41% | 41.5 | 1.5 to CLE | 3 | 1 |
-| BAL @ PIT | Sun 1:00pm | PIT | 42% | 38.5 | 5 to PIT | 3 | 2 |
+| BAL @ PIT | Sun 1:00pm | PIT | 42% | 39.5 | 5 to PIT | 2 | 2 |
 | NO @ TB | Sun 1:00pm | TB | 31% | 42.5 | 3 to TB | 0 | 3 |
-| ATL @ WSH | Sun 1:00pm | WSH | 34% | 41.5 | 2 to WSH | 0 | 3 |
+| ATL @ WAS | Sun 1:00pm | WAS | 34% | 41.5 | 2 to WAS | 0 | 3 |
 | CIN @ CAR | Sun 1:00pm | CIN | 40% | 55.5 | 1 to CIN | 0 | 0 |
-| JAX @ HOU | Sun 1:00pm | HOU | 40% | 42.5 | 0.5 to HOU | 1 | 2 |
+| JAC @ HOU | Sun 1:00pm | HOU | 41% | 42.5 |  | 1 | 2 |
 | NYJ @ ARI | Sun 4:05pm | NYJ | 37% | 43.5 | 3 to NYJ | 1 | 1 |
-| DEN @ LV | Sun 4:25pm | DEN | 31% | 44.5 | 2 to DEN | 0 | 1 |
-| DAL @ LAR | Sun 4:25pm | LAR | 40% | 51.5 | 2 to DAL | 2 | 0 |
-| DET @ MIN | Sun 8:20pm | MIN | 37% | 45.5 | 6 to MIN | 2 | 1 |
-| APP @ MTSU | Mon 11:00am | APP | 36% | 52.5 | 2 to APP | 0 | 1 |
-| WMU @ TXST | Mon 2:30pm | TXST | 21% | 55.5 | 6 to TXST | 0 | 1 |
-| NE @ KC | Mon 8:15pm | KC | 21% | 38.5 | 8 to KC | 3 | 1 |
+| DEN @ LV | Sun 4:25pm | DEN | 30% | 45.5 | 2.5 to DEN | 0 | 1 |
+| DAL @ LA | Sun 4:25pm | LA | 40% | 51.5 | 2 to DAL | 2 | 0 |
+| DET @ MIN | Sun 8:20pm | MIN | 37% | 44.5 | 6 to MIN | 2 | 1 |
+| NE @ KC | Mon 8:15pm | KC | 21% | 37.5 | 8 to KC | 3 | 1 |
