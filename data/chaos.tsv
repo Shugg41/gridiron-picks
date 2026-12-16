@@ -31,3 +31,5 @@ season	week	away	home	team	price	kind	reason	flagged	taken	result
 2026	15	IND	PHI	IND	0.4249	quarterback	PHI on Milton: 2 late INTs blowing 15-pt lead at ARI Dec 6; line moved 3 to IND	2026-12-09		
 2026	15	NAVY	ARMY	ARMY	0.4398	style	Option, total 37.5; NAVY 1.3 giveaways a game vs ARMY 0.5; FPI 59% ARMY	2026-12-09		
 2026	15	TB	BAL	TB	0.4249	quarterback	Lamar on IR (thumb); BAL lost 7 straight; line moved 3.5 to TB, FPI 59% TB	2026-12-09		
+2026	16	CHI	BUF	CHI	0.4101	form	CHI won 8 straight, +9 a game last three vs BUF +1	2026-12-16		
+2026	16	CLE	NYG	CLE	0.4101	form	NYG lost 2 straight, -11 a game last three; CLE +9; line moved 1.5 to CLE	2026-12-16		
