@@ -1,6 +1,6 @@
 # Week 16 research
 
-Built Wed Dec 16, 6:16PM ET from ESPN data (the 16 games on the week 16 board). 16 games read, 5 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Wed Dec 16, 7:57PM ET from ESPN data (the 16 games on the week 16 board). 16 games read, 5 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
