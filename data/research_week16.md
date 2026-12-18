@@ -1,6 +1,6 @@
 # Week 16 research
 
-Built Wed Dec 16, 7:57PM ET from ESPN data (the 16 games on the week 16 board). 16 games read, 5 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Thu Dec 17, 7:35PM ET from ESPN data (the 16 games on the week 16 board). 16 games read, 7 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -26,6 +26,19 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (form): LA have lost 2 straight
 - **for** (line): line has moved 2 toward DAL
 
+### CAR over CIN — 40% · CIN @ CAR · Sun 1:00pm
+- CAR: 7-6, last: beat NO 52-35
+- CIN: 9-4, last: beat KC 30-20
+- **for** (injury): CIN QB listed: Joe Burrow Questionable (2026-12-17)
+- ESPN, 2026-12-17: Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.
+
+### ARI over NYJ — 34% · NYJ @ ARI · Sun 4:05pm
+- ARI: 4-9, last: beat PHI 39-38
+- NYJ: 4-9, last: lost to DEN 22-24
+- **for** (situation): ARI are off a bye
+- **for** (line): FPI gives ARI 42%, the market 34%
+- *against* (line): line has moved 4 toward NYJ
+
 ### DET over MIN — 37% · DET @ MIN · Sun 8:20pm
 - DET: 10-3, won 2 straight, last: beat TEN 31-24
 - MIN: 10-3, won 3 straight, last: beat NE 10-9
@@ -42,8 +55,8 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 
 | game | when | favourite | dog % | total | move | for | against |
 |---|---|---|---|---|---|---|---|
-| SF @ LAC | Thu 8:15pm | SF | 21% | 50.5 | 13 to SF | 0 | 1 |
-| SEA @ PHI | Sat 5:00pm | SEA | 19% | 39.5 | 13 to SEA | 0 | 1 |
+| SF @ LAC | Thu 8:15pm | SF | 24% | 50.5 | 12 to SF | 0 | 1 |
+| SEA @ PHI | Sat 5:00pm | SEA | 19% | 38.5 | 13 to SEA | 1 | 1 |
 | CHI @ BUF | Sat 8:20pm | BUF | 41% | 56.5 | 0.5 to CHI | 2 | 0 |
 | MIA @ GB | Sun 1:00pm | GB | 15% | 42.5 | 3 to GB | 0 | 3 |
 | IND @ TEN | Sun 1:00pm | IND | 45% | 48.5 |  | 1 | 0 |
@@ -51,10 +64,10 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | BAL @ PIT | Sun 1:00pm | PIT | 42% | 39.5 | 5 to PIT | 2 | 2 |
 | NO @ TB | Sun 1:00pm | TB | 31% | 42.5 | 3 to TB | 0 | 3 |
 | ATL @ WAS | Sun 1:00pm | WAS | 34% | 41.5 | 2 to WAS | 0 | 3 |
-| CIN @ CAR | Sun 1:00pm | CIN | 40% | 55.5 | 1 to CIN | 0 | 0 |
-| JAC @ HOU | Sun 1:00pm | HOU | 41% | 42.5 |  | 1 | 2 |
-| NYJ @ ARI | Sun 4:05pm | NYJ | 37% | 43.5 | 3 to NYJ | 1 | 1 |
+| CIN @ CAR | Sun 1:00pm | CIN | 40% | 55.5 | 1 to CIN | 1 | 0 |
+| JAC @ HOU | Sun 1:00pm | HOU | 41% | 41.5 |  | 1 | 2 |
+| NYJ @ ARI | Sun 4:05pm | NYJ | 34% | 43.5 | 4 to NYJ | 2 | 1 |
 | DEN @ LV | Sun 4:25pm | DEN | 30% | 45.5 | 2.5 to DEN | 0 | 1 |
 | DAL @ LA | Sun 4:25pm | LA | 40% | 51.5 | 2 to DAL | 2 | 0 |
 | DET @ MIN | Sun 8:20pm | MIN | 37% | 44.5 | 6 to MIN | 2 | 1 |
-| NE @ KC | Mon 8:15pm | KC | 21% | 37.5 | 8 to KC | 3 | 1 |
+| NE @ KC | Mon 8:15pm | KC | 21% | 37.5 | 8 to KC | 2 | 1 |

@@ -1,6 +1,6 @@
 {
  "week": 16,
- "made": "Wed Dec 16, 7:57PM ET",
+ "made": "Thu Dec 17, 7:35PM ET",
  "source": "the 16 games on the week 16 board",
  "games": [
   {
@@ -25,10 +25,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.21317457087163838,
+   "price": 0.235855796216213,
    "fpi": 0.2299949026370478,
    "total": 50.5,
-   "moved": 13.0,
+   "moved": 12.0,
    "toward": "SF",
    "for": [],
    "against": [
@@ -66,10 +66,15 @@
    },
    "price": 0.1918191713881694,
    "fpi": 0.19439378902564924,
-   "total": 39.5,
+   "total": 38.5,
    "moved": 13.0,
    "toward": "SEA",
-   "for": [],
+   "for": [
+    [
+     "style",
+     "total of 38.5: few possessions, less room for the better team"
+    ]
+   ],
    "against": [
     [
      "quarterback",
@@ -137,8 +142,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-16",
-      "note": "Willis (groin) was limited in practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
+      "date": "2026-12-17",
+      "note": "Willis (groin) was listed as a limited participant at Thursday's practice, C. Isaiah Smalls of the Miami Herald reports."
      }
     ]
    },
@@ -159,7 +164,7 @@
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-16)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-17)"
     ],
     [
      "form",
@@ -233,7 +238,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.384488945627395,
+   "fpi": 0.3785397507992062,
    "total": 41.5,
    "moved": 1.5,
    "toward": "CLE",
@@ -432,14 +437,27 @@
     "streak": 1,
     "rest": 7,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-17",
+      "note": "Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
+     }
+    ]
    },
    "price": 0.3954463718532454,
    "fpi": 0.42931984122934774,
    "total": 55.5,
    "moved": 1.0,
    "toward": "CIN",
-   "for": [],
+   "for": [
+    [
+     "injury",
+     "CIN QB listed: Joe Burrow Questionable (2026-12-17)"
+    ]
+   ],
    "against": []
   },
   {
@@ -474,7 +492,7 @@
    },
    "price": 0.4101058393642264,
    "fpi": 0.4538923160704983,
-   "total": 42.5,
+   "total": 41.5,
    "moved": null,
    "toward": null,
    "for": [
@@ -516,21 +534,25 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3665860103968184,
+   "price": 0.33846111951068963,
    "fpi": 0.4201478916192571,
    "total": 43.5,
-   "moved": 3.0,
+   "moved": 4.0,
    "toward": "NYJ",
    "for": [
     [
      "situation",
      "ARI are off a bye"
+    ],
+    [
+     "line",
+     "FPI gives ARI 42%, the market 34%"
     ]
    ],
    "against": [
     [
      "line",
-     "line has moved 3 toward NYJ"
+     "line has moved 4 toward NYJ"
     ]
    ]
   },
@@ -673,8 +695,8 @@
       "name": "Tommy DeVito",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-16",
-      "note": "DeVito (ribs) said Wednesday that he is ready to play Monday against the Chiefs, Doug Kyed of the Boston Herald reports. \"I'd go out there if one leg if I had to,\" DeVito said."
+      "date": "2026-12-17",
+      "note": "The Patriots listed DeVito as a limited participant in Thursday's practice due to a chest injury."
      },
      {
       "name": "Drake Maye",
@@ -691,15 +713,7 @@
     "streak": -1,
     "rest": 8,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Patrick Mahomes",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-14",
-      "note": "Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Patriots, Ian Rapoport of NFL Network reports."
-     }
-    ]
+    "qb_inj": []
    },
    "price": 0.21317457087163838,
    "fpi": 0.2004117196285613,
@@ -707,10 +721,6 @@
    "moved": 8.0,
    "toward": "KC",
    "for": [
-    [
-     "injury",
-     "KC QB listed: Patrick Mahomes Questionable (2026-12-14)"
-    ],
     [
      "form",
      "last three games: NE +9 a game, KC -2"
@@ -723,7 +733,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-16), Drake Maye Out (2026-12-14)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-17), Drake Maye Out (2026-12-14)"
     ]
    ]
   }
