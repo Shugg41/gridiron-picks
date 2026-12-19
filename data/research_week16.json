@@ -1,6 +1,6 @@
 {
  "week": 16,
- "made": "Thu Dec 17, 7:35PM ET",
+ "made": "Fri Dec 18, 7:29PM ET",
  "source": "the 16 games on the week 16 board",
  "games": [
   {
@@ -26,7 +26,7 @@
     "qb_inj": []
    },
    "price": 0.235855796216213,
-   "fpi": 0.2299949026370478,
+   "fpi": 0.22078478573124777,
    "total": 50.5,
    "moved": 12.0,
    "toward": "SF",
@@ -65,7 +65,7 @@
     "qb_inj": []
    },
    "price": 0.1918191713881694,
-   "fpi": 0.19439378902564924,
+   "fpi": 0.19516607840513117,
    "total": 38.5,
    "moved": 13.0,
    "toward": "SEA",
@@ -105,7 +105,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.401557334119382,
+   "fpi": 0.4020261732578986,
    "total": 56.5,
    "moved": 0.5,
    "toward": "CHI",
@@ -142,8 +142,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-17",
-      "note": "Willis (groin) was listed as a limited participant at Thursday's practice, C. Isaiah Smalls of the Miami Herald reports."
+      "date": "2026-12-18",
+      "note": "Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
      }
     ]
    },
@@ -155,16 +155,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.15321840636734896,
-   "fpi": 0.16257265640567198,
+   "price": 0.14443448356198263,
+   "fpi": 0.16262853914999276,
    "total": 42.5,
-   "moved": 3.0,
+   "moved": 3.5,
    "toward": "GB",
    "for": [],
    "against": [
     [
      "quarterback",
-     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-17)"
+     "MIA are on Kyle McCord, not season leader Malik Willis (at least two games running); listed: Malik Willis Injured Reserve (2026-12-18)"
     ],
     [
      "form",
@@ -172,7 +172,7 @@
     ],
     [
      "line",
-     "line has moved 3 toward GB"
+     "line has moved 3.5 toward GB"
     ]
    ]
   },
@@ -199,7 +199,7 @@
     "qb_inj": []
    },
    "price": 0.4547630300184792,
-   "fpi": 0.4575567654947367,
+   "fpi": 0.45743656065312077,
    "total": 48.5,
    "moved": null,
    "toward": null,
@@ -238,7 +238,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.3785397507992062,
+   "fpi": 0.3766396951979015,
    "total": 41.5,
    "moved": 1.5,
    "toward": "CLE",
@@ -290,7 +290,7 @@
     "qb_inj": []
    },
    "price": 0.4248920370873779,
-   "fpi": 0.33826717075367874,
+   "fpi": 0.34056959807626996,
    "total": 39.5,
    "moved": 5.0,
    "toward": "PIT",
@@ -397,7 +397,7 @@
     "qb_inj": []
    },
    "price": 0.3384611195106897,
-   "fpi": 0.2694274729551316,
+   "fpi": 0.27050450705190743,
    "total": 41.5,
    "moved": 2.0,
    "toward": "WAS",
@@ -437,27 +437,14 @@
     "streak": 1,
     "rest": 7,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-17",
-      "note": "Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
-     }
-    ]
+    "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.42931984122934774,
+   "fpi": 0.43000413540999566,
    "total": 55.5,
    "moved": 1.0,
    "toward": "CIN",
-   "for": [
-    [
-     "injury",
-     "CIN QB listed: Joe Burrow Questionable (2026-12-17)"
-    ]
-   ],
+   "for": [],
    "against": []
   },
   {
@@ -476,9 +463,9 @@
      {
       "name": "Trevor Lawrence",
       "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-16",
-      "note": "Lawrence (concussion) was listed as a non-participant in practice Wednesday."
+      "status": "Out",
+      "date": "2026-12-18",
+      "note": "According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union reports."
      }
     ]
    },
@@ -490,11 +477,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4101058393642264,
-   "fpi": 0.4538923160704983,
-   "total": 41.5,
-   "moved": null,
-   "toward": null,
+   "price": 0.3954463718532454,
+   "fpi": 0.3682412139350062,
+   "total": 40.5,
+   "moved": 0.5,
+   "toward": "HOU",
    "for": [
     [
      "form",
@@ -504,7 +491,7 @@
    "against": [
     [
      "injury",
-     "JAC QB listed: Trevor Lawrence Questionable (2026-12-16)"
+     "JAC QB listed: Trevor Lawrence Out (2026-12-18)"
     ],
     [
      "situation",
@@ -535,7 +522,7 @@
     "qb_inj": []
    },
    "price": 0.33846111951068963,
-   "fpi": 0.4201478916192571,
+   "fpi": 0.4230820090636377,
    "total": 43.5,
    "moved": 4.0,
    "toward": "NYJ",
@@ -579,7 +566,7 @@
     "qb_inj": []
    },
    "price": 0.29795092300728476,
-   "fpi": 0.2558438254638963,
+   "fpi": 0.25569763606385404,
    "total": 45.5,
    "moved": 2.5,
    "toward": "DEN",
@@ -614,7 +601,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.3438810416108533,
+   "fpi": 0.34441087809397186,
    "total": 51.5,
    "moved": 2.0,
    "toward": "DAL",
@@ -653,7 +640,7 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.47550463988792213,
+   "fpi": 0.47423779758863993,
    "total": 44.5,
    "moved": 6.0,
    "toward": "MIN",
@@ -664,7 +651,7 @@
     ],
     [
      "line",
-     "FPI gives DET 48%, the market 37%"
+     "FPI gives DET 47%, the market 37%"
     ]
    ],
    "against": [
@@ -695,8 +682,8 @@
       "name": "Tommy DeVito",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-17",
-      "note": "The Patriots listed DeVito as a limited participant in Thursday's practice due to a chest injury."
+      "date": "2026-12-18",
+      "note": "DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site."
      },
      {
       "name": "Drake Maye",
@@ -716,7 +703,7 @@
     "qb_inj": []
    },
    "price": 0.21317457087163838,
-   "fpi": 0.2004117196285613,
+   "fpi": 0.19916118089343748,
    "total": 37.5,
    "moved": 8.0,
    "toward": "KC",
@@ -733,7 +720,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-17), Drake Maye Out (2026-12-14)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-18), Drake Maye Out (2026-12-14)"
     ]
    ]
   }
