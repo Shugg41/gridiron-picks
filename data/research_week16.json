@@ -1,6 +1,6 @@
 {
  "week": 16,
- "made": "Sat Dec 19, 8:58AM ET",
+ "made": "Sat Dec 19, 10:53AM ET",
  "source": "the 16 games on the week 16 board",
  "games": [
   {
@@ -99,11 +99,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
+   "price": 0.4101058393642264,
    "fpi": 0.4020261732578986,
-   "total": 55.5,
-   "moved": null,
-   "toward": null,
+   "total": 56.5,
+   "moved": 0.5,
+   "toward": "CHI",
    "for": [
     [
      "form",
@@ -474,7 +474,7 @@
    },
    "price": 0.3954463718532454,
    "fpi": 0.3682412139350062,
-   "total": 40.5,
+   "total": 39.5,
    "moved": 0.5,
    "toward": "HOU",
    "for": [
