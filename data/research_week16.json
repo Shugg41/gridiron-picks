@@ -1,6 +1,6 @@
 {
  "week": 16,
- "made": "Fri Dec 18, 7:29PM ET",
+ "made": "Sat Dec 19, 8:58AM ET",
  "source": "the 16 games on the week 16 board",
  "games": [
   {
@@ -66,15 +66,10 @@
    },
    "price": 0.1918191713881694,
    "fpi": 0.19516607840513117,
-   "total": 38.5,
+   "total": 39.5,
    "moved": 13.0,
    "toward": "SEA",
-   "for": [
-    [
-     "style",
-     "total of 38.5: few possessions, less room for the better team"
-    ]
-   ],
+   "for": [],
    "against": [
     [
      "quarterback",
@@ -104,11 +99,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4101058393642264,
+   "price": 0.3954463718532454,
    "fpi": 0.4020261732578986,
-   "total": 56.5,
-   "moved": 0.5,
-   "toward": "CHI",
+   "total": 55.5,
+   "moved": null,
+   "toward": null,
    "for": [
     [
      "form",
@@ -290,7 +285,7 @@
     "qb_inj": []
    },
    "price": 0.4248920370873779,
-   "fpi": 0.34056959807626996,
+   "fpi": 0.3410141266337434,
    "total": 39.5,
    "moved": 5.0,
    "toward": "PIT",

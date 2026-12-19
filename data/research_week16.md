@@ -1,6 +1,6 @@
 # Week 16 research
 
-Built Fri Dec 18, 7:29PM ET from ESPN data (the 16 games on the week 16 board). 16 games read, 6 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Sat Dec 19, 8:58AM ET from ESPN data (the 16 games on the week 16 board). 16 games read, 6 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -14,7 +14,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (line): line has moved 1.5 toward CLE
 - *against* (quarterback): CLE are on Shedeur Sanders, not season leader Deshaun Watson (at least two games running)
 
-### CHI over BUF — 41% · CHI @ BUF · Sat 8:20pm
+### CHI over BUF — 40% · CHI @ BUF · Sat 8:20pm
 - CHI: 11-2, won 8 straight, last: beat MIA 29-23
 - BUF: 11-2, last: beat GB 40-37
 - **for** (form): CHI have won 8 straight
@@ -50,8 +50,8 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | game | when | favourite | dog % | total | move | for | against |
 |---|---|---|---|---|---|---|---|
 | SF @ LAC | Thu 8:15pm | SF | 24% | 50.5 | 12 to SF | 0 | 1 |
-| SEA @ PHI | Sat 5:00pm | SEA | 19% | 38.5 | 13 to SEA | 1 | 1 |
-| CHI @ BUF | Sat 8:20pm | BUF | 41% | 56.5 | 0.5 to CHI | 2 | 0 |
+| SEA @ PHI | Sat 5:00pm | SEA | 19% | 39.5 | 13 to SEA | 0 | 1 |
+| CHI @ BUF | Sat 8:20pm | BUF | 40% | 55.5 |  | 2 | 0 |
 | MIA @ GB | Sun 1:00pm | GB | 14% | 42.5 | 3.5 to GB | 0 | 3 |
 | IND @ TEN | Sun 1:00pm | IND | 45% | 48.5 |  | 1 | 0 |
 | CLE @ NYG | Sun 1:00pm | NYG | 41% | 41.5 | 1.5 to CLE | 3 | 1 |
