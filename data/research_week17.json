@@ -1,0 +1,1031 @@
+{
+ "week": 17,
+ "made": "Mon Dec 21, 4:50PM ET",
+ "source": "the whole slate; this week's board is not loaded yet",
+ "games": [
+  {
+   "league": "NFL",
+   "away": "HOU",
+   "home": "PHI",
+   "kickoff": "2026-12-25T01:15",
+   "when": "Thu 8:15pm",
+   "dog": {
+    "abbr": "PHI",
+    "record": "4-10",
+    "streak": -3,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": [
+     {
+      "name": "Joe Milton III",
+      "pos": "QB",
+      "status": "Doubtful",
+      "date": "2026-12-20",
+      "note": "Milton sustained a left high-ankle sprain during Saturday's loss to the Seahawks, putting the rest of his 2026 season in peril, Adam Schefter of ESPN reports."
+     }
+    ]
+   },
+   "fav": {
+    "abbr": "HOU",
+    "record": "5-9",
+    "streak": -3,
+    "rest": 4,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.29795092300728476,
+   "fpi": 0.3324413433168337,
+   "total": 36.5,
+   "moved": 9.5,
+   "toward": "HOU",
+   "for": [
+    [
+     "form",
+     "HOU have lost 3 straight"
+    ],
+    [
+     "style",
+     "total of 36.5: few possessions, less room for the better team"
+    ]
+   ],
+   "against": [
+    [
+     "injury",
+     "PHI QB listed: Joe Milton III Doubtful (2026-12-20)"
+    ],
+    [
+     "form",
+     "PHI have lost 3 straight"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "WYO",
+   "home": "TULN",
+   "kickoff": "2026-12-24T19:30",
+   "when": "Thu 2:30pm",
+   "dog": {
+    "abbr": "TULN",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "WYO",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4637824133031056,
+   "fpi": null,
+   "total": 46.5,
+   "moved": 1.0,
+   "toward": "TULN",
+   "for": [],
+   "against": []
+  },
+  {
+   "league": "CFB",
+   "away": "SDSU",
+   "home": "UNLV",
+   "kickoff": "2026-12-25T00:00",
+   "when": "Thu 7:00pm",
+   "dog": {
+    "abbr": "SDSU",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "UNLV",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.43978467981733405,
+   "fpi": null,
+   "total": 51.5,
+   "moved": 1.0,
+   "toward": "UNLV",
+   "for": [],
+   "against": []
+  },
+  {
+   "league": "NFL",
+   "away": "GB",
+   "home": "CHI",
+   "kickoff": "2026-12-25T18:00",
+   "when": "Fri 1:00pm",
+   "dog": {
+    "abbr": "GB",
+    "record": "8-6",
+    "streak": 1,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "CHI",
+    "record": "11-3",
+    "streak": -1,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.3954463718532454,
+   "fpi": 0.38388120092190037,
+   "total": 49.5,
+   "moved": 2.0,
+   "toward": "CHI",
+   "for": [],
+   "against": [
+    [
+     "line",
+     "line has moved 2 toward CHI"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "BUF",
+   "home": "DEN",
+   "kickoff": "2026-12-25T21:30",
+   "when": "Fri 4:30pm",
+   "dog": {
+    "abbr": "DEN",
+    "record": "11-3",
+    "streak": 3,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "BUF",
+    "record": "12-2",
+    "streak": 2,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4101058393642264,
+   "fpi": 0.44540761341099283,
+   "total": 52.5,
+   "moved": 1.5,
+   "toward": "BUF",
+   "for": [
+    [
+     "form",
+     "DEN have won 3 straight"
+    ],
+    [
+     "form",
+     "last three games: DEN +11 a game, BUF +2"
+    ]
+   ],
+   "against": [
+    [
+     "line",
+     "line has moved 1.5 toward BUF"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "LAR",
+   "home": "SEA",
+   "kickoff": "2026-12-26T01:15",
+   "when": "Fri 8:15pm",
+   "dog": {
+    "abbr": "LAR",
+    "record": "8-6",
+    "streak": 1,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "SEA",
+    "record": "9-5",
+    "streak": 3,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.3954463718532454,
+   "fpi": 0.4184605512187596,
+   "total": 40.5,
+   "moved": 2.0,
+   "toward": "SEA",
+   "for": [],
+   "against": [
+    [
+     "line",
+     "line has moved 2 toward SEA"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "CIN",
+   "home": "IND",
+   "kickoff": "2026-12-26T21:30",
+   "when": "Sat 4:30pm",
+   "dog": {
+    "abbr": "IND",
+    "record": "4-10",
+    "streak": -1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "CIN",
+    "record": "9-5",
+    "streak": -1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.29795092300728476,
+   "fpi": 0.393550985989316,
+   "total": 53.5,
+   "moved": 5.5,
+   "toward": "CIN",
+   "for": [
+    [
+     "form",
+     "last three games: IND +6 a game, CIN -11"
+    ],
+    [
+     "line",
+     "FPI gives IND 39%, the market 30%"
+    ]
+   ],
+   "against": [
+    [
+     "line",
+     "line has moved 5.5 toward CIN"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "WSH",
+   "home": "MIN",
+   "kickoff": "2026-12-27T01:00",
+   "when": "Sat 8:00pm",
+   "dog": {
+    "abbr": "WSH",
+    "record": "6-8",
+    "streak": -1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "MIN",
+    "record": "10-4",
+    "streak": -1,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.29795092300728476,
+   "fpi": 0.3040180561816024,
+   "total": 41.5,
+   "moved": 4.5,
+   "toward": "MIN",
+   "for": [],
+   "against": [
+    [
+     "line",
+     "line has moved 4.5 toward MIN"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "UVA",
+   "home": "NU",
+   "kickoff": "2026-12-26T17:00",
+   "when": "Sat 12:00pm",
+   "dog": {
+    "abbr": "UVA",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "NU",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.43978467981733405,
+   "fpi": null,
+   "total": 42.5,
+   "moved": 1.0,
+   "toward": "NU",
+   "for": [],
+   "against": []
+  },
+  {
+   "league": "CFB",
+   "away": "JMU",
+   "home": "PITT",
+   "kickoff": "2026-12-26T19:00",
+   "when": "Sat 2:00pm",
+   "dog": {
+    "abbr": "PITT",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "JMU",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.39253143427377973,
+   "fpi": null,
+   "total": 51.5,
+   "moved": 2.0,
+   "toward": "JMU",
+   "for": [],
+   "against": [
+    [
+     "line",
+     "line has moved 2 toward JMU"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "ILL",
+   "home": "UNC",
+   "kickoff": "2026-12-26T20:30",
+   "when": "Sat 3:30pm",
+   "dog": {
+    "abbr": "ILL",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "UNC",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.3468128925152081,
+   "fpi": null,
+   "total": 47.5,
+   "moved": 2.5,
+   "toward": "UNC",
+   "for": [],
+   "against": [
+    [
+     "line",
+     "line has moved 2.5 toward UNC"
+    ]
+   ]
+  },
+  {
+   "league": "CFB",
+   "away": "MRSH",
+   "home": "CMU",
+   "kickoff": "2026-12-26T22:30",
+   "when": "Sat 5:30pm",
+   "dog": {
+    "abbr": "CMU",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "MRSH",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.41600623568032036,
+   "fpi": null,
+   "total": 45.5,
+   "moved": 1.0,
+   "toward": "MRSH",
+   "for": [],
+   "against": []
+  },
+  {
+   "league": "CFB",
+   "away": "MINN",
+   "home": "UCF",
+   "kickoff": "2026-12-27T00:30",
+   "when": "Sat 7:30pm",
+   "dog": {
+    "abbr": "MINN",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "UCF",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.42786270766003587,
+   "fpi": null,
+   "total": 41.5,
+   "moved": 0.5,
+   "toward": "MINN",
+   "for": [
+    [
+     "style",
+     "total of 41.5: few possessions, less room for the better team"
+    ]
+   ],
+   "against": []
+  },
+  {
+   "league": "NFL",
+   "away": "TB",
+   "home": "ATL",
+   "kickoff": "2026-12-27T18:00",
+   "when": "Sun 1:00pm",
+   "dog": {
+    "abbr": "ATL",
+    "record": "4-10",
+    "streak": 1,
+    "rest": 7,
+    "qb": {
+     "now": "Andy Dalton",
+     "leader": "Michael Penix Jr.",
+     "settled": true
+    },
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "TB",
+    "record": "5-9",
+    "streak": -1,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4101058393642264,
+   "fpi": 0.31381130386872996,
+   "total": 42.5,
+   "moved": 1.5,
+   "toward": "TB",
+   "for": [],
+   "against": [
+    [
+     "quarterback",
+     "ATL are on Andy Dalton, not season leader Michael Penix Jr. (at least two games running)"
+    ],
+    [
+     "line",
+     "line has moved 1.5 toward TB"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "LAC",
+   "home": "MIA",
+   "kickoff": "2026-12-27T18:00",
+   "when": "Sun 1:00pm",
+   "dog": {
+    "abbr": "MIA",
+    "record": "1-13",
+    "streak": -8,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "LAC",
+    "record": "2-12",
+    "streak": -1,
+    "rest": 9,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.3665860103968184,
+   "fpi": 0.4474442090712246,
+   "total": 41.5,
+   "moved": 2.5,
+   "toward": "MIA",
+   "for": [
+    [
+     "style",
+     "LAC give it away 1.9 times a game, MIA 1.0"
+    ],
+    [
+     "line",
+     "line has moved 2.5 toward MIA"
+    ],
+    [
+     "line",
+     "FPI gives MIA 45%, the market 37%"
+    ]
+   ],
+   "against": [
+    [
+     "form",
+     "MIA have lost 8 straight"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "ARI",
+   "home": "NO",
+   "kickoff": "2026-12-27T18:00",
+   "when": "Sun 1:00pm",
+   "dog": {
+    "abbr": "ARI",
+    "record": "4-10",
+    "streak": -1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": [
+     {
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-21",
+      "note": "Slovis isn't expected to be available to start Week 16 versus the Saints while he works back from the abdominal injury that knocked him out of Sunday's 35-14 loss to the Jets, Ian Rapoport of NFL Network reports."
+     }
+    ]
+   },
+   "fav": {
+    "abbr": "NO",
+    "record": "4-10",
+    "streak": 1,
+    "rest": 7,
+    "qb": {
+     "now": "Spencer Rattler",
+     "leader": "Tyler Shough",
+     "settled": true
+    },
+    "qb_inj": [
+     {
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "status": "Out",
+      "date": "2026-12-21",
+      "note": "Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports."
+     }
+    ]
+   },
+   "price": 0.32471814186337733,
+   "fpi": 0.28562479550338904,
+   "total": 44.5,
+   "moved": 0.5,
+   "toward": "NO",
+   "for": [
+    [
+     "quarterback",
+     "NO are on Spencer Rattler, not season leader Tyler Shough (at least two games running); listed: Tyler Shough Out (2026-12-21)"
+    ]
+   ],
+   "against": [
+    [
+     "injury",
+     "ARI QB listed: Kedon Slovis Questionable (2026-12-21)"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "NE",
+   "home": "NYJ",
+   "kickoff": "2026-12-27T18:00",
+   "when": "Sun 1:00pm",
+   "dog": {
+    "abbr": "NE",
+    "record": "7-6",
+    "streak": -1,
+    "rest": 5,
+    "qb": {
+     "now": "Tommy DeVito",
+     "leader": "Drake Maye",
+     "settled": true
+    },
+    "qb_inj": [
+     {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-21",
+      "note": "DeVito (chest) remains listed as questionable but is expected to play in Monday's game against the Chiefs, Ian Rapoport of NFL Network reports."
+     },
+     {
+      "name": "Drake Maye",
+      "pos": "QB",
+      "status": "Out",
+      "date": "2026-12-14",
+      "note": "Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports."
+     }
+    ]
+   },
+   "fav": {
+    "abbr": "NYJ",
+    "record": "5-9",
+    "streak": 1,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4101058393642264,
+   "fpi": 0.44678515617396086,
+   "total": 40.5,
+   "moved": 9.5,
+   "toward": "NYJ",
+   "for": [],
+   "against": [
+    [
+     "quarterback",
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-21), Drake Maye Out (2026-12-14)"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "CAR",
+   "home": "PIT",
+   "kickoff": "2026-12-27T18:00",
+   "when": "Sun 1:00pm",
+   "dog": {
+    "abbr": "PIT",
+    "record": "8-6",
+    "streak": -2,
+    "rest": 7,
+    "qb": {
+     "now": "Mason Rudolph",
+     "leader": "Aaron Rodgers",
+     "settled": true
+    },
+    "qb_inj": [
+     {
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "status": "Out",
+      "date": "2026-12-21",
+      "note": "Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Ravens, Brian Batko of the team's official site reports."
+     }
+    ]
+   },
+   "fav": {
+    "abbr": "CAR",
+    "record": "8-6",
+    "streak": 2,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4101058393642264,
+   "fpi": 0.5084919935122306,
+   "total": 43.5,
+   "moved": 6.5,
+   "toward": "CAR",
+   "for": [
+    [
+     "line",
+     "FPI makes PIT the favourite (51%)"
+    ]
+   ],
+   "against": [
+    [
+     "quarterback",
+     "PIT are on Mason Rudolph, not season leader Aaron Rodgers (at least two games running); listed: Mason Rudolph Out (2026-12-21)"
+    ],
+    [
+     "line",
+     "line has moved 6.5 toward CAR"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "CLE",
+   "home": "BAL",
+   "kickoff": "2026-12-27T18:00",
+   "when": "Sun 1:00pm",
+   "dog": {
+    "abbr": "CLE",
+    "record": "8-6",
+    "streak": -1,
+    "rest": 7,
+    "qb": {
+     "now": "Shedeur Sanders",
+     "leader": "Deshaun Watson",
+     "settled": true
+    },
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "BAL",
+    "record": "4-10",
+    "streak": -9,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4248920370873779,
+   "fpi": 0.4122866903573862,
+   "total": 40.5,
+   "moved": 7.0,
+   "toward": "CLE",
+   "for": [
+    [
+     "form",
+     "BAL have lost 9 straight"
+    ],
+    [
+     "form",
+     "last three games: CLE +8 a game, BAL -1"
+    ],
+    [
+     "line",
+     "line has moved 7 toward CLE"
+    ]
+   ],
+   "against": [
+    [
+     "quarterback",
+     "CLE are on Shedeur Sanders, not season leader Deshaun Watson (at least two games running)"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "TEN",
+   "home": "LV",
+   "kickoff": "2026-12-27T21:05",
+   "when": "Sun 4:05pm",
+   "dog": {
+    "abbr": "TEN",
+    "record": "3-11",
+    "streak": 1,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "LV",
+    "record": "5-9",
+    "streak": -2,
+    "rest": 6,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4248920370873779,
+   "fpi": 0.4935628016500796,
+   "total": 51.5,
+   "moved": 1.0,
+   "toward": "LV",
+   "for": [
+    [
+     "form",
+     "LV have lost 2 straight"
+    ],
+    [
+     "form",
+     "last three games: TEN +2 a game, LV -7"
+    ]
+   ],
+   "against": []
+  },
+  {
+   "league": "NFL",
+   "away": "SF",
+   "home": "KC",
+   "kickoff": "2026-12-27T21:25",
+   "when": "Sun 4:25pm",
+   "dog": {
+    "abbr": "KC",
+    "record": "9-4",
+    "streak": -1,
+    "rest": 5,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "SF",
+    "record": "13-1",
+    "streak": 7,
+    "rest": 9,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.4101058393642264,
+   "fpi": 0.4619167257929946,
+   "total": 47.5,
+   "moved": 5.5,
+   "toward": "SF",
+   "for": [],
+   "against": [
+    [
+     "form",
+     "SF have won 7 straight"
+    ],
+    [
+     "situation",
+     "KC on 5 days' rest, SF on 9"
+    ],
+    [
+     "line",
+     "line has moved 5.5 toward SF"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "JAX",
+   "home": "DAL",
+   "kickoff": "2026-12-28T01:20",
+   "when": "Sun 8:20pm",
+   "dog": {
+    "abbr": "DAL",
+    "record": "5-9",
+    "streak": -3,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "JAX",
+    "record": "10-4",
+    "streak": 2,
+    "rest": 7,
+    "qb": {
+     "now": "Quinn Ewers",
+     "leader": "Trevor Lawrence",
+     "settled": false
+    },
+    "qb_inj": [
+     {
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "status": "Out",
+      "date": "2026-12-21",
+      "note": "Coach Liam Coen said Monday that Lawrence remains in the NFL's concussion protocol, Ryan O&#39;Halloran of The Florida Times-Union reports."
+     }
+    ]
+   },
+   "price": 0.3954463718532454,
+   "fpi": 0.5051075305690791,
+   "total": 53.5,
+   "moved": 6.0,
+   "toward": "JAX",
+   "for": [
+    [
+     "quarterback",
+     "JAX are on Quinn Ewers, not season leader Trevor Lawrence (new last week); listed: Trevor Lawrence Out (2026-12-21)"
+    ],
+    [
+     "line",
+     "FPI makes DAL the favourite (51%)"
+    ]
+   ],
+   "against": [
+    [
+     "form",
+     "DAL have lost 3 straight"
+    ],
+    [
+     "line",
+     "line has moved 6 toward JAX"
+    ]
+   ]
+  },
+  {
+   "league": "NFL",
+   "away": "NYG",
+   "home": "DET",
+   "kickoff": "2026-12-29T01:15",
+   "when": "Mon 8:15pm",
+   "dog": {
+    "abbr": "NYG",
+    "record": "8-6",
+    "streak": 1,
+    "rest": 8,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "DET",
+    "record": "11-3",
+    "streak": 3,
+    "rest": 7,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.32471814186337733,
+   "fpi": 0.2932155232446516,
+   "total": 49.5,
+   "moved": 0.5,
+   "toward": "DET",
+   "for": [],
+   "against": []
+  },
+  {
+   "league": "CFB",
+   "away": "ARMY",
+   "home": "VT",
+   "kickoff": "2026-12-28T19:00",
+   "when": "Mon 2:00pm",
+   "dog": {
+    "abbr": "ARMY",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "VT",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.43978467981733405,
+   "fpi": null,
+   "total": 49.5,
+   "moved": 1.0,
+   "toward": "ARMY",
+   "for": [
+    [
+     "style",
+     "ARMY run the option, which shortens the game"
+    ]
+   ],
+   "against": []
+  },
+  {
+   "league": "CFB",
+   "away": "DUKE",
+   "home": "ARIZ",
+   "kickoff": "2026-12-28T22:00",
+   "when": "Mon 5:00pm",
+   "dog": {
+    "abbr": "DUKE",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "fav": {
+    "abbr": "ARIZ",
+    "record": "0-0",
+    "streak": 0,
+    "rest": null,
+    "qb": null,
+    "qb_inj": []
+   },
+   "price": 0.36944134018176367,
+   "fpi": null,
+   "total": 51.5,
+   "moved": null,
+   "toward": null,
+   "for": [],
+   "against": []
+  }
+ ]
+}
