@@ -33,3 +33,6 @@ season	week	away	home	team	price	kind	reason	flagged	taken	result
 2026	15	TB	BAL	TB	0.4249	quarterback	Lamar on IR (thumb); BAL lost 7 straight; line moved 3.5 to TB, FPI 59% TB	2026-12-09		
 2026	16	CHI	BUF	CHI	0.4101	form	CHI won 8 straight, +9 a game last three vs BUF +1	2026-12-16		
 2026	16	CLE	NYG	CLE	0.4101	form	NYG lost 2 straight, -11 a game last three; CLE +9; line moved 1.5 to CLE	2026-12-16		
+2026	17	BUF	DEN	DEN	0.4101	form	DEN won 3 straight, +11 a game last three vs BUF +2	2026-12-23		
+2026	17	CIN	IND	IND	0.2980	injury	Burrow Questionable (ribs, 12/23); IND +6 a game last three vs CIN -11	2026-12-23		
+2026	17	CLE	BAL	CLE	0.4101	form	BAL lost 9 straight; CLE +8 a game last three; line moved 6.5 to CLE	2026-12-23		
