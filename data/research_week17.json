@@ -1,7 +1,7 @@
 {
  "week": 17,
- "made": "Tue Dec 22, 3:53PM ET",
- "source": "the whole slate; this week's board is not loaded yet",
+ "made": "Wed Dec 23, 4:52PM ET",
+ "source": "the 16 games on the week 17 board",
  "games": [
   {
    "league": "NFL",
@@ -19,9 +19,9 @@
      {
       "name": "Joe Milton III",
       "pos": "QB",
-      "status": "Doubtful",
-      "date": "2026-12-21",
-      "note": "Milton (ankle) was spotted using a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports."
+      "status": "Injured Reserve",
+      "date": "2026-12-23",
+      "note": "Milton will likely avoid surgery to address his high-ankle sprain but is expected to miss the remainder of the season, Ian Rapoport of NFL Network reports."
      }
     ]
    },
@@ -35,7 +35,7 @@
    },
    "price": 0.29795092300728476,
    "fpi": 0.33296431487580175,
-   "total": 36.5,
+   "total": 35.5,
    "moved": 9.5,
    "toward": "HOU",
    "for": [
@@ -45,79 +45,19 @@
     ],
     [
      "style",
-     "total of 36.5: few possessions, less room for the better team"
+     "total of 35.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
     [
      "injury",
-     "PHI QB listed: Joe Milton III Doubtful (2026-12-21)"
+     "PHI QB listed: Joe Milton III Injured Reserve (2026-12-23)"
     ],
     [
      "form",
      "PHI have lost 3 straight"
     ]
    ]
-  },
-  {
-   "league": "CFB",
-   "away": "WYO",
-   "home": "TULN",
-   "kickoff": "2026-12-24T19:30",
-   "when": "Thu 2:30pm",
-   "dog": {
-    "abbr": "TULN",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "WYO",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.4637824133031056,
-   "fpi": null,
-   "total": 46.5,
-   "moved": 1.0,
-   "toward": "TULN",
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "SDSU",
-   "home": "UNLV",
-   "kickoff": "2026-12-25T00:00",
-   "when": "Thu 7:00pm",
-   "dog": {
-    "abbr": "SDSU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "UNLV",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.43978467981733405,
-   "fpi": null,
-   "total": 50.5,
-   "moved": 1.0,
-   "toward": "UNLV",
-   "for": [],
-   "against": []
   },
   {
    "league": "NFL",
@@ -200,12 +140,12 @@
   },
   {
    "league": "NFL",
-   "away": "LAR",
+   "away": "LA",
    "home": "SEA",
    "kickoff": "2026-12-26T01:15",
    "when": "Fri 8:15pm",
    "dog": {
-    "abbr": "LAR",
+    "abbr": "LA",
     "record": "8-6",
     "streak": 1,
     "rest": 5,
@@ -258,8 +198,8 @@
       "name": "Joe Burrow",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-22",
-      "note": "Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of The Cincinnati Enquirer reports."
+      "date": "2026-12-23",
+      "note": "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports."
      }
     ]
    },
@@ -271,7 +211,7 @@
    "for": [
     [
      "injury",
-     "CIN QB listed: Joe Burrow Questionable (2026-12-22)"
+     "CIN QB listed: Joe Burrow Questionable (2026-12-23)"
     ],
     [
      "form",
@@ -291,12 +231,12 @@
   },
   {
    "league": "NFL",
-   "away": "WSH",
+   "away": "WAS",
    "home": "MIN",
    "kickoff": "2026-12-27T01:00",
    "when": "Sat 8:00pm",
    "dog": {
-    "abbr": "WSH",
+    "abbr": "WAS",
     "record": "6-8",
     "streak": -1,
     "rest": 6,
@@ -325,171 +265,6 @@
    ]
   },
   {
-   "league": "CFB",
-   "away": "UVA",
-   "home": "NU",
-   "kickoff": "2026-12-26T17:00",
-   "when": "Sat 12:00pm",
-   "dog": {
-    "abbr": "UVA",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "NU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.43978467981733405,
-   "fpi": null,
-   "total": 42.5,
-   "moved": 1.0,
-   "toward": "NU",
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "JMU",
-   "home": "PITT",
-   "kickoff": "2026-12-26T19:00",
-   "when": "Sat 2:00pm",
-   "dog": {
-    "abbr": "PITT",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "JMU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.39253143427377973,
-   "fpi": null,
-   "total": 51.5,
-   "moved": 2.0,
-   "toward": "JMU",
-   "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 2 toward JMU"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
-   "away": "ILL",
-   "home": "UNC",
-   "kickoff": "2026-12-26T20:30",
-   "when": "Sat 3:30pm",
-   "dog": {
-    "abbr": "ILL",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "UNC",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.3468128925152081,
-   "fpi": null,
-   "total": 47.5,
-   "moved": 2.5,
-   "toward": "UNC",
-   "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 2.5 toward UNC"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
-   "away": "MRSH",
-   "home": "CMU",
-   "kickoff": "2026-12-26T22:30",
-   "when": "Sat 5:30pm",
-   "dog": {
-    "abbr": "CMU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "MRSH",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.41600623568032036,
-   "fpi": null,
-   "total": 46.5,
-   "moved": 1.0,
-   "toward": "MRSH",
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "MINN",
-   "home": "UCF",
-   "kickoff": "2026-12-27T00:30",
-   "when": "Sat 7:30pm",
-   "dog": {
-    "abbr": "MINN",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "UCF",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.42786270766003587,
-   "fpi": null,
-   "total": 41.5,
-   "moved": 0.5,
-   "toward": "MINN",
-   "for": [
-    [
-     "style",
-     "total of 41.5: few possessions, less room for the better team"
-    ]
-   ],
-   "against": []
-  },
-  {
    "league": "NFL",
    "away": "TB",
    "home": "ATL",
@@ -516,7 +291,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.31011291851943057,
+   "fpi": 0.3150213795347045,
    "total": 42.5,
    "moved": 1.5,
    "toward": "TB",
@@ -622,10 +397,10 @@
      }
     ]
    },
-   "price": 0.31120973253416895,
+   "price": 0.32471814186337733,
    "fpi": 0.27861202937382845,
    "total": 44.5,
-   "moved": 1.0,
+   "moved": 0.5,
    "toward": "NO",
    "for": [
     [
@@ -658,6 +433,13 @@
     },
     "qb_inj": [
      {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-23",
+      "note": "questionable"
+     },
+     {
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
@@ -688,7 +470,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-22)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-23), Drake Maye Out (2026-12-22)"
     ]
    ]
   },
@@ -713,8 +495,8 @@
       "name": "Mason Rudolph",
       "pos": "QB",
       "status": "Out",
-      "date": "2026-12-21",
-      "note": "Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Ravens, Brian Batko of the team's official site reports."
+      "date": "2026-12-23",
+      "note": "The Steelers are expecting Rudolph (hamstring) to miss the remainder of the regular season, Ian Rapoport of NFL Network reports."
      }
     ]
    },
@@ -735,7 +517,7 @@
    "against": [
     [
      "quarterback",
-     "PIT are on Mason Rudolph, not season leader Aaron Rodgers (at least two games running); listed: Mason Rudolph Out (2026-12-21)"
+     "PIT are on Mason Rudolph, not season leader Aaron Rodgers (at least two games running); listed: Mason Rudolph Out (2026-12-23)"
     ],
     [
      "line",
@@ -771,7 +553,7 @@
    },
    "price": 0.4101058393642264,
    "fpi": 0.4063695359242433,
-   "total": 40.5,
+   "total": 41.5,
    "moved": 6.5,
    "toward": "CLE",
    "for": [
@@ -817,10 +599,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873779,
+   "price": 0.4101058393642264,
    "fpi": 0.49329083247746475,
    "total": 51.5,
-   "moved": 1.0,
+   "moved": 1.5,
    "toward": "LV",
    "for": [
     [
@@ -830,9 +612,18 @@
     [
      "form",
      "last three games: TEN +2 a game, LV -7"
+    ],
+    [
+     "line",
+     "FPI gives TEN 49%, the market 41%"
     ]
    ],
-   "against": []
+   "against": [
+    [
+     "line",
+     "line has moved 1.5 toward LV"
+    ]
+   ]
   },
   {
    "league": "NFL",
@@ -879,7 +670,7 @@
   },
   {
    "league": "NFL",
-   "away": "JAX",
+   "away": "JAC",
    "home": "DAL",
    "kickoff": "2026-12-28T01:20",
    "when": "Sun 8:20pm",
@@ -892,7 +683,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "JAX",
+    "abbr": "JAC",
     "record": "10-4",
     "streak": 2,
     "rest": 7,
@@ -903,11 +694,18 @@
     },
     "qb_inj": [
      {
+      "name": "Quinn Ewers",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-23",
+      "note": "The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury."
+     },
+     {
       "name": "Trevor Lawrence",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-22",
-      "note": "questionable"
+      "date": "2026-12-23",
+      "note": "Lawrence (concussion) was listed as a full participant in Wednesday's practice."
      }
     ]
    },
@@ -915,11 +713,11 @@
    "fpi": 0.5045635583733695,
    "total": 54.5,
    "moved": 6.0,
-   "toward": "JAX",
+   "toward": "JAC",
    "for": [
     [
      "quarterback",
-     "JAX are on Quinn Ewers, not season leader Trevor Lawrence (new last week); listed: Trevor Lawrence Questionable (2026-12-22)"
+     "JAC are on Quinn Ewers, not season leader Trevor Lawrence (new last week); listed: Quinn Ewers Questionable (2026-12-23), Trevor Lawrence Questionable (2026-12-23)"
     ],
     [
      "line",
@@ -933,7 +731,7 @@
     ],
     [
      "line",
-     "line has moved 6 toward JAX"
+     "line has moved 6 toward JAC"
     ]
    ]
   },
@@ -962,71 +760,6 @@
    "price": 0.3384611195106897,
    "fpi": 0.29251213886350935,
    "total": 50.5,
-   "moved": null,
-   "toward": null,
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "ARMY",
-   "home": "VT",
-   "kickoff": "2026-12-28T19:00",
-   "when": "Mon 2:00pm",
-   "dog": {
-    "abbr": "ARMY",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "VT",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.43978467981733405,
-   "fpi": null,
-   "total": 49.5,
-   "moved": 1.0,
-   "toward": "ARMY",
-   "for": [
-    [
-     "style",
-     "ARMY run the option, which shortens the game"
-    ]
-   ],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "DUKE",
-   "home": "ARIZ",
-   "kickoff": "2026-12-28T22:00",
-   "when": "Mon 5:00pm",
-   "dog": {
-    "abbr": "DUKE",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "ARIZ",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.36944134018176367,
-   "fpi": null,
-   "total": 51.5,
    "moved": null,
    "toward": null,
    "for": [],
