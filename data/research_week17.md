@@ -1,6 +1,6 @@
 # Week 17 research
 
-Built Wed Dec 23, 4:52PM ET from ESPN data (the 16 games on the week 17 board). 16 games read, 6 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Wed Dec 23, 6:44PM ET from ESPN data (the 16 games on the week 17 board). 16 games read, 6 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -13,7 +13,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (form): last three games: IND +6 a game, CIN -11
 - **for** (line): FPI gives IND 39%, the market 30%
 - *against* (line): line has moved 5.5 toward CIN
-- ESPN, 2026-12-23: Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports.
+- ESPN, 2026-12-23: The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports.
 
 ### MIA over LAC — 37% · LAC @ MIA · Sun 1:00pm
 - MIA: 1-13, lost 8 straight, last: lost to GB 7-28
@@ -61,7 +61,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | game | when | favourite | dog % | total | move | for | against |
 |---|---|---|---|---|---|---|---|
 | HOU @ PHI | Thu 8:15pm | HOU | 30% | 35.5 | 9.5 to HOU | 2 | 2 |
-| GB @ CHI | Fri 1:00pm | CHI | 40% | 48.5 | 2 to CHI | 0 | 1 |
+| GB @ CHI | Fri 1:00pm | CHI | 40% | 47.5 | 2 to CHI | 0 | 1 |
 | BUF @ DEN | Fri 4:30pm | BUF | 41% | 52.5 | 1.5 to BUF | 2 | 1 |
 | LA @ SEA | Fri 8:15pm | SEA | 40% | 40.5 | 2 to SEA | 0 | 1 |
 | CIN @ IND | Sat 4:30pm | CIN | 30% | 53.5 | 5.5 to CIN | 3 | 1 |
@@ -73,6 +73,6 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | CAR @ PIT | Sun 1:00pm | CAR | 41% | 42.5 | 6.5 to CAR | 0 | 2 |
 | CLE @ BAL | Sun 1:00pm | BAL | 41% | 41.5 | 6.5 to CLE | 3 | 1 |
 | TEN @ LV | Sun 4:05pm | LV | 41% | 51.5 | 1.5 to LV | 3 | 1 |
-| SF @ KC | Sun 4:25pm | SF | 41% | 46.5 | 5.5 to SF | 0 | 3 |
-| JAC @ DAL | Sun 8:20pm | JAC | 40% | 54.5 | 6 to JAC | 2 | 2 |
+| SF @ KC | Sun 4:25pm | SF | 41% | 47.5 | 5.5 to SF | 0 | 3 |
+| JAC @ DAL | Sun 8:20pm | JAC | 40% | 55.5 | 6 to JAC | 2 | 2 |
 | NYG @ DET | Mon 8:15pm | DET | 34% | 50.5 |  | 0 | 0 |

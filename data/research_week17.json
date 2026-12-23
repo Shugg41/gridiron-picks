@@ -1,6 +1,6 @@
 {
  "week": 17,
- "made": "Wed Dec 23, 4:52PM ET",
+ "made": "Wed Dec 23, 6:44PM ET",
  "source": "the 16 games on the week 17 board",
  "games": [
   {
@@ -21,7 +21,7 @@
       "pos": "QB",
       "status": "Injured Reserve",
       "date": "2026-12-23",
-      "note": "Milton will likely avoid surgery to address his high-ankle sprain but is expected to miss the remainder of the season, Ian Rapoport of NFL Network reports."
+      "note": "The Eagles placed Milton (ankle) on injured reserve Wednesday."
      }
     ]
    },
@@ -83,7 +83,7 @@
    },
    "price": 0.3954463718532454,
    "fpi": 0.3833026618055285,
-   "total": 48.5,
+   "total": 47.5,
    "moved": 2.0,
    "toward": "CHI",
    "for": [],
@@ -199,7 +199,7 @@
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-12-23",
-      "note": "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports."
+      "note": "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports."
      }
     ]
    },
@@ -437,7 +437,7 @@
       "pos": "QB",
       "status": "Questionable",
       "date": "2026-12-23",
-      "note": "questionable"
+      "note": "DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice."
      },
      {
       "name": "Drake Maye",
@@ -649,7 +649,7 @@
    },
    "price": 0.4101058393642264,
    "fpi": 0.44438985215307775,
-   "total": 46.5,
+   "total": 47.5,
    "moved": 5.5,
    "toward": "SF",
    "for": [],
@@ -711,7 +711,7 @@
    },
    "price": 0.3954463718532454,
    "fpi": 0.5045635583733695,
-   "total": 54.5,
+   "total": 55.5,
    "moved": 6.0,
    "toward": "JAC",
    "for": [
