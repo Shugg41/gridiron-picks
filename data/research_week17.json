@@ -1,6 +1,6 @@
 {
  "week": 17,
- "made": "Wed Dec 23, 6:44PM ET",
+ "made": "Thu Dec 24, 8:20PM ET",
  "source": "the 16 games on the week 17 board",
  "games": [
   {
@@ -33,10 +33,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.29795092300728476,
+   "price": 0.31120973253416895,
    "fpi": 0.33296431487580175,
    "total": 35.5,
-   "moved": 9.5,
+   "moved": 9.0,
    "toward": "HOU",
    "for": [
     [
@@ -81,16 +81,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
+   "price": 0.4101058393642264,
    "fpi": 0.3833026618055285,
-   "total": 47.5,
-   "moved": 2.0,
+   "total": 48.5,
+   "moved": 1.5,
    "toward": "CHI",
    "for": [],
    "against": [
     [
      "line",
-     "line has moved 2 toward CHI"
+     "line has moved 1.5 toward CHI"
     ]
    ]
   },
@@ -162,10 +162,15 @@
    },
    "price": 0.3954463718532454,
    "fpi": 0.4180759280487273,
-   "total": 40.5,
+   "total": 38.5,
    "moved": 2.0,
    "toward": "SEA",
-   "for": [],
+   "for": [
+    [
+     "style",
+     "total of 38.5: few possessions, less room for the better team"
+    ]
+   ],
    "against": [
     [
      "line",
@@ -193,39 +198,27 @@
     "streak": -1,
     "rest": 6,
     "qb": null,
-    "qb_inj": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-23",
-      "note": "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports."
-     }
-    ]
+    "qb_inj": []
    },
-   "price": 0.29795092300728476,
+   "price": 0.28495575798266715,
    "fpi": 0.3934927061528516,
    "total": 53.5,
-   "moved": 5.5,
+   "moved": 6.0,
    "toward": "CIN",
    "for": [
-    [
-     "injury",
-     "CIN QB listed: Joe Burrow Questionable (2026-12-23)"
-    ],
     [
      "form",
      "last three games: IND +6 a game, CIN -11"
     ],
     [
      "line",
-     "FPI gives IND 39%, the market 30%"
+     "FPI gives IND 39%, the market 28%"
     ]
    ],
    "against": [
     [
      "line",
-     "line has moved 5.5 toward CIN"
+     "line has moved 6 toward CIN"
     ]
    ]
   },
@@ -331,7 +324,7 @@
    },
    "price": 0.3665860103968184,
    "fpi": 0.4472944115124317,
-   "total": 41.5,
+   "total": 42.5,
    "moved": 2.5,
    "toward": "MIA",
    "for": [
@@ -397,10 +390,10 @@
      }
     ]
    },
-   "price": 0.32471814186337733,
+   "price": 0.31120973253416895,
    "fpi": 0.27861202937382845,
    "total": 44.5,
-   "moved": 0.5,
+   "moved": 1.0,
    "toward": "NO",
    "for": [
     [
@@ -456,10 +449,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873779,
+   "price": 0.4101058393642264,
    "fpi": 0.5086732889450103,
-   "total": 40.5,
-   "moved": 9.0,
+   "total": 41.5,
+   "moved": 9.5,
    "toward": "NYJ",
    "for": [
     [
@@ -699,25 +692,18 @@
       "status": "Questionable",
       "date": "2026-12-23",
       "note": "The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury."
-     },
-     {
-      "name": "Trevor Lawrence",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-23",
-      "note": "Lawrence (concussion) was listed as a full participant in Wednesday's practice."
      }
     ]
    },
    "price": 0.3954463718532454,
    "fpi": 0.5045635583733695,
-   "total": 55.5,
+   "total": 54.5,
    "moved": 6.0,
    "toward": "JAC",
    "for": [
     [
      "quarterback",
-     "JAC are on Quinn Ewers, not season leader Trevor Lawrence (new last week); listed: Quinn Ewers Questionable (2026-12-23), Trevor Lawrence Questionable (2026-12-23)"
+     "JAC are on Quinn Ewers, not season leader Trevor Lawrence (new last week); listed: Quinn Ewers Questionable (2026-12-23)"
     ],
     [
      "line",
@@ -757,11 +743,11 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3384611195106897,
+   "price": 0.32471814186337733,
    "fpi": 0.29251213886350935,
    "total": 50.5,
-   "moved": null,
-   "toward": null,
+   "moved": 0.5,
+   "toward": "DET",
    "for": [],
    "against": []
   }
