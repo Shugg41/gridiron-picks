@@ -1,6 +1,6 @@
 {
  "week": 17,
- "made": "Fri Dec 25, 8:11PM ET",
+ "made": "Sat Dec 26, 8:59AM ET",
  "source": "the 16 games on the week 17 board",
  "games": [
   {
@@ -26,7 +26,7 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.3021921359688888,
+   "fpi": 0.3035677352933508,
    "total": 35.5,
    "moved": 9.0,
    "toward": "HOU",
@@ -70,7 +70,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.3817707943928621,
+   "fpi": 0.38622691942663645,
    "total": 47.5,
    "moved": 2.0,
    "toward": "CHI",
@@ -105,7 +105,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.4429237250745185,
+   "fpi": 0.4320582717896462,
    "total": 53.5,
    "moved": 1.5,
    "toward": "BUF",
@@ -153,14 +153,14 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.41745477932622377,
-   "total": 38.5,
+   "fpi": 0.4073395816386186,
+   "total": 37.5,
    "moved": 2.0,
    "toward": "SEA",
    "for": [
     [
      "style",
-     "total of 38.5: few possessions, less room for the better team"
+     "total of 37.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
@@ -192,10 +192,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.2598073675968221,
-   "fpi": 0.3906108616355639,
+   "price": 0.235855796216213,
+   "fpi": 0.39395901155209123,
    "total": 53.5,
-   "moved": 7.0,
+   "moved": 8.0,
    "toward": "CIN",
    "for": [
     [
@@ -204,15 +204,10 @@
     ],
     [
      "line",
-     "FPI gives IND 39%, the market 26%"
+     "FPI gives IND 39%, the market 24%"
     ]
    ],
-   "against": [
-    [
-     "line",
-     "line has moved 7 toward CIN"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "NFL",
@@ -237,7 +232,7 @@
     "qb_inj": []
    },
    "price": 0.29795092300728476,
-   "fpi": 0.3032500411696665,
+   "fpi": 0.3002657422030841,
    "total": 42.5,
    "moved": 4.5,
    "toward": "MIN",
@@ -276,7 +271,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.3180147126632681,
+   "fpi": 0.31502137953470444,
    "total": 41.5,
    "moved": 1.5,
    "toward": "TB",
@@ -315,7 +310,7 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.4476539382436684,
+   "fpi": 0.4474142489590348,
    "total": 42.5,
    "moved": 2.5,
    "toward": "MIA",
@@ -383,8 +378,8 @@
     ]
    },
    "price": 0.31120973253416895,
-   "fpi": 0.2822359066055147,
-   "total": 44.5,
+   "fpi": 0.28290188227555146,
+   "total": 45.5,
    "moved": 1.0,
    "toward": "NO",
    "for": [
@@ -418,18 +413,18 @@
     },
     "qb_inj": [
      {
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-25",
-      "note": "DeVito (chest/ribs) is listed as questionable for Sunday's game against the Jets."
-     },
-     {
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
       "date": "2026-12-25",
       "note": "Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports."
+     },
+     {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-25",
+      "note": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports."
      }
     ]
    },
@@ -442,7 +437,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.5100933715630088,
+   "fpi": 0.509851663911908,
    "total": 41.5,
    "moved": 9.5,
    "toward": "NYJ",
@@ -455,7 +450,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-25), Drake Maye Out (2026-12-25)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-25), Tommy DeVito Questionable (2026-12-25)"
     ]
    ]
   },
@@ -493,10 +488,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873778,
-   "fpi": 0.3974903248231803,
+   "price": 0.4101058393642264,
+   "fpi": 0.4020261732578985,
    "total": 42.5,
-   "moved": 6.0,
+   "moved": 6.5,
    "toward": "CAR",
    "for": [],
    "against": [
@@ -506,7 +501,7 @@
     ],
     [
      "line",
-     "line has moved 6 toward CAR"
+     "line has moved 6.5 toward CAR"
     ]
    ]
   },
@@ -537,7 +532,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.4087515706905387,
+   "fpi": 0.4096052229381437,
    "total": 41.5,
    "moved": 6.5,
    "toward": "CLE",
@@ -585,7 +580,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.4895138614488561,
+   "fpi": 0.4917799529145116,
    "total": 51.5,
    "moved": 1.5,
    "toward": "LV",
@@ -597,6 +592,10 @@
     [
      "form",
      "last three games: TEN +2 a game, LV -7"
+    ],
+    [
+     "line",
+     "FPI gives TEN 49%, the market 41%"
     ]
    ],
    "against": [
@@ -629,7 +628,7 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.4456171973904914,
+   "fpi": 0.4456171973904913,
    "total": 46.5,
    "moved": 5.0,
    "toward": "SF",
@@ -676,7 +675,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.5041706842298175,
+   "fpi": 0.5048355455951338,
    "total": 55.5,
    "moved": 6.0,
    "toward": "JAC",
@@ -724,7 +723,7 @@
     "qb_inj": []
    },
    "price": 0.32471814186337733,
-   "fpi": 0.293007031320883,
+   "fpi": 0.29272046728446355,
    "total": 50.5,
    "moved": 0.5,
    "toward": "DET",
