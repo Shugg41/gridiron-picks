@@ -1,6 +1,6 @@
 {
  "week": 17,
- "made": "Sat Dec 26, 8:59AM ET",
+ "made": "Sat Dec 26, 11:51AM ET",
  "source": "the 16 games on the week 17 board",
  "games": [
   {
@@ -194,7 +194,7 @@
    },
    "price": 0.235855796216213,
    "fpi": 0.39395901155209123,
-   "total": 53.5,
+   "total": 54.5,
    "moved": 8.0,
    "toward": "CIN",
    "for": [
@@ -436,10 +436,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4101058393642264,
+   "price": 0.4248920370873779,
    "fpi": 0.509851663911908,
-   "total": 41.5,
-   "moved": 9.5,
+   "total": 40.5,
+   "moved": 9.0,
    "toward": "NYJ",
    "for": [
     [

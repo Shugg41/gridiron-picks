@@ -1,6 +1,6 @@
 # Week 17 research
 
-Built Sat Dec 26, 8:59AM ET from ESPN data (the 16 games on the week 17 board). 16 games read, 7 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Sat Dec 26, 11:51AM ET from ESPN data (the 16 games on the week 17 board). 16 games read, 7 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -67,12 +67,12 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | GB @ CHI | Fri 1:00pm | CHI | 40% | 47.5 | 2 to CHI | 0 | 1 |
 | BUF @ DEN | Fri 4:30pm | BUF | 41% | 53.5 | 1.5 to BUF | 3 | 1 |
 | LA @ SEA | Fri 8:15pm | SEA | 40% | 37.5 | 2 to SEA | 1 | 1 |
-| CIN @ IND | Sat 4:30pm | CIN | 24% | 53.5 | 8 to CIN | 2 | 0 |
+| CIN @ IND | Sat 4:30pm | CIN | 24% | 54.5 | 8 to CIN | 2 | 0 |
 | WAS @ MIN | Sat 8:00pm | MIN | 30% | 42.5 | 4.5 to MIN | 0 | 1 |
 | TB @ ATL | Sun 1:00pm | TB | 41% | 41.5 | 1.5 to TB | 0 | 2 |
 | LAC @ MIA | Sun 1:00pm | LAC | 37% | 42.5 | 2.5 to MIA | 3 | 1 |
 | ARI @ NO | Sun 1:00pm | NO | 31% | 45.5 | 1 to NO | 1 | 1 |
-| NE @ NYJ | Sun 1:00pm | NYJ | 41% | 41.5 | 9.5 to NYJ | 1 | 1 |
+| NE @ NYJ | Sun 1:00pm | NYJ | 42% | 40.5 | 9 to NYJ | 1 | 1 |
 | CAR @ PIT | Sun 1:00pm | CAR | 41% | 42.5 | 6.5 to CAR | 0 | 2 |
 | CLE @ BAL | Sun 1:00pm | BAL | 41% | 41.5 | 6.5 to CLE | 3 | 1 |
 | TEN @ LV | Sun 4:05pm | LV | 41% | 51.5 | 1.5 to LV | 3 | 1 |
