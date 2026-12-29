@@ -1,276 +1,16 @@
 {
  "week": 18,
- "made": "Mon Dec 28, 4:50PM ET",
- "source": "the whole slate; this week's board is not loaded yet",
+ "made": "Tue Dec 29, 9:49AM ET",
+ "source": "the 15 games on the week 18 board",
  "games": [
   {
    "league": "NFL",
-   "away": "BAL",
-   "home": "CIN",
-   "kickoff": "2027-01-01T01:15",
-   "when": "Thu 8:15pm",
-   "dog": {
-    "abbr": "BAL",
-    "record": "5-10",
-    "streak": 1,
-    "rest": 4,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "CIN",
-    "record": "10-5",
-    "streak": 1,
-    "rest": 5,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.28495575798266715,
-   "fpi": 0.2648431845900707,
-   "total": 51.5,
-   "moved": 6.0,
-   "toward": "CIN",
-   "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 6 toward CIN"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
-   "away": "FLA",
-   "home": "NEB",
-   "kickoff": "2026-12-31T17:00",
-   "when": "Thu 12:00pm",
-   "dog": {
-    "abbr": "NEB",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "FLA",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.43978467981733405,
-   "fpi": null,
-   "total": 47.5,
-   "moved": null,
-   "toward": null,
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "SMU",
-   "home": "UCLA",
-   "kickoff": "2026-12-31T19:00",
-   "when": "Thu 2:00pm",
-   "dog": {
-    "abbr": "SMU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "UCLA",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.32471814186337733,
-   "fpi": null,
-   "total": 48.5,
-   "moved": 3.0,
-   "toward": "UCLA",
-   "for": [],
-   "against": [
-    [
-     "line",
-     "line has moved 3 toward UCLA"
-    ]
-   ]
-  },
-  {
-   "league": "CFB",
-   "away": "USC",
-   "home": "MISS",
-   "kickoff": "2026-12-31T20:45",
-   "when": "Thu 3:45pm",
-   "dog": {
-    "abbr": "MISS",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "USC",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.4637824133031056,
-   "fpi": null,
-   "total": 66.5,
-   "moved": null,
-   "toward": null,
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "BAY",
-   "home": "MIZ",
-   "kickoff": "2027-01-01T00:30",
-   "when": "Thu 7:30pm",
-   "dog": {
-    "abbr": "BAY",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "MIZ",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.42786270766003587,
-   "fpi": null,
-   "total": 42.5,
-   "moved": 4.0,
-   "toward": "BAY",
-   "for": [
-    [
-     "line",
-     "line has moved 4 toward BAY"
-    ]
-   ],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "IOWA",
-   "home": "ND",
-   "kickoff": "2027-01-01T17:00",
-   "when": "Fri 12:00pm",
-   "dog": {
-    "abbr": "IOWA",
-    "record": "1-0",
-    "streak": 1,
-    "rest": 13,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "ND",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.2722372544815055,
-   "fpi": null,
-   "total": 43.5,
-   "moved": null,
-   "toward": null,
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "BYU",
-   "home": "UGA",
-   "kickoff": "2027-01-01T21:00",
-   "when": "Fri 4:00pm",
-   "dog": {
-    "abbr": "BYU",
-    "record": "1-0",
-    "streak": 1,
-    "rest": 13,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "UGA",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.14443448356198263,
-   "fpi": null,
-   "total": 49.5,
-   "moved": 1.0,
-   "toward": "UGA",
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "TEX",
-   "home": "WAKE",
-   "kickoff": "2027-01-02T01:00",
-   "when": "Fri 8:00pm",
-   "dog": {
-    "abbr": "WAKE",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "TEX",
-    "record": "1-0",
-    "streak": 1,
-    "rest": 13,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.4278627076600358,
-   "fpi": null,
-   "total": 46.5,
-   "moved": 0.5,
-   "toward": "WAKE",
-   "for": [
-    [
-     "situation",
-     "TEX come off beating #12 BOIS"
-    ]
-   ],
-   "against": []
-  },
-  {
-   "league": "NFL",
-   "away": "WSH",
-   "home": "JAX",
+   "away": "WAS",
+   "home": "JAC",
    "kickoff": "2027-01-02T21:30",
    "when": "Sat 4:30pm",
    "dog": {
-    "abbr": "WSH",
+    "abbr": "WAS",
     "record": "7-8",
     "streak": 1,
     "rest": 6,
@@ -278,7 +18,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "JAX",
+    "abbr": "JAC",
     "record": "11-4",
     "streak": 3,
     "rest": 5,
@@ -286,15 +26,15 @@
     "qb_inj": []
    },
    "price": 0.29795092300728476,
-   "fpi": 0.22308426363269795,
+   "fpi": 0.22376316699434584,
    "total": 45.5,
    "moved": 3.5,
-   "toward": "JAX",
+   "toward": "JAC",
    "for": [],
    "against": [
     [
      "line",
-     "line has moved 3.5 toward JAX"
+     "line has moved 3.5 toward JAC"
     ]
    ]
   },
@@ -321,139 +61,10 @@
     "qb_inj": []
    },
    "price": 0.29795092300728476,
-   "fpi": 0.30603488614869206,
+   "fpi": 0.30632728547366106,
    "total": 43.5,
    "moved": 8.5,
    "toward": "KC",
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "OU",
-   "home": "WIS",
-   "kickoff": "2027-01-02T17:00",
-   "when": "Sat 12:00pm",
-   "dog": {
-    "abbr": "WIS",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "OU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.4278627076600358,
-   "fpi": null,
-   "total": 37.5,
-   "moved": 2.5,
-   "toward": "WIS",
-   "for": [
-    [
-     "style",
-     "total of 37.5: few possessions, less room for the better team"
-    ],
-    [
-     "line",
-     "line has moved 2.5 toward WIS"
-    ]
-   ],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "MEM",
-   "home": "LT",
-   "kickoff": "2027-01-02T20:30",
-   "when": "Sat 3:30pm",
-   "dog": {
-    "abbr": "LT",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "MEM",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.26226971821765654,
-   "fpi": null,
-   "total": 55.5,
-   "moved": 13.0,
-   "toward": "MEM",
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "OHIO",
-   "home": "NDSU",
-   "kickoff": "2027-01-02T21:30",
-   "when": "Sat 4:30pm",
-   "dog": {
-    "abbr": "OHIO",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "NDSU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.2722372544815055,
-   "fpi": null,
-   "total": 44.5,
-   "moved": null,
-   "toward": null,
-   "for": [],
-   "against": []
-  },
-  {
-   "league": "CFB",
-   "away": "ISU",
-   "home": "LSU",
-   "kickoff": "2027-01-03T00:30",
-   "when": "Sat 7:30pm",
-   "dog": {
-    "abbr": "ISU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "fav": {
-    "abbr": "LSU",
-    "record": "0-0",
-    "streak": 0,
-    "rest": null,
-    "qb": null,
-    "qb_inj": []
-   },
-   "price": 0.33569451200559874,
-   "fpi": null,
-   "total": 52.5,
-   "moved": 0.5,
-   "toward": "LSU",
    "for": [],
    "against": []
   },
@@ -504,7 +115,7 @@
     ]
    },
    "price": 0.4101058393642264,
-   "fpi": 0.4203848295673163,
+   "fpi": 0.42118470766298466,
    "total": 44.5,
    "moved": 4.5,
    "toward": "NO",
@@ -552,8 +163,8 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.4828084940633667,
-   "total": 39.5,
+   "fpi": 0.4864627397250342,
+   "total": 40.5,
    "moved": 6.0,
    "toward": "CLE",
    "for": [
@@ -567,7 +178,7 @@
     ],
     [
      "line",
-     "FPI gives IND 48%, the market 37%"
+     "FPI gives IND 49%, the market 37%"
     ]
    ],
    "against": [
@@ -585,11 +196,19 @@
    "when": "Sun 1:00pm",
    "dog": {
     "abbr": "NYG",
-    "record": "8-6",
-    "streak": 1,
+    "record": "8-7",
+    "streak": -1,
     "rest": 5,
     "qb": null,
-    "qb_inj": []
+    "qb_inj": [
+     {
+      "name": "J.J. McCarthy",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-29",
+      "note": "Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports."
+     }
+    ]
    },
    "fav": {
     "abbr": "DAL",
@@ -599,10 +218,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4248920370873779,
-   "fpi": 0.3558605995795445,
+   "price": 0.4101058393642264,
+   "fpi": 0.3335427142695496,
    "total": 53.5,
-   "moved": 2.0,
+   "moved": 1.5,
    "toward": "NYG",
    "for": [
     [
@@ -611,10 +230,15 @@
     ],
     [
      "line",
-     "line has moved 2 toward NYG"
+     "line has moved 1.5 toward NYG"
     ]
    ],
-   "against": []
+   "against": [
+    [
+     "injury",
+     "NYG QB listed: J.J. McCarthy Questionable (2026-12-29)"
+    ]
+   ]
   },
   {
    "league": "NFL",
@@ -643,7 +267,7 @@
     "qb_inj": []
    },
    "price": 0.4547630300184792,
-   "fpi": 0.5575249340946837,
+   "fpi": 0.5584220305673683,
    "total": 37.5,
    "moved": null,
    "toward": null,
@@ -687,9 +311,9 @@
      {
       "name": "Malik Willis",
       "pos": "QB",
-      "status": "Questionable",
+      "status": "Out",
       "date": "2026-12-28",
-      "note": "Following Sunday's 22-20 loss to the Chargers, coach Jeff Hafley noted Monday that Willis -- who previously dealt with a groin injury -- is \"sore,\" adding that there will be discussions about \"whether to shut him down\" for the rest of the season, according to C. Isaiah Smalls II of the Miami Herald."
+      "note": "Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports."
      }
     ]
    },
@@ -701,16 +325,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.12014896882204484,
-   "fpi": 0.19587739124336412,
-   "total": 44.5,
-   "moved": 8.0,
+   "price": 0.09246000475399457,
+   "fpi": 0.11295060583171951,
+   "total": 43.5,
+   "moved": 10.0,
    "toward": "BUF",
    "for": [],
    "against": [
     [
      "injury",
-     "MIA QB listed: Malik Willis Questionable (2026-12-28)"
+     "MIA QB listed: Malik Willis Out (2026-12-28)"
     ],
     [
      "form",
@@ -735,8 +359,8 @@
       "name": "Geno Smith",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-28",
-      "note": "According to head coach Aaron Glenn, Smith (knee) will remain the Jets' starting quarterback if he's available for Week 17 against the Vikings, Rich Cimini of ESPN.com reports."
+      "date": "2026-12-29",
+      "note": "Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports."
      }
     ]
    },
@@ -749,7 +373,7 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.455423716880205,
+   "fpi": 0.4545828643310766,
    "total": 37.5,
    "moved": 1.0,
    "toward": "MIN",
@@ -768,19 +392,19 @@
     ],
     [
      "line",
-     "FPI gives NYJ 46%, the market 37%"
+     "FPI gives NYJ 45%, the market 37%"
     ]
    ],
    "against": [
     [
      "injury",
-     "NYJ QB listed: Geno Smith Questionable (2026-12-28)"
+     "NYJ QB listed: Geno Smith Questionable (2026-12-29)"
     ]
    ]
   },
   {
    "league": "NFL",
-   "away": "LAR",
+   "away": "LA",
    "home": "TB",
    "kickoff": "2027-01-03T18:00",
    "when": "Sun 1:00pm",
@@ -793,7 +417,7 @@
     "qb_inj": []
    },
    "fav": {
-    "abbr": "LAR",
+    "abbr": "LA",
     "record": "8-7",
     "streak": -1,
     "rest": 8,
@@ -801,14 +425,14 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.46604035447844133,
+   "fpi": 0.4674860153430401,
    "total": 40.5,
    "moved": null,
    "toward": null,
    "for": [
     [
      "form",
-     "last three games: TB +2 a game, LAR -5"
+     "last three games: TB +2 a game, LA -5"
     ]
    ],
    "against": []
@@ -836,7 +460,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.42047368874074414,
+   "fpi": 0.4196148871589204,
    "total": 45.5,
    "moved": 2.5,
    "toward": "CAR",
@@ -877,9 +501,9 @@
      {
       "name": "Kedon Slovis",
       "pos": "QB",
-      "status": "Out",
-      "date": "2026-12-28",
-      "note": "out"
+      "status": "Questionable",
+      "date": "2026-12-29",
+      "note": "questionable"
      }
     ]
    },
@@ -892,7 +516,7 @@
     "qb_inj": []
    },
    "price": 0.33846111951068963,
-   "fpi": 0.34877258151065005,
+   "fpi": 0.35062399213320794,
    "total": 46.5,
    "moved": 4.0,
    "toward": "LV",
@@ -900,7 +524,7 @@
    "against": [
     [
      "quarterback",
-     "ARI are on Carson Beck, not season leader Kedon Slovis (at least two games running); listed: Kedon Slovis Out (2026-12-28)"
+     "ARI are on Carson Beck, not season leader Kedon Slovis (at least two games running); listed: Kedon Slovis Questionable (2026-12-29)"
     ],
     [
      "line",
@@ -916,8 +540,8 @@
    "when": "Sun 4:25pm",
    "dog": {
     "abbr": "DET",
-    "record": "11-3",
-    "streak": 3,
+    "record": "12-3",
+    "streak": 4,
     "rest": 5,
     "qb": null,
     "qb_inj": []
@@ -931,18 +555,18 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.4207995403514164,
-   "total": 50.5,
+   "fpi": 0.42165886326704904,
+   "total": 49.5,
    "moved": 3.0,
    "toward": "CHI",
    "for": [
     [
      "form",
-     "DET have won 3 straight"
+     "DET have won 4 straight"
     ],
     [
      "style",
-     "CHI give it away 1.5 times a game, DET 0.6"
+     "CHI give it away 1.5 times a game, DET 0.7"
     ]
    ],
    "against": [
@@ -983,8 +607,8 @@
     "qb_inj": []
    },
    "price": 0.09246000475399452,
-   "fpi": 0.0917341776022379,
-   "total": 42.5,
+   "fpi": 0.09222176727588172,
+   "total": 41.5,
    "moved": 16.0,
    "toward": "SF",
    "for": [],
@@ -1034,7 +658,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.42284474785858805,
+   "fpi": 0.4250701588477055,
    "total": 38.5,
    "moved": 5.5,
    "toward": "DEN",
@@ -1078,7 +702,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.40813367858779603,
+   "fpi": 0.4065752553979394,
    "total": 42.5,
    "moved": 1.0,
    "toward": "GB",
