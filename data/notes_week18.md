@@ -10,3 +10,9 @@ PIT-TEN is near a coin flip. Tiebreaker: HOU@GB market total 42.5.
 
 Dropped: IND over CLE (Sanders is the known starter, IND 4-11), TB over LA, HOU over GB (thin).
 BAL@CIN Thursday locks at kickoff: Lamar out for season; Burrow (ribs) listed full on an estimated report.
+
+## Wednesday 12/30 check
+- Market favourites unchanged.
+- Added DET over CHI (34%): 4 straight wins. Against: 5 days' rest, Sewell on IR, line 4 toward CHI.
+- Geno Smith limited in Wednesday walkthrough (ESPN, 12/30).
+- TEN price moved 45% to 42%.

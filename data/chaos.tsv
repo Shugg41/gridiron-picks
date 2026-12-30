@@ -36,6 +36,7 @@ season	week	away	home	team	price	kind	reason	flagged	taken	result
 2026	17	BUF	DEN	DEN	0.4101	form	DEN won 3 straight, +11 a game last three vs BUF +2	2026-12-23	N	L
 2026	17	CIN	IND	IND	0.2980	injury	Burrow Questionable (ribs, 12/23); IND +6 a game last three vs CIN -11	2026-12-23	N	L
 2026	17	CLE	BAL	CLE	0.4101	form	BAL lost 9 straight; CLE +8 a game last three; line moved 6.5 to CLE	2026-12-23	N	L
+2026	18	DET	CHI	DET	0.3385	form	DET won 4 straight, gives it away half as often; short week, Sewell out	2026-12-30		
 2026	18	MIN	NYJ	NYJ	0.3666	form	NYJ won 2 straight, +18 a game last three vs MIN -3; Geno Q (MCL)	2026-12-29		
 2026	18	PIT	TEN	TEN	0.4548	quarterback	PIT starts rookie Allar, 1st NFL start; lost 3 straight	2026-12-29		
 2026	18	SEA	CAR	CAR	0.4101	form	CAR won 3 straight, line moved 2.5 their way; SEA won 4	2026-12-29		
