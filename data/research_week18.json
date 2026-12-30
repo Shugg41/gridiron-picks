@@ -1,6 +1,6 @@
 {
  "week": 18,
- "made": "Tue Dec 29, 4:51PM ET",
+ "made": "Wed Dec 30, 4:52PM ET",
  "source": "the 15 games on the week 18 board",
  "games": [
   {
@@ -27,7 +27,7 @@
    },
    "price": 0.31120973253416895,
    "fpi": 0.22376316699434584,
-   "total": 45.5,
+   "total": 43.5,
    "moved": 3.0,
    "toward": "JAC",
    "for": [],
@@ -89,8 +89,8 @@
       "name": "Michael Penix Jr.",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-28",
-      "note": "Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports."
+      "date": "2026-12-30",
+      "note": "Head coach Kevin Stefanski said Wednesday that it's \"hard to say\" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports."
      }
     ]
    },
@@ -108,31 +108,31 @@
      {
       "name": "Tyler Shough",
       "pos": "QB",
-      "status": "Out",
-      "date": "2026-12-28",
-      "note": "Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports."
+      "status": "Injured Reserve",
+      "date": "2026-12-30",
+      "note": "Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports."
      }
     ]
    },
-   "price": 0.4101058393642264,
+   "price": 0.4248920370873778,
    "fpi": 0.42118470766298466,
-   "total": 44.5,
-   "moved": 4.5,
+   "total": 45.5,
+   "moved": 4.0,
    "toward": "NO",
    "for": [
     [
      "quarterback",
-     "NO are on Spencer Rattler, not season leader Tyler Shough (at least two games running); listed: Tyler Shough Out (2026-12-28)"
+     "NO are on Spencer Rattler, not season leader Tyler Shough (at least two games running); listed: Tyler Shough Injured Reserve (2026-12-30)"
     ]
    ],
    "against": [
     [
      "quarterback",
-     "ATL are on Daniel Jones, not season leader Michael Penix Jr. (new last week); listed: Michael Penix Jr. Injured Reserve (2026-12-28)"
+     "ATL are on Daniel Jones, not season leader Michael Penix Jr. (new last week); listed: Michael Penix Jr. Injured Reserve (2026-12-30)"
     ],
     [
      "line",
-     "line has moved 4.5 toward NO"
+     "line has moved 4 toward NO"
     ]
    ]
   },
@@ -162,10 +162,10 @@
     },
     "qb_inj": []
    },
-   "price": 0.3665860103968184,
+   "price": 0.3384611195106897,
    "fpi": 0.4864627397250342,
    "total": 40.5,
-   "moved": 6.0,
+   "moved": 7.0,
    "toward": "CLE",
    "for": [
     [
@@ -178,13 +178,13 @@
     ],
     [
      "line",
-     "FPI gives IND 49%, the market 37%"
+     "FPI gives IND 49%, the market 34%"
     ]
    ],
    "against": [
     [
      "line",
-     "line has moved 6 toward CLE"
+     "line has moved 7 toward CLE"
     ]
    ]
   },
@@ -206,7 +206,7 @@
       "pos": "QB",
       "status": "Out",
       "date": "2026-12-29",
-      "note": "Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in \"a couple weeks,\" Ryan Dunleavy of the New York Post reports."
+      "note": "Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in \"a couple weeks,\" Ryan Dunleavy of the New York Post reports."
      }
     ]
    },
@@ -218,15 +218,19 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3954463718532454,
-   "fpi": 0.3478762192045245,
+   "price": 0.4101058393642264,
+   "fpi": 0.34589045473255253,
    "total": 53.5,
-   "moved": 1.0,
+   "moved": 1.5,
    "toward": "NYG",
    "for": [
     [
      "form",
      "DAL have lost 4 straight"
+    ],
+    [
+     "line",
+     "line has moved 1.5 toward NYG"
     ]
    ],
    "against": [
@@ -262,11 +266,11 @@
     },
     "qb_inj": []
    },
-   "price": 0.4547630300184792,
+   "price": 0.4248920370873778,
    "fpi": 0.5584220305673683,
-   "total": 37.5,
-   "moved": null,
-   "toward": null,
+   "total": 38.5,
+   "moved": 1.0,
+   "toward": "PIT",
    "for": [
     [
      "quarterback",
@@ -282,7 +286,7 @@
     ],
     [
      "style",
-     "total of 37.5: few possessions, less room for the better team"
+     "total of 38.5: few possessions, less room for the better team"
     ],
     [
      "line",
@@ -308,8 +312,8 @@
       "name": "Malik Willis",
       "pos": "QB",
       "status": "Injured Reserve",
-      "date": "2026-12-29",
-      "note": "The Dolphins placed Willis (core) on injured reserve Tuesday."
+      "date": "2026-12-30",
+      "note": "According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as \"all encompassing\" between the core and the groin, Travis Wingfield of the Dolphins' official site reports."
      }
     ]
    },
@@ -321,16 +325,16 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.1056497736668553,
+   "price": 0.12014896882204484,
    "fpi": 0.11295060583171951,
    "total": 43.5,
-   "moved": 9.0,
+   "moved": 8.0,
    "toward": "BUF",
    "for": [],
    "against": [
     [
      "injury",
-     "MIA QB listed: Malik Willis Injured Reserve (2026-12-29)"
+     "MIA QB listed: Malik Willis Injured Reserve (2026-12-30)"
     ],
     [
      "form",
@@ -355,8 +359,8 @@
       "name": "Geno Smith",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-29",
-      "note": "Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports."
+      "date": "2026-12-30",
+      "note": "Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn."
      }
     ]
    },
@@ -370,7 +374,7 @@
    },
    "price": 0.3665860103968184,
    "fpi": 0.4545828643310766,
-   "total": 37.5,
+   "total": 38.5,
    "moved": 1.0,
    "toward": "MIN",
    "for": [
@@ -384,7 +388,7 @@
     ],
     [
      "style",
-     "total of 37.5: few possessions, less room for the better team"
+     "total of 38.5: few possessions, less room for the better team"
     ],
     [
      "line",
@@ -394,7 +398,7 @@
    "against": [
     [
      "injury",
-     "NYJ QB listed: Geno Smith Questionable (2026-12-29)"
+     "NYJ QB listed: Geno Smith Questionable (2026-12-30)"
     ]
    ]
   },
@@ -608,7 +612,7 @@
    },
    "price": 0.10564977366685535,
    "fpi": 0.09222176727588172,
-   "total": 40.5,
+   "total": 41.5,
    "moved": 15.0,
    "toward": "SF",
    "for": [],
@@ -657,10 +661,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.4101058393642264,
+   "price": 0.4248920370873778,
    "fpi": 0.4250701588477055,
    "total": 38.5,
-   "moved": 5.5,
+   "moved": 5.0,
    "toward": "DEN",
    "for": [
     [
@@ -675,7 +679,7 @@
     ],
     [
      "line",
-     "line has moved 5.5 toward DEN"
+     "line has moved 5 toward DEN"
     ]
    ]
   },
