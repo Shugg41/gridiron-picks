@@ -1,6 +1,6 @@
 # Week 18 research
 
-Built Wed Dec 30, 4:52PM ET from ESPN data (the 15 games on the week 18 board). 15 games read, 7 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Wed Dec 30, 7:29PM ET from ESPN data (the 15 games on the week 18 board). 15 games read, 7 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -15,6 +15,13 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (style): total of 38.5: few possessions, less room for the better team
 - **for** (line): FPI makes TEN the favourite (56%)
 
+### IND over CLE — 32% · IND @ CLE · Sun 1:00pm
+- IND: 4-11, lost 2 straight, last: lost to CIN 23-41
+- CLE: 8-7, lost 2 straight, last: lost to BAL 20-23
+- **for** (quarterback): CLE are on Shedeur Sanders, not season leader Deshaun Watson (at least two games running)
+- **for** (form): CLE have lost 2 straight
+- **for** (line): FPI gives IND 49%, the market 32%
+
 ### NYJ over MIN — 37% · MIN @ NYJ · Sun 1:00pm
 - NYJ: 6-9, won 2 straight, last: beat NE 34-0
 - MIN: 10-5, lost 2 straight, last: lost to WSH 10-17
@@ -24,14 +31,6 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - **for** (line): FPI gives NYJ 45%, the market 37%
 - *against* (injury): NYJ QB listed: Geno Smith Questionable (2026-12-30)
 - ESPN, 2026-12-30: Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn.
-
-### IND over CLE — 34% · IND @ CLE · Sun 1:00pm
-- IND: 4-11, lost 2 straight, last: lost to CIN 23-41
-- CLE: 8-7, lost 2 straight, last: lost to BAL 20-23
-- **for** (quarterback): CLE are on Shedeur Sanders, not season leader Deshaun Watson (at least two games running)
-- **for** (form): CLE have lost 2 straight
-- **for** (line): FPI gives IND 49%, the market 34%
-- *against* (line): line has moved 7 toward CLE
 
 ### DET over CHI — 34% · DET @ CHI · Sun 4:25pm
 - DET: 12-3, won 4 straight, last: beat NYG 17-10
@@ -66,7 +65,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | WAS @ JAC | Sat 4:30pm | JAC | 31% | 43.5 | 3 to JAC | 0 | 1 |
 | KC @ LAC | Sat 8:00pm | KC | 28% | 43.5 | 9 to KC | 0 | 0 |
 | NO @ ATL | Sun 1:00pm | NO | 42% | 45.5 | 4 to NO | 1 | 2 |
-| IND @ CLE | Sun 1:00pm | CLE | 34% | 40.5 | 7 to CLE | 3 | 1 |
+| IND @ CLE | Sun 1:00pm | CLE | 32% | 40.5 | 7.5 to CLE | 3 | 0 |
 | NYG @ DAL | Sun 1:00pm | DAL | 41% | 53.5 | 1.5 to NYG | 2 | 1 |
 | PIT @ TEN | Sun 1:00pm | PIT | 42% | 38.5 | 1 to PIT | 5 | 0 |
 | BUF @ MIA | Sun 1:00pm | BUF | 12% | 43.5 | 8 to BUF | 0 | 2 |
@@ -74,7 +73,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | LA @ TB | Sun 1:00pm | LA | 40% | 40.5 |  | 1 | 0 |
 | SEA @ CAR | Sun 1:00pm | SEA | 40% | 45.5 | 2 to CAR | 2 | 1 |
 | LV @ ARI | Sun 4:05pm | LV | 34% | 46.5 | 4 to LV | 0 | 2 |
-| DET @ CHI | Sun 4:25pm | CHI | 34% | 49.5 | 4 to CHI | 3 | 2 |
+| DET @ CHI | Sun 4:25pm | CHI | 34% | 50.5 | 4 to CHI | 3 | 2 |
 | PHI @ SF | Sun 4:25pm | SF | 11% | 41.5 | 15 to SF | 0 | 2 |
 | DEN @ NE | Sun 8:20pm | DEN | 42% | 38.5 | 5 to DEN | 1 | 2 |
 | HOU @ GB | Mon 8:15pm | GB | 40% | 41.5 | 1 to GB | 1 | 0 |

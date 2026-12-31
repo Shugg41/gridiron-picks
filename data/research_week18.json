@@ -1,6 +1,6 @@
 {
  "week": 18,
- "made": "Wed Dec 30, 4:52PM ET",
+ "made": "Wed Dec 30, 7:29PM ET",
  "source": "the 15 games on the week 18 board",
  "games": [
   {
@@ -162,10 +162,10 @@
     },
     "qb_inj": []
    },
-   "price": 0.3384611195106897,
+   "price": 0.32471814186337733,
    "fpi": 0.4864627397250342,
    "total": 40.5,
-   "moved": 7.0,
+   "moved": 7.5,
    "toward": "CLE",
    "for": [
     [
@@ -178,15 +178,10 @@
     ],
     [
      "line",
-     "FPI gives IND 49%, the market 34%"
+     "FPI gives IND 49%, the market 32%"
     ]
    ],
-   "against": [
-    [
-     "line",
-     "line has moved 7 toward CLE"
-    ]
-   ]
+   "against": []
   },
   {
    "league": "NFL",
@@ -502,8 +497,8 @@
       "name": "Kedon Slovis",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-29",
-      "note": "questionable"
+      "date": "2026-12-30",
+      "note": "Slovis (chest) was estimated as a non-participant for Wednesday's practice walkthrough, Darren Urban of the Cardinals' official site reports."
      }
     ]
    },
@@ -524,7 +519,7 @@
    "against": [
     [
      "quarterback",
-     "ARI are on Carson Beck, not season leader Kedon Slovis (at least two games running); listed: Kedon Slovis Questionable (2026-12-29)"
+     "ARI are on Carson Beck, not season leader Kedon Slovis (at least two games running); listed: Kedon Slovis Questionable (2026-12-30)"
     ],
     [
      "line",
@@ -556,7 +551,7 @@
    },
    "price": 0.3384611195106897,
    "fpi": 0.42165886326704904,
-   "total": 49.5,
+   "total": 50.5,
    "moved": 4.0,
    "toward": "CHI",
    "for": [
@@ -645,6 +640,13 @@
     },
     "qb_inj": [
      {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "date": "2026-12-30",
+      "note": "DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice."
+     },
+     {
       "name": "Drake Maye",
       "pos": "QB",
       "status": "Out",
@@ -675,7 +677,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Drake Maye Out (2026-12-28)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-30), Drake Maye Out (2026-12-28)"
     ],
     [
      "line",
