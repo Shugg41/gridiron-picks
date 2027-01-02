@@ -1,6 +1,6 @@
 # Week 18 research
 
-Built Fri Jan 1, 8:59PM ET from ESPN data (the 15 games on the week 18 board). 15 games read, 7 underdogs priced 22%-47% whose reasons outweigh the reasons against.
+Built Sat Jan 2, 8:58AM ET from ESPN data (the 15 games on the week 18 board). 15 games read, 7 underdogs priced 22%-47% whose reasons outweigh the reasons against.
 
 Reasons are observations, not a rating. Check anything about who is playing against a dated source before acting on it.
 
@@ -31,14 +31,14 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 - *against* (injury): NYJ QB listed: Geno Smith Questionable (2027-01-01)
 - ESPN, 2027-01-01: Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site.
 
-### DET over CHI — 34% · DET @ CHI · Sun 4:25pm
+### DET over CHI — 32% · DET @ CHI · Sun 4:25pm
 - DET: 12-3, won 4 straight, last: beat NYG 17-10
 - CHI: 12-3, last: beat GB 21-19
 - **for** (form): DET have won 4 straight
 - **for** (style): CHI give it away 1.5 times a game, DET 0.7
-- **for** (line): FPI gives DET 42%, the market 34%
+- **for** (line): FPI gives DET 42%, the market 32%
 - *against* (situation): DET on 5 days' rest, CHI on 9
-- *against* (line): line has moved 4 toward CHI
+- *against* (line): line has moved 4.5 toward CHI
 
 ### CAR over SEA — 40% · SEA @ CAR · Sun 1:00pm
 - CAR: 9-6, won 3 straight, last: beat PIT 16-6
@@ -72,7 +72,7 @@ Reasons are observations, not a rating. Check anything about who is playing agai
 | LA @ TB | Sun 1:00pm | LA | 40% | 40.5 |  | 1 | 0 |
 | SEA @ CAR | Sun 1:00pm | SEA | 40% | 45.5 | 2 to CAR | 2 | 1 |
 | LV @ ARI | Sun 4:05pm | LV | 37% | 46.5 | 3 to LV | 0 | 2 |
-| DET @ CHI | Sun 4:25pm | CHI | 34% | 49.5 | 4 to CHI | 3 | 2 |
-| PHI @ SF | Sun 4:25pm | SF | 11% | 38.5 | 15 to SF | 1 | 2 |
+| DET @ CHI | Sun 4:25pm | CHI | 32% | 48.5 | 4.5 to CHI | 3 | 2 |
+| PHI @ SF | Sun 4:25pm | SF | 12% | 37.5 | 14 to SF | 1 | 2 |
 | DEN @ NE | Sun 8:20pm | DEN | 42% | 38.5 | 5 to DEN | 1 | 2 |
 | HOU @ GB | Mon 8:15pm | GB | 40% | 41.5 | 1 to GB | 1 | 0 |

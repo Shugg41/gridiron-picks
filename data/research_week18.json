@@ -1,6 +1,6 @@
 {
  "week": 18,
- "made": "Fri Jan 1, 8:59PM ET",
+ "made": "Sat Jan 2, 8:58AM ET",
  "source": "the 15 games on the week 18 board",
  "games": [
   {
@@ -545,10 +545,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.3384611195106897,
+   "price": 0.32471814186337733,
    "fpi": 0.4212143390471359,
-   "total": 49.5,
-   "moved": 4.0,
+   "total": 48.5,
+   "moved": 4.5,
    "toward": "CHI",
    "for": [
     [
@@ -561,7 +561,7 @@
     ],
     [
      "line",
-     "FPI gives DET 42%, the market 34%"
+     "FPI gives DET 42%, the market 32%"
     ]
    ],
    "against": [
@@ -571,7 +571,7 @@
     ],
     [
      "line",
-     "line has moved 4 toward CHI"
+     "line has moved 4.5 toward CHI"
     ]
    ]
   },
@@ -601,15 +601,15 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.10564977366685535,
+   "price": 0.12014896882204484,
    "fpi": 0.09188400134827801,
-   "total": 38.5,
-   "moved": 15.0,
+   "total": 37.5,
+   "moved": 14.0,
    "toward": "SF",
    "for": [
     [
      "style",
-     "total of 38.5: few possessions, less room for the better team"
+     "total of 37.5: few possessions, less room for the better team"
     ]
    ],
    "against": [
