@@ -1,6 +1,6 @@
 {
  "week": 18,
- "made": "Thu Dec 31, 8:55PM ET",
+ "made": "Fri Jan 1, 8:59PM ET",
  "source": "the 15 games on the week 18 board",
  "games": [
   {
@@ -26,7 +26,7 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.22376316699434584,
+   "fpi": 0.223582011347071,
    "total": 43.5,
    "moved": 3.0,
    "toward": "JAC",
@@ -60,10 +60,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.28495575798266715,
-   "fpi": 0.30632728547366106,
+   "price": 0.29795092300728476,
+   "fpi": 0.3070189013832733,
    "total": 43.5,
-   "moved": 9.0,
+   "moved": 8.5,
    "toward": "KC",
    "for": [],
    "against": []
@@ -115,7 +115,7 @@
     ]
    },
    "price": 0.4248920370873778,
-   "fpi": 0.42118470766298466,
+   "fpi": 0.4161835474965773,
    "total": 45.5,
    "moved": 4.0,
    "toward": "NO",
@@ -163,7 +163,7 @@
     "qb_inj": []
    },
    "price": 0.31120973253416895,
-   "fpi": 0.4864627397250342,
+   "fpi": 0.48685541770374385,
    "total": 41.5,
    "moved": 8.0,
    "toward": "CLE",
@@ -199,9 +199,9 @@
      {
       "name": "J.J. McCarthy",
       "pos": "QB",
-      "status": "Out",
-      "date": "2026-12-29",
-      "note": "Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in \"a couple weeks,\" Ryan Dunleavy of the New York Post reports."
+      "status": "Injured Reserve",
+      "date": "2027-01-01",
+      "note": "McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports."
      }
     ]
    },
@@ -214,7 +214,7 @@
     "qb_inj": []
    },
    "price": 0.4101058393642264,
-   "fpi": 0.34589045473255253,
+   "fpi": 0.3417091443493461,
    "total": 53.5,
    "moved": 1.5,
    "toward": "NYG",
@@ -231,7 +231,7 @@
    "against": [
     [
      "injury",
-     "NYG QB listed: J.J. McCarthy Out (2026-12-29)"
+     "NYG QB listed: J.J. McCarthy Injured Reserve (2027-01-01)"
     ]
    ]
   },
@@ -262,7 +262,7 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.528445825114527,
+   "fpi": 0.5273001595428081,
    "total": 38.5,
    "moved": 1.0,
    "toward": "PIT",
@@ -320,10 +320,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.1056497736668553,
-   "fpi": 0.11295060583171951,
+   "price": 0.12014896882204484,
+   "fpi": 0.11379486475590939,
    "total": 44.5,
-   "moved": 9.0,
+   "moved": 8.0,
    "toward": "BUF",
    "for": [],
    "against": [
@@ -354,8 +354,8 @@
       "name": "Geno Smith",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-31",
-      "note": "Smith (knee) was officially limited at practice Thursday, Rich Cimini of ESPN.com reports."
+      "date": "2027-01-01",
+      "note": "Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site."
      }
     ]
    },
@@ -368,7 +368,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.40698677165286606,
+   "fpi": 0.40704556808416836,
    "total": 38.5,
    "moved": null,
    "toward": null,
@@ -389,7 +389,7 @@
    "against": [
     [
      "injury",
-     "NYJ QB listed: Geno Smith Questionable (2026-12-31)"
+     "NYJ QB listed: Geno Smith Questionable (2027-01-01)"
     ]
    ]
   },
@@ -416,7 +416,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.4674860153430401,
+   "fpi": 0.4670040797856716,
    "total": 40.5,
    "moved": null,
    "toward": null,
@@ -451,7 +451,7 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.4196148871589204,
+   "fpi": 0.42130323587639307,
    "total": 45.5,
    "moved": 2.0,
    "toward": "CAR",
@@ -492,9 +492,9 @@
      {
       "name": "Kedon Slovis",
       "pos": "QB",
-      "status": "Questionable",
-      "date": "2026-12-31",
-      "note": "Slovis (chest) didn't practice Thursday, Zach Gershman of the Cardinals' official site reports."
+      "status": "Out",
+      "date": "2027-01-01",
+      "note": "Slovis (chest) has been ruled out for Sunday's game against the Raiders."
      }
     ]
    },
@@ -507,7 +507,7 @@
     "qb_inj": []
    },
    "price": 0.3665860103968184,
-   "fpi": 0.35062399213320794,
+   "fpi": 0.34276659906205775,
    "total": 46.5,
    "moved": 3.0,
    "toward": "LV",
@@ -515,7 +515,7 @@
    "against": [
     [
      "quarterback",
-     "ARI are on Carson Beck, not season leader Kedon Slovis (at least two games running); listed: Kedon Slovis Questionable (2026-12-31)"
+     "ARI are on Carson Beck, not season leader Kedon Slovis (at least two games running); listed: Kedon Slovis Out (2027-01-01)"
     ],
     [
      "line",
@@ -546,7 +546,7 @@
     "qb_inj": []
    },
    "price": 0.3384611195106897,
-   "fpi": 0.42165886326704904,
+   "fpi": 0.4212143390471359,
    "total": 49.5,
    "moved": 4.0,
    "toward": "CHI",
@@ -601,10 +601,10 @@
     "qb": null,
     "qb_inj": []
    },
-   "price": 0.12014896882204484,
-   "fpi": 0.09222176727588172,
+   "price": 0.10564977366685535,
+   "fpi": 0.09188400134827801,
    "total": 38.5,
-   "moved": 14.0,
+   "moved": 15.0,
    "toward": "SF",
    "for": [
     [
@@ -644,8 +644,8 @@
       "name": "Tommy DeVito",
       "pos": "QB",
       "status": "Questionable",
-      "date": "2026-12-30",
-      "note": "DeVito (chest) was listed as a limited participant in Wednesday's practice."
+      "date": "2027-01-01",
+      "note": "DeVito (chest) is listed as questionable for Sunday's game against the Broncos."
      },
      {
       "name": "Drake Maye",
@@ -665,7 +665,7 @@
     "qb_inj": []
    },
    "price": 0.4248920370873778,
-   "fpi": 0.38185745470644283,
+   "fpi": 0.38035618424514006,
    "total": 38.5,
    "moved": 5.0,
    "toward": "DEN",
@@ -678,7 +678,7 @@
    "against": [
     [
      "quarterback",
-     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2026-12-30), Drake Maye Out (2026-12-28)"
+     "NE are on Tommy DeVito, not season leader Drake Maye (at least two games running); listed: Tommy DeVito Questionable (2027-01-01), Drake Maye Out (2026-12-28)"
     ],
     [
      "line",
@@ -709,8 +709,8 @@
     "qb_inj": []
    },
    "price": 0.3954463718532454,
-   "fpi": 0.4065752553979394,
-   "total": 40.5,
+   "fpi": 0.4066046460005488,
+   "total": 41.5,
    "moved": 1.0,
    "toward": "GB",
    "for": [
